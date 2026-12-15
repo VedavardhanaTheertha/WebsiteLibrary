@@ -1,0 +1,31 @@
+---
+id: 2026-06-01-cultral-program
+date: "2026-06-01"
+cover: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/b61ad496-l.webp"
+title:
+  en: Cultral Program
+  kn: ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮ
+description:
+  en: Cultral Program — celebrations and darshan.
+  kn: ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮ — ಪವಿತ್ರ ಆಚರಣೆಗಳು ಹಾಗೂ ದರ್ಶನ.
+tags:
+  en:
+    - Paryaya
+    - Cultral Program
+  kn:
+    - ಪರ್ಯಾಯ
+    - ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮ
+items:
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/b61ad496-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/b61ad496-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/87d8e321-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/87d8e321-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/636ed5ec-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/636ed5ec-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/b3b3b7e4-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/b3b3b7e4-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/974241b5-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/974241b5-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/d8ffbb85-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/d4aefed5/d8ffbb85-l.webp"
+---
