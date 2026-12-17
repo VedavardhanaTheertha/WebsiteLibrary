@@ -1,0 +1,91 @@
+---
+id: 2026-09-05-vitlapindi
+date: "2026-09-05"
+cover: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/fe311c0b-l.webp"
+title:
+  en: Vitlapindi
+  kn: ವಿಟ್ಲಪಿಂಡಿ
+description:
+  en: Vitlapindi — celebrations and darshan.
+  kn: ವಿಟ್ಲಪಿಂಡಿ — ಪವಿತ್ರ ಆಚರಣೆಗಳು ಹಾಗೂ ದರ್ಶನ.
+tags:
+  en:
+    - Paryaya
+    - Vitlapindi
+  kn:
+    - ಪರ್ಯಾಯ
+    - ವಿಟ್ಲಪಿಂಡಿ
+items:
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/fe311c0b-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/fe311c0b-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/5bddeda0-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/5bddeda0-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/3f20b539-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/3f20b539-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/9b428299-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/9b428299-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/ffd4195a-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/ffd4195a-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/ee0c6503-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/ee0c6503-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/099e52d0-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/099e52d0-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/e9b2038d-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/e9b2038d-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/864560e1-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/864560e1-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/0bf471da-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/0bf471da-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/7c33133d-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/7c33133d-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/de96226d-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/de96226d-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/dcae1b05-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/dcae1b05-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/8be2c179-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/8be2c179-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/e8ce7e17-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/e8ce7e17-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/8323dbf2-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/8323dbf2-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/cbf934a0-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/cbf934a0-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/51491f17-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/51491f17-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/19056fd6-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/19056fd6-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/53eee73e-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/53eee73e-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/ea91b1e2-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/ea91b1e2-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/083cfccf-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/083cfccf-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/596dff3c-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/596dff3c-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/1f9c273d-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/1f9c273d-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/334902c3-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/334902c3-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/4f3ab493-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/4f3ab493-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/fa3ecf5f-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/fa3ecf5f-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/e38ece59-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/e38ece59-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/66f0fe5a-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/66f0fe5a-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/c441bbba-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/c441bbba-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/dd35b340-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/dd35b340-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/602c9b81-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/602c9b81-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/07164f04-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/07164f04-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/0d0a8d3d-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/0d0a8d3d-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/88f59e98-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/88f59e98-l.webp"
+  - small-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/c0d5aefc-s.webp"
+    large-webp: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/ab1efffe/c0d5aefc-l.webp"
+---
