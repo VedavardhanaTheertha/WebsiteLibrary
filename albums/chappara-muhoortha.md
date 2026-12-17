@@ -1,5 +1,6 @@
 ---
 id: chappara-muhoortha
+date: "2025-12-26"
 cover: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/6b9c6cbb/ad9061e2-l.webp"
 title:
   en: Chappara Muhoortha

@@ -1,5 +1,6 @@
 ---
 id: kattige-muhoortha
+date: "2025-07-14"
 cover: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/988e4774/c0c11059-l.webp"
 title:
   en: Kattige Muhoortha

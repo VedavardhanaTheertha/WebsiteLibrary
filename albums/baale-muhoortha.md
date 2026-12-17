@@ -1,5 +1,6 @@
 ---
 id: baale-muhoortha
+date: "2024-12-07"
 cover: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/aa9d584f/ef47b5b3-l.webp"
 title:
   en: Baale Muhoortha

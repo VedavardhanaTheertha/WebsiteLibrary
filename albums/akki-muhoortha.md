@@ -1,5 +1,6 @@
 ---
 id: akki-muhoortha
+date: "2025-03-10"
 cover: "https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/a/9bf131e5/fe58f64b-l.webp"
 title:
   en: Akki Muhoortha
