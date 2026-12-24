@@ -74,3 +74,6 @@ Sri Vedavedya Teertharu attained Vishnu Pada while on pilgrimage on the banks of
 ### ಪರಂಪರಾ ಶ್ಲೋಕ (Guru Parampara Stotra)
 
 > ವೇದವ್ಯಾಸಂ ವೇದವೇದ್ಯಂ ಮಹೀಶಮ್ ಶ್ರೀಮತ್ಕೃಷ್ಣಂ ರಾಘವಂ ಶ್ರೀಸುರೇಶಮ್
+
+> ಕಾಮಧೇನುರ್ಯಥಾಪೂರ್ವಂ ಸರ್ವಾಭೀಷ್ಟಫಲಪ್ರದಾ |
+> ತಥಾಕಲೌ ವೇದವೇದ್ಯಃ ಶ್ರೀಪಾದೋಽಭೀಷ್ಟದಃ ಸತಾಂ ||

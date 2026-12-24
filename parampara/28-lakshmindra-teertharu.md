@@ -59,8 +59,8 @@ His dvandva samsthanadheesha, Sri Vishvendra Teertharu of Sri Sode Matha, initia
 ### Advanced Studies under Jagadguru Sri Satyadhyana Teertharu
 At the age of fourteen, Sri Lakshmindra Teertharu journeyed to the Uttaradi Matha to undergo rigorous shastric training in Tarka and higher Vedanta under the legendary Jagadguru Sri Satyadhyana Teertha Swamiji. Although his purvashrama father passed away when he was sixteen, requiring a temporary return home, Swamiji soon returned to Uttaradi Matha to complete comprehensive studies in *Sriman Nyayasudha* and the *Vyasathraya*. During this epoch, he visited holy centers including Pandharpur, sacred kshetras along the Krishna and Bheemarathi rivers, and Hyderabad before returning to Udupi as his first Paryaya approached.
 
-### First Paryaya (1930–1932) and Royal Visit
-Sri Lakshmindra Teertharu celebrated his maiden Paryaya from 1930 to 1932 with extraordinary pomp and devotion. During this historic Paryaya, the sister of His Highness Maharaja Sri Krishnarajendra Wadiyar of Mysore, accompanied by her consort Sri Kantharaja Arasu, arrived in Udupi, had holy darshana of Lord Sri Krishna, and personally offered the prestigious Brahmotsava seva. Following the completion of the Paryaya, Swamiji returned to Uttaradi Matha to complete the grand *Sudha Mangala* and subsequently undertook an extensive pilgrimage across North India, visiting holy kshetras including Kashi and Gaya.
+### First Paryaya (1930–1932), Second (1946–1948), Third (1962–1963) & Royal Visit
+Sri Lakshmindra Teertharu celebrated his maiden Paryaya from 1930 to 1932, his second Paryaya from 1946 to 1948, and commenced his third Paryaya in 1962. During his historic first Paryaya, the sister of His Highness Maharaja Sri Krishnarajendra Wadiyar of Mysore, accompanied by her consort Sri Kantharaja Arasu, arrived in Udupi, had holy darshana of Lord Sri Krishna, and personally offered the prestigious Brahmotsava seva. Following the completion of the Paryaya, Swamiji returned to Uttaradi Matha to complete the grand *Sudha Mangala* and subsequently undertook an extensive pilgrimage across North India, visiting holy kshetras including Kashi and Gaya.
 
 ### Honorary Professor at Mahapathashala and Scholarly Outreach
 From 1934 onwards, Sri Lakshmindra Teertharu was unanimously chosen as Honorary Professor of Vedanta at the Sri Madhva Siddhanta Prabodhini Dvaita Vedanta Sanskrit Mahapathashala in Udupi. For many years, he taught advanced students directly at his matha without receiving any remuneration, re-donating his entire honorarium back to the institution. Every year on Madhva Navami, he delivered profound discourses at the Sri Madhva Siddhanta Bodhini Yuktimallika Sabha under the leadership of Sri Vishvendra Teertharu.
@@ -76,7 +76,7 @@ Swamiji's developmental and administrative foresight was vast:
 - **Sri Krishna Matha Embellishments:** Constructed the Sri Subrahmanya shrine and the permanent Vasanta Mantapa inside Sri Krishna Matha.
 
 ### Golden Misri Necklace Seva
-When Kudluru Gopaladasaru offered sixty pavana gold coins to the Ashta Mathas on his 60th birthday, Sri Lakshmindra Teertharu creatively fashioned a splendid gold coin necklace (*misri sarapali*) and dedicated it to Sri Vittala Devaru. This revered ornament adorns the deity to this day.
+When Kudluru Gopaladasaru offered sixty pavana gold coins to the Ashta Mathas on his 60th birthday, Sri Lakshmindra Teertharu creatively fashioned a splendid gold coin necklace (*misri sarapali*) and dedicated it to Sri Vittala Devaru. This revered ornament adorns the deity to this day. Additionally, Jagadguru Sri Satyadhyana Teertharu gifted a sacred golden pedestal (*peetha*) for the Matha's Rama Devaru icon during his visit.
 
 ### Scholarly Publications and Sudha Mangalas
 Hailed as *Vachaspati in Vedanta and Brihaspati in Eloquence*, Swamiji completed eight *Sudha Mangalas* and taught *Sri Nyaya Sudha* to numerous pontiffs, including Sagarakatti Swamiji. He authored and freely distributed essential works:
@@ -89,6 +89,9 @@ Hailed as *Vachaspati in Vedanta and Brihaspati in Eloquence*, Swamiji completed
 
 ### Passing While on the Paryaya Peetha
 After thirty-seven years of transformative leadership, on the morning of 13 February 1963, while holding the sacred Paryaya Peetha at Sri Krishna Matha in Udupi, Sri Lakshmindra Teertharu attained Haripada following sudden cardiac arrest (Shalivahana Shaka 1885, Shubhakrutu samvatsara, Magha Krishna Saptami).
+
+### Vrindavana
+![Vrindavana of Sri Lakshmindra Teertharu, Udupi](https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/parampara/28-lakshmindra-teertharu-brundavana.avif)
 
 ### ಕನ್ನಡ ವಿವರಗಳು (Kannada Details)
 

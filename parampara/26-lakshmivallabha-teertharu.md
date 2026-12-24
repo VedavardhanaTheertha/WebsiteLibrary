@@ -21,8 +21,8 @@ summary: |-
   ಶ್ರೀ ಲಕ್ಷ್ಮೀವಲ್ಲಭ ತೀರ್ಥರು ಶೀರೂರು ಮಠದ ಇಪ್ಪತ್ತಾರನೆಯ ಪೀಠಾಧಿಪತಿಗಳು. ಐದು ವಿಷ್ಣುಪಂಚಕ ಮತ್ತು ಮೂರು ಸುಧಾಮಂಗಲಗಳನ್ನು ಪೂರೈಸಿ, ದ್ವಾದಶಿಯಂದು ಶ್ರೀವಿಠಲ ದೇವರಿಗೆ ಕೈಯಲ್ಲಿ ಆರತಿ ಹಿಡಿದು ಪೂಜಿಸುತ್ತಿದ್ದಂತೆಯೇ ವಿಷ್ಣುಲೋಕ ಸೇರಿದ ಪರಮತಪಸ್ವಿಗಳು. ೫೭ ವರ್ಷ ಸಂಸ್ಥಾನವಾಳಿ ಕ್ರಿ.ಶ. ೧೮೮೬ ರಲ್ಲಿ ಉಡುಪಿಯಲ್ಲಿ ವೃಂದಾವನಸ್ಥರಾದರು.
 summary-en: Sri Lakshmivallabha Teertharu is the twenty-sixth pontiff of Sri Shiroor Matha, celebrated as a great ascetic who completed five Vishnu Panchakas and three Sudha Mangalas. In an exalted passing, he departed for Vishnu Loka on a holy Dvadashi while performing pooja to Sri Vittala Devaru with the aarathi plate in his hands, after guiding the peetha for 57 years until 1886 CE.
 summary-kn: ಶ್ರೀ ಲಕ್ಷ್ಮೀವಲ್ಲಭ ತೀರ್ಥರು ಶೀರೂರು ಮಠದ ಇಪ್ಪತ್ತಾರನೆಯ ಪೀಠಾಧಿಪತಿಗಳು. ಐದು ವಿಷ್ಣುಪಂಚಕ ಮತ್ತು ಮೂರು ಸುಧಾಮಂಗಲಗಳನ್ನು ಪೂರೈಸಿ, ದ್ವಾದಶಿಯಂದು ಶ್ರೀವಿಠಲ ದೇವರಿಗೆ ಕೈಯಲ್ಲಿ ಆರತಿ ಹಿಡಿದು ಪೂಜಿಸುತ್ತಿದ್ದಂತೆಯೇ ವಿಷ್ಣುಲೋಕ ಸೇರಿದ ಪರಮತಪಸ್ವಿಗಳು. ೫೭ ವರ್ಷ ಸಂಸ್ಥಾನವಾಳಿ ಕ್ರಿ.ಶ. ೧೮೮೬ ರಲ್ಲಿ ಉಡುಪಿಯಲ್ಲಿ ವೃಂದಾವನಸ್ಥರಾದರು.
-thumbnailImage: ""
-fullImage: ""
+thumbnailImage: https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/parampara/26-lakshmivallabha-teertharu.avif
+fullImage: https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/parampara/26-lakshmivallabha-teertharu.avif
 enabled: true
 ---
 

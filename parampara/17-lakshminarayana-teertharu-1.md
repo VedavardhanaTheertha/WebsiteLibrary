@@ -21,8 +21,8 @@ summary: |-
   ಶ್ರೀ ಲಕ್ಷ್ಮೀನಾರಾಯಣ ತೀರ್ಥರು (ಪ್ರಥಮರು) ಶೀರೂರು ಮಠದ ಹದಿನೇಳನೆಯ ಪೀಠಾಧಿಪತಿಗಳು. ಅತ್ಯಂತ ಸದಾಚಾರ ವ್ರತನಿಷ್ಠರೂ ಕರ್ಮಟ ಕರ್ಮಂದಿಗಳೂ ಆಗಿ ೧೮ ವರ್ಷಗಳ ಕಾಲ ಪೀಠದಲ್ಲಿದ್ದು ಉಡುಪಿಯಲ್ಲಿ ಕ್ರಿ.ಶ. ೧೬೫೦ ರಲ್ಲಿ ವಿಷ್ಣುಲೋಕವನ್ನು ಪಡೆದರು.
 summary-en: Sri Lakshminarayana Teertharu (the first pontiff bearing this sacred name) is the seventeenth pontiff of Sri Shiroor Matha, distinguished for his austere adherence to Vedic conduct and ritual orthodoxy. He guided the peetha for 18 years and attained Vishnu Loka at Udupi in 1650 CE.
 summary-kn: ಶ್ರೀ ಲಕ್ಷ್ಮೀನಾರಾಯಣ ತೀರ್ಥರು (ಪ್ರಥಮರು) ಶೀರೂರು ಮಠದ ಹದಿನೇಳನೆಯ ಪೀಠಾಧಿಪತಿಗಳು. ಅತ್ಯಂತ ಸದಾಚಾರ ವ್ರತನಿಷ್ಠರೂ ಕರ್ಮಟ ಕರ್ಮಂದಿಗಳೂ ಆಗಿ ೧೮ ವರ್ಷಗಳ ಕಾಲ ಪೀಠದಲ್ಲಿದ್ದು ಉಡುಪಿಯಲ್ಲಿ ಕ್ರಿ.ಶ. ೧೬೫೦ ರಲ್ಲಿ ವಿಷ್ಣುಲೋಕವನ್ನು ಪಡೆದರು.
-thumbnailImage: ""
-fullImage: ""
+thumbnailImage: https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/parampara/17-lakshminarayana-teertharu-1.avif
+fullImage: https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/parampara/17-lakshminarayana-teertharu-1.avif
 enabled: true
 ---
 

@@ -63,6 +63,9 @@ Born on Ashadha Bahula Saptami (Thursday) in Shalivahana Shaka 1801 (Pramathi sa
 ### Departure
 Sri Lakshmisamudra Teertharu governed the samsthana for thirty years (or forty years across varied traditional counts), attaining Haripada in Udupi in 1916 CE (Shalivahana Shaka 1838, Nala samvatsara, Ashvina / Ashvayuja Shukla Pratipat; noted in some later prints as 1926 CE).
 
+### Vrindavana
+![Vrindavana of Sri Lakshmisamudra Teertharu, Udupi](https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/parampara/27-lakshmisamudra-teertharu-brundavana.avif)
+
 ### ಕನ್ನಡ ವಿವರಗಳು (Kannada Details)
 
 - **ಪರಂಪರೆಯ ಕ್ರಮ ಸಂಖ್ಯೆ:** ೨೭

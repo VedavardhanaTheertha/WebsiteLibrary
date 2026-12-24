@@ -21,8 +21,8 @@ summary: |-
   ಶ್ರೀ ಲಕ್ಷ್ಮೀಪ್ರಿಯ ತೀರ್ಥರು ಶೀರೂರು ಮಠದ ಇಪ್ಪತ್ತೈದನೆಯ ಪೀಠಾಧಿಪತಿಗಳು. ದ್ವೈತ ತತ್ತ್ವ ಪ್ರಚಾರಕ್ಕಾಗಿ ಭಾರತದಾದ್ಯಂತ ಅಶೇಷ ತೀರ್ಥಯಾತ್ರೆಯನ್ನು ಕೈಗೊಂಡು, ಹತ್ತು ವರ್ಷಗಳ ಕಾಲ ಸಂಸ್ಥಾನವಾಳಿ ಕ್ರಿ.ಶ. ೧೮೨೯ ರಲ್ಲಿ ಉಡುಪಿಯಲ್ಲಿ ಪರಂಧಾಮ ಹೊಂದಿದರು.
 summary-en: Sri Lakshmipriya Teertharu is the twenty-fifth pontiff of Sri Shiroor Matha, celebrated for undertaking extensive pilgrimages across Bharata to propagate the tenets of Dvaita Vedanta. He guided the samsthana for a decade and attained Paramadhama at Udupi in 1829 CE.
 summary-kn: ಶ್ರೀ ಲಕ್ಷ್ಮೀಪ್ರಿಯ ತೀರ್ಥರು ಶೀರೂರು ಮಠದ ಇಪ್ಪತ್ತೈದನೆಯ ಪೀಠಾಧಿಪತಿಗಳು. ದ್ವೈತ ತತ್ತ್ವ ಪ್ರಚಾರಕ್ಕಾಗಿ ಭಾರತದಾದ್ಯಂತ ಅಶೇಷ ತೀರ್ಥಯಾತ್ರೆಯನ್ನು ಕೈಗೊಂಡು, ಹತ್ತು ವರ್ಷಗಳ ಕಾಲ ಸಂಸ್ಥಾನವಾಳಿ ಕ್ರಿ.ಶ. ೧೮೨೯ ರಲ್ಲಿ ಉಡುಪಿಯಲ್ಲಿ ಪರಂಧಾಮ ಹೊಂದಿದರು.
-thumbnailImage: ""
-fullImage: ""
+thumbnailImage: https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/parampara/25-lakshmipriya-teertharu.avif
+fullImage: https://pub-80e0aeff507a41da90321eb9ff4616c7.r2.dev/parampara/25-lakshmipriya-teertharu.avif
 enabled: true
 ---
 

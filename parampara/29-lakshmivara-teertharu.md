@@ -52,7 +52,7 @@ Sri Lakshmivara Teertharu is the twenty-ninth pontiff of Sri Shiroor Matha, affe
 - **Vrindavana Kshetra:** Shiroor Moola Matha
 
 ### Lineage Transition and Initiation
-Following Sri Lakshmindra Teertharu, Sri Lakshmimanojya Teertharu occupied the peetha from 1963 to 1971, encouraging music, painting, literature, and sculpture, and constructing Krishnadharma Chhatra (1963) for Sri Krishna Matha, before relinquishing the peetha and sanyasa in 1971.
+Following Sri Lakshmindra Teertharu, Sri Lakshmimanojya Teertharu occupied the peetha from 1963 to 1971, encouraging music, painting, literature, and sculpture, constructing Krishnadharma Chhatra (1963), Vasanta Mahal, and a small chariot for Sri Krishna Matha, and renovating structures at the Sonda kshetra, before relinquishing the peetha and sanyasa in 1971.
 
 On 2 July 1971, at Udyavara Sode Matha, Sri Lakshmivara Teertharu received sanyasa deeksha from Sri Vishwottama Teertha Swamiji of the dvandva Sri Sode Vadiraja Matha. In his poorvashrama, he was the son of Sri Vittala Acharya and Srimati Kusumamma.
 
@@ -67,6 +67,7 @@ Renowned for his straightforward nature, warm accessibility, and deep responsive
 - **Aritodu Subrahmanya Temple:** Completely renovated the ancient Aritodu Subrahmanya Temple administered by Sode Matha.
 - **Modern Choki Kitchen:** Constructed a spacious, modern cooking complex at the Choki in Sri Krishna Matha.
 - **Swarna Geetharatha:** During his second Paryaya, he offered 300 continuous, unique alankara sevas to Lord Sri Krishna. To commemorate this monumental devotional achievement, he dedicated the legendary golden chariot, *Swarna Geetharatha*, to Lord Krishna.
+- **Additional Contributions (per Matha archives):** Dedicated a **golden pallakki**, sacred ornaments (including crown/jewelry items), and a **golden *mangalarathi* plate** to Sri Mukhyaprana; renovated the **Rajangana** and **Sode Matha** facilities; cleared obstructions along Ratha Beedi for smooth chariot processions; and donated **6 acres of land** for a school.
 
 ### Departure
 Sri Lakshmivara Teertharu attained Vishnu Pada at Shiroor in 2018 (Shalivahana Shaka 1940, Vilambi samvatsara, Ashadha Shukla Saptami).
@@ -81,7 +82,7 @@ Sri Lakshmivara Teertharu attained Vishnu Pada at Shiroor in 2018 (Shalivahana S
 - **ವೃಂದಾವನಸ್ಥರಾದ ಕ್ಷೇತ್ರ:** ಶೀರೂರು
 
 #### ಪೀಠ ಪರಂಪರೆ ಮತ್ತು ದೀಕ್ಷೆ
-ಶ್ರೀ ಲಕ್ಷ್ಮೀಂದ್ರ ತೀರ್ಥರ ನಂತರ ಶ್ರೀ ಲಕ್ಷ್ಮೀಮನೋಜ್ಯ ತೀರ್ಥರು (೧೯೬೩–೧೯೭೧) ಪೀಠವನ್ನು ಅಲಂಕರಿಸಿದ್ದರು. ಇವರು ಸಂಗೀತ, ಚಿತ್ರಕಲೆ, ಸಾಹಿತ್ಯ ಹಾಗೂ ಶಿಲ್ಪಕಲೆಗಳಿಗೆ ಪ್ರೋತ್ಸಾಹ ನೀಡಿದ ಯತಿಗಳು. ಕ್ರಿ.ಶ. ೧೯೬೩ ರಲ್ಲಿ ಕೃಷ್ಣಧರ್ಮ ಛತ್ರವನ್ನು ನಿರ್ಮಿಸಿ ಶ್ರೀ ಕೃಷ್ಣಮಠಕ್ಕೆ ಹಸ್ತಾಂತರಿಸಿದರು. ೧೯೭೧ ರಲ್ಲಿ ಪೀಠ ಮತ್ತು ಸನ್ಯಾಸ ಎರಡನ್ನೂ ತ್ಯಜಿಸಿದರು.
+ಶ್ರೀ ಲಕ್ಷ್ಮೀಂದ್ರ ತೀರ್ಥರ ನಂತರ ಶ್ರೀ ಲಕ್ಷ್ಮೀಮನೋಜ್ಯ ತೀರ್ಥರು (೧೯೬೩–೧೯೭೧) ಪೀಠವನ್ನು ಅಲಂಕರಿಸಿದ್ದರು. ಇವರು ಸಂಗೀತ, ಚಿತ್ರಕಲೆ, ಸಾಹಿತ್ಯ ಹಾಗೂ ಶಿಲ್ಪಕಲೆಗಳಿಗೆ ಪ್ರೋತ್ಸಾಹ ನೀಡಿದ ಯತಿಗಳು. ಕ್ರಿ.ಶ. ೧೯೬೩ ರಲ್ಲಿ ಕೃಷ್ಣಧರ್ಮ ಛತ್ರ, ವಸಂತ ಮಹಲ್ ಹಾಗೂ ಸಣ್ಣ ರಥವನ್ನು ನಿರ್ಮಿಸಿ, ಸೋಂದಾ ಕ್ಷೇತ್ರದ ಜೀರ್ಣೋದ್ಧಾರ ಕಾರ್ಯಗಳನ್ನೂ ಕೈಗೊಂಡರು. ೧೯೭೧ ರಲ್ಲಿ ಪೀಠ ಮತ್ತು ಸನ್ಯಾಸ ಎರಡನ್ನೂ ತ್ಯಜಿಸಿದರು.
 
 ನಂತರ ದಿನಾಂಕ ೦೨/೦೭/೧೯೭೧ ರಂದು ಉದ್ಯಾವರ ಶ್ರೀ ಸೋದೆ ಮಠದಲ್ಲಿ ಶ್ರೀ ಸೋದೆ ಮಠದ ಶ್ರೀ ವಿಶ್ವೋತ್ತಮ ತೀರ್ಥರಿಂದ ಸನ್ಯಾಸ ದೀಕ್ಷೆಯನ್ನು ಪಡೆದು ಶೀರೂರು ಮಠದ ಉತ್ತರಾಧಿಕಾರತ್ವವನ್ನು ಪಡೆದರು. ಇವರ ಪೂರ್ವಾಶ್ರಮದ ತಂದೆ ಶ್ರೀ ವಿಠಲ ಆಚಾರ್ಯ ಹಾಗೂ ತಾಯಿ ಶ್ರೀಮತಿ ಕುಸುಮಮ್ಮ.
 
@@ -95,6 +96,7 @@ Sri Lakshmivara Teertharu attained Vishnu Pada at Shiroor in 2018 (Shalivahana S
 - ಸೋದೆ ಮಠದ ಆಡಳಿತದಲ್ಲಿರುವ ಅರಿತೋಡು ಸುಬ್ರಹ್ಮಣ್ಯ ದೇವಸ್ಥಾನವನ್ನು ಸಂಪೂರ್ಣ ನವೀಕರಿಸಿದರು.
 - ಶ್ರೀ ಕೃಷ್ಣಮಠದ ಚೌಕಿಯಲ್ಲಿ ಸುಸಜ್ಜಿತ ಪಾಕಶಾಲೆಯನ್ನು ನಿರ್ಮಿಸಿದರು.
 - ತಮ್ಮ ದ್ವಿತೀಯ ಪರ್ಯಾಯ ಅವಧಿಯಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣನಿಗೆ ನಿರಂತರ ಮುನ್ನೂರು ದಿನಗಳ ವೈವಿಧ್ಯಮಯ ಅಪೂರ್ವ ಅಲಂಕಾರ ಸೇವೆಯನ್ನು ಸಮರ್ಪಿಸಿ, ಅಲಂಕಾರದ ಸವಿನೆನಪಿಗಾಗಿ ಭವ್ಯವಾದ 'ಸ್ವರ್ಣಗೀತರಥ'ವನ್ನು ನಿರ್ಮಿಸಿ ಶ್ರೀಕೃಷ್ಣನಿಗೆ ಸಮರ್ಪಿಸಿದರು.
+- **ಇತರ ಕೊಡುಗೆಗಳು (ಮಠದ ದಾಖಲೆಗಳ ಪ್ರಕಾರ):** **ಬಂಗಾರದ ಪಲ್ಲಕ್ಕಿ**, ಅಲಂಕಾರ ಆಭರಣಗಳು ಮತ್ತು ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರಿಗೆ **ಬಂಗಾರದ ಮಂಗಳಾರತಿ ತಟ್ಟೆ** ಸಮರ್ಪಣೆ; ರಾಜಾಂಗಣದ ನವೀಕರಣ; ರಥಬೀದಿಯ ಉತ್ಸವಕ್ಕೆ ಇದ್ದ ಅಡಚಣೆಗಳ ನಿವಾರಣೆ; ಹಾಗೂ ಶಾಲೆಗಾಗಿ **೬ ಎಕರೆ ಜಾಗ** ದಾನ ಮಾಡಿದರು.
 
 ಕ್ರಿ.ಶ. ೨೦೧೮ ರಲ್ಲಿ ಶ್ರೀಗಳವರು ಶೀರೂರಿನಲ್ಲಿ ವಿಷ್ಣುಪದವನ್ನು ಸೇರಿದರು.
 
