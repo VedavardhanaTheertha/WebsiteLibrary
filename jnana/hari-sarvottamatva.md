@@ -56,6 +56,7 @@ Sri Madhwacharya rigorously critiques rival theological models:
 - **Critique of Monism (Advaita):** Advaita claims that Brahman is attributeless (Nirguna), formless (Nirakara), and identical with the individual soul, while Ishvara is a lower, empirical appearance (Vyavaharika). Madhwacharya refutes this by showing that the Upanishads declare Brahman to be *Nirguna* only in the sense of being free from the three material Gunas of Prakriti (Sattva, Rajas, Tamas), not devoid of spiritual attributes. A qualityless, passive entity cannot create the cosmos or respond to the cries of devotees.
 - **Critique of Polytheism & Panchopasana:** Equalizing all deities (treating Vishnu, Shiva, Devi, Ganesha, and Surya as equivalent manifestations) is condemned by Sri Madhwacharya as a violation of Vedic Taratamya. While other devatas must be respected as exalted servants of the Lord, equating the servant with the Master is a grave spiritual error.
 - **Critique of Trimurti Equality:** The popular notion that Brahma, Vishnu, and Shiva form an equal triumvirate is dismantled by demonstrating from the Mahabharata and Gita that Brahma and Shiva are created Jivas occupying cosmic posts, whereas Vishnu is the uncreated Supreme Lord who installs them.
+- **Vedic Echo & Universal Welfare:** In Udupi's daily *Veda Parayana* (spanning all four Vedas and the *Sarvamoola Granthas*), the central Vedic teaching upheld is *Hari Sarvottama, Vayu Jivottama*. In Kali Yuga, remembering Hari's supreme name (*Harinamasmarane*) brings immense spiritual merit — one day in Kali equaling a hundred years of tapas in Krita, a year of yajnas in Treta, or a month of charity in Dwapara — fostering *loka kshema*.
 
 ### Devotional Realization in the Udupi Tradition
 
@@ -114,6 +115,7 @@ Thus, Hari Sarvottamatva is not merely an intellectual premise, but the very bre
 ಕಳೆದ ಏಳು ಶತಮಾನಗಳಿಂದ ಉಡುಪಿಯ ಶ್ರೀ ಕೃಷ್ಣ ಮಠವು ಶ್ರೀಹರಿ ಸರ್ವೋತ್ತಮತ್ವದ ಜೀವಂತ ತಾಣವಾಗಿದೆ. ಆಚಾರ್ಯ ಮಧ್ವರು ಸ್ಥಾಪಿಸಿದ ಕಡೆಗೋಲು ಕೃಷ್ಣನ ಮೂರ್ತಿಯು ಈ ಪರಮ ಸತ್ಯದ ಸಾಕಾರ ರೂಪ.
 
 - **ಅವಿಚ್ಛಿನ್ನ ಪೂಜೆ:** ದಿನದ ಹದಿನಾಲ್ಕು ಪೂಜೆಗಳೂ ಶ್ರೀಹರಿಯೊಬ್ಬನನ್ನೇ ಪೂಜಿಸುತ್ತವೆ.
+- **ವೇದ ಪಾರಾಯಣ ಮತ್ತು ನಾಮಸ್ಮರಣೆ:** ಉಡುಪಿಯಲ್ಲಿ ನಿತ್ಯವೂ ನಡೆಯುವ ಚತುರ್ವೇದ ಹಾಗೂ ಸರ್ವಮೂಲ ಗ್ರಂಥಗಳ ಪಾರಾಯಣವು *ಹರಿ ಸರ್ವೋತ್ತಮ, ವಾಯು ಜೀವೋತ್ತಮ* ಎಂಬ ಸಿದ್ಧಾಂತವನ್ನೇ ಸಾರುತ್ತದೆ. ಕಲಿಯುಗದಲ್ಲಿ ಮಾಡುವ ಒಂದು ದಿನದ ಹರಿನಾಮಸ್ಮರಣೆಯು ಕೃತಯುಗದ ನೂರು ವರ್ಷದ ತಪಸ್ಸಿಗೆ, ತ್ರೇತಾಯುಗದ ಒಂದು ವರ್ಷದ ಯಜ್ಞಕ್ಕೆ, ದ್ವಾಪರಯುಗದ ಒಂದು ತಿಂಗಳ ದಾನಕ್ಕೆ ಸಮಾನವಾಗಿ ಲೋಕಕ್ಷೇಮವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.
 - **ಹರಿದಾಸರ ನಾದಸುಧೆ:** ಶ್ರೀ ಪುರಂದರದಾಸರು, ಕನಕದಾಸರು, ವಿಜಯದಾಸರು *\"ಹರಿಯೇ ಸರ್ವೋತ್ತಮ, ಹರಿಯೇ ಜಗನ್ನಾಥ, ಹರಿಯೇ ನಮಗೆ ಗತಿ\"* ಎಂದು ನಾಡಿನಾದ್ಯಂತ ಸಾರಿದರು.
 - **ಅನನ್ಯ ಶರಣಾಗತಿ:** ಹರಿಯೇ ಸರ್ವೋತ್ತಮನೆಂದು ನಂಬಿದ ಭಕ್ತನಿಗೆ ಗ್ರಹದೋಷಗಳ ಭಯವಿಲ್ಲ, ಶತ್ರುಗಳ ಭೀತಿಯಿಲ್ಲ. ಸಕಲವನ್ನೂ ಶ್ರೀಹರಿಗೆ ಅರ್ಪಿಸಿ ಬದುಕುವವನಿಗೆ ಮುಕ್ತಿಯು ಕರತಲಾಮಲಕ.
 

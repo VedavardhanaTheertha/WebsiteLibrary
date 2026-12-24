@@ -43,8 +43,8 @@ description:
   en: Rangapooja illuminated with rows of oil lamps conducted alongside Mahapooja at Mukhyaprana Sannidhi.
   kn: ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ಸನ್ನಿಧಿಯಲ್ಲಿ ಮಧ್ಯಾಹ್ನ ಮಹಾಪೂಜೆಯೊಂದಿಗೆ ಸುಂದರ ದೀಪಾಲಂಕೃತ ರಂಗಪೂಜೆ ನೆರವೇರಿಸುವ ಸೇವೆ.
 significance:
-  en: Dispels deep-rooted fears and fills the home with the radiant light of courage and devotion.
-  kn: ದೀಪಗಳ ರಂಗಪೂಜೆಯಿಂದ ಮನಸ್ಸಿನ ಅಂಧಕಾರ ದೂರವಾಗಿ, ಮುಖ್ಯಪ್ರಾಣರ ಅನುಗ್ರಹದಿಂದ ಸರ್ವಕಾರ್ಯ ಜಯವಾಗುತ್ತದೆ.
+  en: Presenting sanctified panchakajjaya from Lord Ranga/Rama upon a banana leaf encircled by glowing lamps to Sri Mukhyaprana dispels fears and fills the home with light, courage, and combined Hari–Vayu grace.
+  kn: ಶ್ರೀ ರಂಗನ/ರಾಮನ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಮನಸ್ಸಿನ ಅಂಧಕಾರ ದೂರವಾಗಿ, ಪರಿವಾರಕ್ಕೆಲ್ಲರಿಗೂ ಮುಖ್ಯಪ್ರಾಣರ ಅನುಗ್ರಹದಿಂದ ಸರ್ವಕಾರ್ಯ ಜಯವಾಗುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Rangapooja illuminated with rows of oil lamps conducted alongside Mahapooja at M
 
 ### Significance & Spiritual Benefits (English)
 
-Dispels deep-rooted fears and fills the home with the radiant light of courage and devotion.
+Presenting sanctified panchakajjaya from Lord Ranga/Rama upon a banana leaf encircled by glowing lamps to Sri Mukhyaprana dispels fears and fills the home with light, courage, and combined Hari–Vayu grace.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ದೀಪಗಳ ರಂಗಪೂಜೆಯಿಂದ ಮನಸ್ಸಿನ ಅಂಧಕಾರ ದೂರವಾಗಿ, ಮುಖ್ಯಪ್ರಾಣರ ಅನುಗ್ರಹದಿಂದ ಸರ್ವಕಾರ್ಯ ಜಯವಾಗುತ್ತದೆ.
+ಶ್ರೀ ರಂಗನ/ರಾಮನ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಮನಸ್ಸಿನ ಅಂಧಕಾರ ದೂರವಾಗಿ, ಪರಿವಾರಕ್ಕೆಲ್ಲರಿಗೂ ಮುಖ್ಯಪ್ರಾಣರ ಅನುಗ್ರಹದಿಂದ ಸರ್ವಕಾರ್ಯ ಜಯವಾಗುತ್ತದೆ.
 
 ---
 

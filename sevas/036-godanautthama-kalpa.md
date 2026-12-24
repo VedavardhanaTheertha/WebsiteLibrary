@@ -43,8 +43,8 @@ description:
   en: Utthama Kalpa Godana — canonical gifting of an auspicious indigenous milch cow to the Matha.
   kn: ಶಾಸ್ತ್ರೋಕ್ತ ರೀತಿಯಲ್ಲಿ ಉತ್ತಮ ತಳಿಯ ದೇಸಿ ಹಸುವನ್ನು ಮಠದ ಗೋಶಾಲೆಗೆ ಸಮರ್ಪಿಸುವ ಶ್ರೇಷ್ಠ ಗೋಸೇವೆ.
 significance:
-  en: Fulfills vital spiritual obligations and cleanses difficult ancestral and karmic hurdles.
-  kn: ಉತ್ತಮ ಕಲ್ಪದ ಗೋದಾನವು ಶಾಸ್ತ್ರಗಳಲ್ಲಿ ಅತ್ಯುನ್ನತ ಪುಣ್ಯವೆಂದು ಕೊಂಡಾಡಲ್ಪಟ್ಟಿದೆ.
+  en: Fulfills vital spiritual obligations and serves as prayashchitta — offered directly to Gopala Krishna at the Matha Goshala, where Earth took cow form and Goddess Lakshmi dwells. Among the three scriptural grades (uttama, madhyama, adhama), Uttama Kalpa is the highest.
+  kn: ಭೂಮಿದೇವಿಯೇ ಗೋರೂಪ ತಾಳಿದ ಕಾರಣ ಹಾಗೂ ಗೋವಿನಲ್ಲಿ ಲಕ್ಷ್ಮೀ ಸನ್ನಿಧಾನವಿರುವುದರಿಂದ ಮಠದ ಗೋಶಾಲೆಯಲ್ಲಿ ನೇರವಾಗಿ ಗೋಪಾಲಕೃಷ್ಣನಿಗೆ ಸಲ್ಲಿಸುವ ಉತ್ತಮ ಕಲ್ಪದ ಗೋದಾನವು (ಉತ್ತಮ, ಮಧ್ಯಮ, ಅಧಮ ವಿಧಗಳಲ್ಲಿ) ಪ್ರಾಯಶ್ಚಿತ್ತ ಹಾಗೂ ಅತ್ಯುನ್ನತ ಪುಣ್ಯವೆಂದು ಕೊಂಡಾಡಲ್ಪಟ್ಟಿದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Utthama Kalpa Godana — canonical gifting of an auspicious indigenous milch cow
 
 ### Significance & Spiritual Benefits (English)
 
-Fulfills vital spiritual obligations and cleanses difficult ancestral and karmic hurdles.
+Fulfills vital spiritual obligations and serves as prayashchitta — offered directly to Gopala Krishna at the Matha Goshala, where Earth took cow form and Goddess Lakshmi dwells. Among the three scriptural grades (uttama, madhyama, adhama), Uttama Kalpa is the highest.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಉತ್ತಮ ಕಲ್ಪದ ಗೋದಾನವು ಶಾಸ್ತ್ರಗಳಲ್ಲಿ ಅತ್ಯುನ್ನತ ಪುಣ್ಯವೆಂದು ಕೊಂಡಾಡಲ್ಪಟ್ಟಿದೆ.
+ಭೂಮಿದೇವಿಯೇ ಗೋರೂಪ ತಾಳಿದ ಕಾರಣ ಹಾಗೂ ಗೋವಿನಲ್ಲಿ ಲಕ್ಷ್ಮೀ ಸನ್ನಿಧಾನವಿರುವುದರಿಂದ ಮಠದ ಗೋಶಾಲೆಯಲ್ಲಿ ನೇರವಾಗಿ ಗೋಪಾಲಕೃಷ್ಣನಿಗೆ ಸಲ್ಲಿಸುವ ಉತ್ತಮ ಕಲ್ಪದ ಗೋದಾನವು (ಉತ್ತಮ, ಮಧ್ಯಮ, ಅಧಮ ವಿಧಗಳಲ್ಲಿ) ಪ್ರಾಯಶ್ಚಿತ್ತ ಹಾಗೂ ಅತ್ಯುನ್ನತ ಪುಣ್ಯವೆಂದು ಕೊಂಡಾಡಲ್ಪಟ್ಟಿದೆ.
 
 ---
 

@@ -43,8 +43,8 @@ description:
   en: All-day devotion from early dawn Ushakala Pooja to night Shayanotsava across all 14 daily worship rituals.
   kn: ಬೆಳಗಿನ ಉಷಃಕಾಲ ಪೂಜೆಯಿಂದ ರಾತ್ರಿಯ ಶಯನೋತ್ಸವದವರೆಗೆ ದಿನದ ಎಲ್ಲಾ ೧೪ ಪೂಜೆಗಳಲ್ಲಿ ಪೂರ್ಣ ದಿನ ಭಾಗವಹಿಸುವ ಸೇವೆ.
 significance:
-  en: Experiencing the complete cycle of divine worship established by Sri Madhwacharya in a single day.
-  kn: ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರು ವಿಧಿಸಿದ ನಿತ್ಯದ ಹದಿನಾಲ್ಕು ಪೂಜೆಗಳಲ್ಲಿ ಬೆಳಗಿನಿಂದ ರಾತ್ರಿಯವರೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತೊಡಗಿಕೊಳ್ಳುವ ಸೇವೆ.
+  en: Experiencing the complete dawn-to-dusk cycle of divine worship established by Sri Madhwacharya in a single day — from waking the Lord, panchamrita and teertha abhisheka, alankara, and mahapooja naivedya to uttara pooja, chamara seva, rathotsava, and thottilu pooja.
+  kn: ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರು ವಿಧಿಸಿದ ನಿತ್ಯದ ಪೂಜಾ ಕ್ರಮದಲ್ಲಿ ಸೂರ್ಯೋದಯದಿಂದ ಸೂರ್ಯಾಸ್ತದವರೆಗೆ — ಸುಪ್ರಭಾತ, ಪಂಚಾಮೃತ ಹಾಗೂ ತೀರ್ಥಾಭಿಷೇಕ, ಅಲಂಕಾರ, ಮಹಾಪೂಜೆ-ನೈವೇದ್ಯ, ಉತ್ತರ ಪೂಜೆ, ಚಾಮರ ಸೇವೆ, ರಥೋತ್ಸವ ಮತ್ತು ತೊಟ್ಟಿಲ ಪೂಜೆಗಳವರೆಗೆ — ಸಂಪೂರ್ಣವಾಗಿ ತೊಡಗಿಕೊಳ್ಳುವ ವಿಶಿಷ್ಟ ಸೇವೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ All-day devotion from early dawn Ushakala Pooja to night Shayanotsava across all
 
 ### Significance & Spiritual Benefits (English)
 
-Experiencing the complete cycle of divine worship established by Sri Madhwacharya in a single day.
+Experiencing the complete dawn-to-dusk cycle of divine worship established by Sri Madhwacharya in a single day — from waking the Lord, panchamrita and teertha abhisheka, alankara, and mahapooja naivedya to uttara pooja, chamara seva, rathotsava, and thottilu pooja.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರು ವಿಧಿಸಿದ ನಿತ್ಯದ ಹದಿನಾಲ್ಕು ಪೂಜೆಗಳಲ್ಲಿ ಬೆಳಗಿನಿಂದ ರಾತ್ರಿಯವರೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತೊಡಗಿಕೊಳ್ಳುವ ಸೇವೆ.
+ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರು ವಿಧಿಸಿದ ನಿತ್ಯದ ಪೂಜಾ ಕ್ರಮದಲ್ಲಿ ಸೂರ್ಯೋದಯದಿಂದ ಸೂರ್ಯಾಸ್ತದವರೆಗೆ — ಸುಪ್ರಭಾತ, ಪಂಚಾಮೃತ ಹಾಗೂ ತೀರ್ಥಾಭಿಷೇಕ, ಅಲಂಕಾರ, ಮಹಾಪೂಜೆ-ನೈವೇದ್ಯ, ಉತ್ತರ ಪೂಜೆ, ಚಾಮರ ಸೇವೆ, ರಥೋತ್ಸವ ಮತ್ತು ತೊಟ್ಟಿಲ ಪೂಜೆಗಳವರೆಗೆ — ಸಂಪೂರ್ಣವಾಗಿ ತೊಡಗಿಕೊಳ್ಳುವ ವಿಶಿಷ್ಟ ಸೇವೆ.
 
 ---
 

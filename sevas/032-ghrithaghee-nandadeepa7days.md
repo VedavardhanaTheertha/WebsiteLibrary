@@ -43,8 +43,8 @@ description:
   en: Consecrated Ghritha (Pure Ghee) Nandadeepa burning perpetually for 7 days in the sanctum sanctorum.
   kn: ಶ್ರೀ ಕೃಷ್ಣನ ಗರ್ಭಗುಡಿಯಲ್ಲಿ ಏಳು ದಿನಗಳ ಕಾಲ ನಿರಂತರವಾಗಿ ಬೆಳಗುವ ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪದ ನಂದಾದೀಪ ಸಮರ್ಪಣೆ.
 significance:
-  en: Dissipating spiritual darkness and lighting the eternal flame of wisdom and peace in the family.
-  kn: ಜ್ಞಾನಜ್ಯೋತಿಯಾದ ನಂದಾದೀಪವನ್ನು ೭ ದಿನಗಳ ಕಾಲ ಬೆಳಗಿಸುವುದರಿಂದ ಅಜ್ಞಾನ ಕಳೆದು ಜೀವನದಲ್ಲಿ ಬೆಳಕು ಮೂಡುತ್ತದೆ.
+  en: Supporting the sacred bhadradeepa lit by Acharya Madhwa over 800 years ago, offering pure cow ghee dissipates spiritual darkness with the light of jnana and keeps the lamp of peace and grace burning brightly in the devotee's home.
+  kn: ಆಚಾರ್ಯ ಮಧ್ವರು 800 ವರ್ಷಗಳ ಹಿಂದೆ ಬೆಳಗಿಸಿಟ್ಟ ಅಖಂಡ ಭದ್ರದೀಪಕ್ಕೆ ಶುದ್ಧ ತುಪ್ಪದ ನಂದಾದೀಪ ಸೇವೆ ನೀಡುವುದರಿಂದ ಅಜ್ಞಾನದ ಅಂಧಕಾರ ಕಳೆದು ಜ್ಞಾನದ ಬೆಳಕು ಹರಿದು, ಭಕ್ತರ ಮನೆಯ ನಂದಾದೀಪವು ಸದಾ ಬೆಳಗುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Consecrated Ghritha (Pure Ghee) Nandadeepa burning perpetually for 7 days in the
 
 ### Significance & Spiritual Benefits (English)
 
-Dissipating spiritual darkness and lighting the eternal flame of wisdom and peace in the family.
+Supporting the sacred bhadradeepa lit by Acharya Madhwa over 800 years ago, offering pure cow ghee dissipates spiritual darkness with the light of jnana and keeps the lamp of peace and grace burning brightly in the devotee's home.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಜ್ಞಾನಜ್ಯೋತಿಯಾದ ನಂದಾದೀಪವನ್ನು ೭ ದಿನಗಳ ಕಾಲ ಬೆಳಗಿಸುವುದರಿಂದ ಅಜ್ಞಾನ ಕಳೆದು ಜೀವನದಲ್ಲಿ ಬೆಳಕು ಮೂಡುತ್ತದೆ.
+ಆಚಾರ್ಯ ಮಧ್ವರು 800 ವರ್ಷಗಳ ಹಿಂದೆ ಬೆಳಗಿಸಿಟ್ಟ ಅಖಂಡ ಭದ್ರದೀಪಕ್ಕೆ ಶುದ್ಧ ತುಪ್ಪದ ನಂದಾದೀಪ ಸೇವೆ ನೀಡುವುದರಿಂದ ಅಜ್ಞಾನದ ಅಂಧಕಾರ ಕಳೆದು ಜ್ಞಾನದ ಬೆಳಕು ಹರಿದು, ಭಕ್ತರ ಮನೆಯ ನಂದಾದೀಪವು ಸದಾ ಬೆಳಗುತ್ತದೆ.
 
 ---
 

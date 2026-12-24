@@ -43,8 +43,8 @@ description:
   en: Madhyama Kalpa Godana offering for the care and upkeep of indigenous cattle at Krishna Matha.
   kn: ಗೋಸಂರಕ್ಷಣೆಗೆ ಶಾಸ್ತ್ರೋಕ್ತ ಮಧ್ಯಮ ಕಲ್ಪದ ಗೋದಾನ ಸಮರ್ಪಣೆ ಮಾಡುವ ಸೇವೆ.
 significance:
-  en: Earns the sacred merit of cow protection and dispels planetary obstacles.
-  kn: ಗೋರಕ್ಷಣೆ ಮತ್ತು ಗೋಸೇವೆಯ ಪುಣ್ಯವನ್ನು ತಂದುಕೊಡುವ ಮಧ್ಯಮ ಕಲ್ಪದ ಸೇವೆ.
+  en: Earns the sacred merit of cow protection and serves as prayashchitta — offered directly to Gopala Krishna at the Matha Goshala among the three scriptural grades (uttama, madhyama, adhama), honoring Lakshmi's presence within the cow.
+  kn: ಗೋವಿನಲ್ಲಿ ಲಕ್ಷ್ಮೀ ಸನ್ನಿಧಾನವಿರುವುದರಿಂದ ಮಠದ ಗೋಶಾಲೆಯಲ್ಲಿ ಗೋಪಾಲಕೃಷ್ಣನಿಗೆ ಸಲ್ಲಿಸುವ ಮಧ್ಯಮ ಕಲ್ಪದ ಗೋದಾನವು (ಉತ್ತಮ, ಮಧ್ಯಮ, ಅಧಮ ವಿಧಗಳಲ್ಲಿ) ಗೋರಕ್ಷಣೆ, ಪ್ರಾಯಶ್ಚಿತ್ತ ಹಾಗೂ ಗೋಸೇವೆಯ ಮಹಾಪುಣ್ಯವನ್ನು ತಂದುಕೊಡುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Madhyama Kalpa Godana offering for the care and upkeep of indigenous cattle at K
 
 ### Significance & Spiritual Benefits (English)
 
-Earns the sacred merit of cow protection and dispels planetary obstacles.
+Earns the sacred merit of cow protection and serves as prayashchitta — offered directly to Gopala Krishna at the Matha Goshala among the three scriptural grades (uttama, madhyama, adhama), honoring Lakshmi's presence within the cow.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಗೋರಕ್ಷಣೆ ಮತ್ತು ಗೋಸೇವೆಯ ಪುಣ್ಯವನ್ನು ತಂದುಕೊಡುವ ಮಧ್ಯಮ ಕಲ್ಪದ ಸೇವೆ.
+ಗೋವಿನಲ್ಲಿ ಲಕ್ಷ್ಮೀ ಸನ್ನಿಧಾನವಿರುವುದರಿಂದ ಮಠದ ಗೋಶಾಲೆಯಲ್ಲಿ ಗೋಪಾಲಕೃಷ್ಣನಿಗೆ ಸಲ್ಲಿಸುವ ಮಧ್ಯಮ ಕಲ್ಪದ ಗೋದಾನವು (ಉತ್ತಮ, ಮಧ್ಯಮ, ಅಧಮ ವಿಧಗಳಲ್ಲಿ) ಗೋರಕ್ಷಣೆ, ಪ್ರಾಯಶ್ಚಿತ್ತ ಹಾಗೂ ಗೋಸೇವೆಯ ಮಹಾಪುಣ್ಯವನ್ನು ತಂದುಕೊಡುತ್ತದೆ.
 
 ---
 

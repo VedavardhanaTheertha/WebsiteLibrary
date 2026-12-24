@@ -54,6 +54,7 @@ In the Seventh Skandha, through the dialogue of Bhakta Prahlada, the Bhagavatam 
 In the *Bhagavata Tatparya Nirnaya*, Sri Madhwacharya integrates these nine limbs into the daily sadhana of Tattvavada:
 - Devotion is not blind emotionalism; it is defined as: *"Mahatmya-jnana-poorvastu sudrudhah sarvato'dhikah | Sneho bhaktiriti prokthastaya muktirna chanyatha ||"* (Love for the Lord that surpasses all other affections, anchored firmly in an unshakeable knowledge of His supreme majesty—that alone is called Bhakti, and through that alone is liberation achieved).
 - At the Udupi Sri Krishna Matha, the Bhagavata Tatparya is chanted daily during the morning worship hours. The Haridasas of Karnataka internalized its teachings, translating its deep theological verses into Kannada Devaranamas that touched the hearts of millions.
+- **Serving Vaishnavas & Listening to Pravachana:** Temple discourses emphasize the Bhagavatam teachings *"bhadra pooja padani me — kham vaishnavam"* (the Lord dwells within His devotees, making service to Vaishnavas direct worship of Him) and *"sadyo hridyavarudhyeta kritibhih"* (the Lord swiftly resides in the hearts of those who narrate and listen attentively to His glories).
 
 Thus, the *Bhagavata Tatparya Nirnaya* stands as an immortal guide, steering the devotee safely through intellectual confusion into the boundless ocean of divine love for Lord Sri Krishna.
 
@@ -91,5 +92,6 @@ Thus, the *Bhagavata Tatparya Nirnaya* stands as an immortal guide, steering the
 ಏಳನೇ ಸ್ಕಂಧದಲ್ಲಿ ಪ್ರಹ್ಲಾದರಾಜರು ಬೋಧಿಸಿದ **ನವವಿಧ ಭಕ್ತಿ**ಯನ್ನು (ಶ್ರವಣ, ಕೀರ್ತನ, ಸ್ಮರಣ, ಪಾದಸೇವನ, ಅರ್ಚನ, ವಂದನ, ದಾಸ್ಯ, ಸಖ್ಯ, ಆತ್ಮನಿವೇದನ) ಆಚಾರ್ಯ ಮಧ್ವರು ಸಾಧಕನ ನಿತ್ಯ ಜೀವನಕ್ಕೆ ಅಳವಡಿಸಿದ್ದಾರೆ:
 - ತತ್ತ್ವವಾದದಲ್ಲಿ ಭಕ್ತಿಯೆಂದರೆ ಕುರುಡು ಭಾವನೆಯಲ್ಲ; ಭಗವಂತನ ಅನಂತ ಕಲ್ಯಾಣ ಗುಣಗಳ ಮತ್ತು ಮಾಹಾತ್ಮ್ಯದ ಪೂರ್ಣ ಜ್ಞಾನದಿಂದ ಕೂಡಿದ, ಜಗತ್ತಿನ ಸಕಲ ವಸ್ತುಗಳಿಗಿಂತಲೂ ಮಿಗಿಲಾದ ದೃಢವಾದ ಪ್ರೀತಿಯೇ ಭಕ್ತಿ: *"ಮಾಹಾತ್ಮ್ಯ ಜ್ಞಾನಪೂರ್ವಸ್ತು ಸುದೃಢಃ ಸರ್ವತೋಽಧಿಕಃ | ಸ್ನೇಹೋ ಭಕ್ತಿರಿತಿ ಪ್ರೋಕ್ತಸ್ತಯಾ ಮುಕ್ತಿರ್ನ ಚಾನ್ಯಥಾ ||"*
 - ಉಡುಪಿಯ ಶ್ರೀ ಕೃಷ್ಣ ಮಠದಲ್ಲಿ ಭಾಗವತ ತಾತ್ಪರ್ಯ ನಿರ್ಣಯದ ನಿತ್ಯ ಪಾರಾಯಣ ನಡೆಯುತ್ತದೆ. ಕರ್ನಾಟಕದ ಹರಿದಾಸರು ಈ ಗ್ರಂಥದ ಸಾರವನ್ನೇ ಸುಲಲಿತವಾದ ಕನ್ನಡ ದೇವರನಾಮಗಳಾಗಿ ರಚಿಸಿ ಜನಸಾಮಾನ್ಯರಿಗೆ ಹಂಚಿದರು.
+- **ವೈಷ್ಣವ ಸೇವೆ ಮತ್ತು ಪ್ರವಚನ ಶ್ರವಣ:** ಮಠದ ಪ್ರವಚನಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿಸುವ *"ಭದ್ರ ಪೂಜಾ ಪದಾನಿ ಮೇ — ಖಂ ವೈಷ್ಣವಂ"* (ವೈಷ್ಣವರಲ್ಲಿ ಭಗವಂತನಿದ್ದಾನೆ, ಆದ್ದರಿಂದ ಭಕ್ತರ ಸೇವೆಯೇ ಭಗವಂತನ ಪೂಜೆ) ಮತ್ತು *"ಸದ್ಯೋ ಹೃದ್ಯವರುಧ್ಯೇತ ಕೃತಿಭಿಃ"* (ಪ್ರವಚನ ಮಾಡುವವರ ಮತ್ತು ಕೇಳುವವರ ಹೃದಯದಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣನು ಶೀಘ್ರ ಸನ್ನಿಹಿತನಾಗುತ್ತಾನೆ) ಎಂಬ ವಾಕ್ಯಗಳು ಈ ಭಕ್ತಿಯನ್ನು ಜೀವಂತಗೊಳಿಸುತ್ತವೆ.
 
 ಹೀಗೆ ಭಾಗವತ ತಾತ್ಪರ್ಯ ನಿರ್ಣಯವು ಭಕ್ತಿ, ಜ್ಞಾನ ಮತ್ತು ವೈರಾಗ್ಯಗಳನ್ನು ಬೆಸೆಯುವ ಅಮೃತ ಕಾವ್ಯವಾಗಿದ್ದು, ಮುಕ್ತಿಯನ್ನು ಬಯಸುವ ಸಕಲ ಸಾಧಕರಿಗೂ ಪರಮ ದಾರಿದೀಪವಾಗಿದೆ.

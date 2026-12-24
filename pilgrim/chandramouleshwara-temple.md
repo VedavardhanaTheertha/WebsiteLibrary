@@ -58,6 +58,7 @@ During the historic **Paryaya festival** celebrated every two years on January 1
 - In the predawn hours, after completing his holy dip at Danda Tirtha and Madhwa Sarovara, the incoming Paryaya Peetadhipati enters Car Street in a majestic illuminated procession.
 - Before ascending the Sarvajna Peetha in the Krishna Matha, the Swamiji's procession halts at Sri Chandramouleshwara.
 - The Swamiji descends from his palanquin, enters the sanctum, and offers sacred silk vastras, sandalwood paste, and fruits to Lord Chandramouleshwara, praying for divine strength, health, and uninterrupted harmony to fulfill his two-year burden of feeding and worshipping thousands of pilgrims daily.
+- During the annual seven-day **Sapta Utsavas** culminating on Makara Sankramana, Sri Chandramouleshwara (the *Kshetradhipati* of Udupi) rides alongside Sri Anantheshwara on the Mahapooja Ratha in the grand triple-chariot festival with Sri Krishna and Sri Mukhyaprana — symbolizing the joyful gathering of grandfather (Vishnu), son (Mukhyaprana), and grandson (Rudra).
 - It is only after receiving the consecrated flowers (*Nirmalya*) from the priest of Chandramouleshwara that the Swamiji proceeds to Sri Anantheshwara and finally into the sanctum of Lord Sri Krishna.
 
 Sri Chandramouleshwara Temple stands as a timeless beacon of spiritual balance, teaching every pilgrim that true devotion to Lord Sri Krishna begins with deep reverence, humility, and the blessings of the Lord's greatest devotees.
@@ -103,3 +104,5 @@ Sri Chandramouleshwara Temple stands as a timeless beacon of spiritual balance, 
 - ಅಲ್ಲಿಂದ ನಿರ್ಮಾಲ್ಯ ಪ್ರಸಾದವನ್ನು ಸ್ವೀಕರಿಸಿ, ನಂತರ ಅನಂತೇಶ್ವರನ ದರ್ಶನ ಮುಗಿಸಿ ಕೃಷ್ಣ ಮಠಕ್ಕೆ ತೆರಳುತ್ತಾರೆ.
 
 ಹೀಗೆ ಶ್ರೀ ಚಂದ್ರಮೌಳೇಶ್ವರ ದೇವಾಲಯವು ಭಕ್ತಿ, ವಿನಯ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಶಿಸ್ತಿನ ದಿವ್ಯ ಪ್ರವೇಶದ್ವಾರವಾಗಿದ್ದು, ಕೃಷ್ಣನ ಚರಣಕಮಲಗಳನ್ನು ಸೇರಬಯಸುವ ಪ್ರತಿಯೊಬ್ಬ ಯಾತ್ರಿಕನಿಗೂ ದಾರಿದೀಪವಾಗಿದೆ.
+
+ವಾರ್ಷಿಕ ಏಳು ದಿನಗಳ **ಸಪ್ತೋತ್ಸವ** ಹಾಗೂ ಮಕರ ಸಂಕ್ರಮಣದ ತ್ರಿರಥ ಮಹೋತ್ಸವದಲ್ಲಿ ಉಡುಪಿಯ ಕ್ಷೇತ್ರಾಧಿಪತಿ ಚಂದ್ರಮೌಳೀಶ್ವರ ದೇವರು ಅನಂತೇಶ್ವರರೊಂದಿಗೆ ಮಹಾಪೂಜಾ ರಥದಲ್ಲಿ ವಿರಾಜಮಾನರಾಗಿ ಶ್ರೀಕೃಷ್ಣ-ಮುಖ್ಯಪ್ರಾಣರೊಂದಿಗೆ ಪಾಲ್ಗೊಳ್ಳುತ್ತಾರೆ — ಇದು ಅಜ್ಜ (ವಿಷ್ಣು), ಮಗ (ಮುಖ್ಯಪ್ರಾಣ) ಮತ್ತು ಮೊಮ್ಮಗ (ರುದ್ರ) ಸೇರುವ ಹರಿ-ಹರ ಸಂಗಮದ ಉತ್ಸವ.

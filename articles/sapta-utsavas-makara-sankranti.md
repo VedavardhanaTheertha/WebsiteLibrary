@@ -57,9 +57,15 @@ Thick, heavy coir ropes are gripped by the hands of countless eager devotees—k
 
 ### The Chooronmatha and Conclusion: Avabhritha Snana
 
-The morning following Makara Sankranti witnesses the joyous **Chooronmatha** (ceremonial pulverizing of sanctified turmeric and sacred powder) and the grand **Avabhritha Snana** (the concluding purificatory bath). The Utsava Murtis are taken in a solemn, grand procession to the sea beach at Malpe or immersed within the sanctified waters of the Madhwa Sarovara.
+The morning following Makara Sankranti witnesses the joyous **Chooronmatha** (also called **Suvarnotsava** or **Hagalu Theru** — daytime chariot festival) and the grand **Avabhritha Snana** (the concluding purificatory bath). After *avabhritha*, the Matha performs **Palla Pooje** — ceremonial worship offered to a grand mound of sanctified rice (*annada rashi*) — before distributing that sacred *annaprasada* to all assembled devotees. The Utsava Murtis are taken in a solemn, grand procession to the sea beach at Malpe or immersed within the sanctified waters of the Madhwa Sarovara.
 
 As the pontiffs and thousands of devotees immerse themselves in the consecrated waters, seven days of intense spiritual celebration culminate in transcendent peace. The Sapta Utsavas stand as an enduring testimony to the living vitality of Dvaita culture, where philosophy is not merely studied in quiet hermitages, but celebrated openly as a magnificent community festival of universal devotion to Sri Krishna.
+
+### The Family of Deities, Prophecy, and Shiroor Tradition
+
+Unlike temples where a single presiding deity is taken out in procession, Udupi's Sapta Utsavas uniquely unite **four deities** in a grand **Hari–Hara confluence**: Lord Sri Krishna, Sri Mukhyaprana, Sri Anantheshwara, and Sri Chandramouleshwara (Rudra, the *Kshetradhipati* of Udupi — named after *"Udu"*, meaning stars, and *"pa"*, their lord Chandra, who performed penance here). In devotional parlance, it is a festival of the **grandfather, father, and grandson** — the Supreme Lord, Mukhyaprana (destined for the Brahma position), and Rudra (son of Brahma) — drawing families together in celebration.
+
+Traditional accounts also recall that on Makara Sankramana at the **Anantheshwara Temple**, a divinely possessed devotee once stood upon a pillar and proclaimed the impending advent of a great teacher who would restore Dharma — foretelling the incarnation of Acharya Madhwa. In the **Shiroor Paryaya**, in accordance with *Prashnashastra* and Acharya Madhva's consecration injunction (*pratishtha vidhi*), the grand Saptotsava is observed **once annually** culminating on Makara Sankranti.
 
 ---
 
@@ -100,6 +106,12 @@ As the pontiffs and thousands of devotees immerse themselves in the consecrated 
 
 ### ಚೂರ್ಣೋತ್ಸವ ಮತ್ತು ಅವಭೃತ ಸ್ನಾನ
 
-ಮಕರ ಸಂಕ್ರಾಂತಿಯ ಮರುದಿನ ಮುಂಜಾನೆ ಪಾವನ **ಚೂರ್ಣೋತ್ಸವ** ಮತ್ತು **ಅವಭೃತ ಸ್ನಾನ** ನೆರವೇರುತ್ತದೆ. ದೇವರ ಪವಿತ್ರ ವಸಂತೋತ್ಸವದ ನಂತರ, ಉತ್ಸವ ಮೂರ್ತಿಗಳನ್ನು ಮಲ್ಪೆ ಸಮುದ್ರಕ್ಕೆ ಅಥವಾ ಮಧ್ವ ಸರೋವರಕ್ಕೆ ಕೊಂಡೊಯ್ದು ತೀರ್ಥಸ್ನಾನವನ್ನು ಮಾಡಿಸಲಾಗುತ್ತದೆ.
+ಮಕರ ಸಂಕ್ರಾಂತಿಯ ಮರುದಿನ (ಜನವರಿ 15) ಮುಂಜಾನೆ ಪಾವನ **ಚೂರ್ಣೋತ್ಸವ** (ಇದನ್ನು **ಸುವರ್ಣೋತ್ಸವ** ಅಥವಾ **ಹಗಲು ತೇರು** ಎಂದೂ ಕರೆಯುತ್ತಾರೆ) ಮತ್ತು **ಅವಭೃತ ಸ್ನಾನ** ನೆರವೇರುತ್ತದೆ. ಅವಭೃತದ ಬಳಿಕ ಅನ್ನದ ರಾಶಿಗೆ **ಪಲ್ಲಪೂಜೆ** ಸಲ್ಲಿಸಿ, ಆ ಅನ್ನಪ್ರಸಾದವನ್ನು ಸಮಸ್ತ ಭಕ್ತರಿಗೂ ವಿತರಿಸಲಾಗುತ್ತದೆ. ದೇವರ ಪವಿತ್ರ ವಸಂತೋತ್ಸವದ ನಂತರ, ಉತ್ಸವ ಮೂರ್ತಿಗಳನ್ನು ಮಲ್ಪೆ ಸಮುದ್ರಕ್ಕೆ ಅಥವಾ ಮಧ್ವ ಸರೋವರಕ್ಕೆ ಕೊಂಡೊಯ್ದು ತೀರ್ಥಸ್ನಾನವನ್ನು ಮಾಡಿಸಲಾಗುತ್ತದೆ.
 
 ಯತಿವರ್ಯರು ಮತ್ತು ಭಕ್ತಾದಿಗಳು ಪವಿತ್ರ ಜಲದಲ್ಲಿ ಮುಳುಗೆದ್ದು ಪುನೀತರಾಗುವುದರೊಂದಿಗೆ ಏಳು ದಿನಗಳ ಈ ಮಹಾ ಮಹೋತ್ಸವವು ಮಂಗಳಕರವಾಗಿ ಮುಕ್ತಾಯಗೊಳ್ಳುತ್ತದೆ. ಈ ಸಪ್ತೋತ್ಸವಗಳು ಕೇವಲ ಜಾತ್ರೆಯಲ್ಲ; ಶ್ರೀಹರಿಯ ಕರುಣೆಯನ್ನು ಸಾರುವ ಮತ್ತು ಸಮಸ್ತ ಸಮಾಜವನ್ನು ಭಕ್ತಿ ಸೂತ್ರದಲ್ಲಿ ಬೆಸೆಯುವ ಅನನ್ಯ ಧಾರ್ಮಿಕ ವೈಭವವಾಗಿದೆ.
+
+### ಹರಿ-ಹರ ಸಂಗಮ, ಅಜ್ಜ-ಮೊಮ್ಮಗನ ಉತ್ಸವ ಮತ್ತು ಶೀರೂರು ಸಂಪ್ರದಾಯ
+
+ಸಾಮಾನ್ಯ ದೇವಸ್ಥಾನಗಳಲ್ಲಿ ಒಬ್ಬ ಪ್ರಧಾನ ದೇವರಿಗೆ ಮಾತ್ರ ಉತ್ಸವ ನಡೆದರೆ, ಉಡುಪಿಯ ಸಪ್ತೋತ್ಸವದಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣ, ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ, ಶ್ರೀ ಅನಂತೇಶ್ವರ ಮತ್ತು ಶ್ರೀ ಚಂದ್ರಮೌಳೀಶ್ವರ ಹೀಗೆ **ನಾಲ್ಕು ದೇವತೆಗಳ ಸಂಗಮ** ನಡೆಯುತ್ತದೆ. "ಉಡು" ಎಂದರೆ ನಕ್ಷತ್ರ, ಅವುಗಳ ಅಧಿಪತಿ "ಉಡುಪ" (ಚಂದ್ರ) ತಪಸ್ಸು ಮಾಡಿ ಶಾಪವಿಮುಕ್ತನಾದ ಕ್ಷೇತ್ರವೇ ಉಡುಪಿ; ಇಲ್ಲಿನ ಕ್ಷೇತ್ರಾಧಿಪತಿ ಚಂದ್ರಮೌಳೀಶ್ವರ (ರುದ್ರದೇವರು). ಒಂದು ಅರ್ಥದಲ್ಲಿ ಇದು ಭಗವಂತ (ಅಜ್ಜ), ಬ್ರಹ್ಮ ಪದವಿಗೇರುವ ಮುಖ್ಯಪ್ರಾಣ (ಮಗ) ಮತ್ತು ಬ್ರಹ್ಮಪುತ್ರ ರುದ್ರ (ಮೊಮ್ಮಗ) — ಇಡೀ ಸಂಸಾರ ಸಮೇತವಾಗಿ ನಡೆಯುವ ಅಪೂರ್ವ ಉತ್ಸವ.
+
+ಅನಂತೇಶ್ವರ ದೇವಸ್ಥಾನದಲ್ಲಿ ಮಕರ ಸಂಕ್ರಮಣದಂದೇ ಒಬ್ಬ ಭಕ್ತನಿಗೆ ಆವೇಶವಾಗಿ ಸ್ತಂಭದ ಮೇಲೆ ನಿಂತು "ಧರ್ಮೋದ್ಧಾರಕ್ಕಾಗಿ ಅಪೂರ್ವ ಮಹಾಪುರುಷರು ಅವತರಿಸುತ್ತಾರೆ" ಎಂದು ಘೋಷಿಸಿದ ಪ್ರತೀತಿಯೂ ಇದೆ — ಅದೇ ಆಚಾರ್ಯ ಮಧ್ವರ ಅವತಾರ ಸೂಚನೆ. ಶೀರೂರು ಪರ್ಯಾಯದಲ್ಲಿ ಆಚಾರ್ಯ ಮಧ್ವರ ಪ್ರತಿಷ್ಠಾ ವಿಧಿ ಹಾಗೂ ಪ್ರಶ್ನಶಾಸ್ತ್ರದ ಪ್ರಕಾರ ವರ್ಷಕ್ಕೆ **ಒಮ್ಮೆ ಮಾತ್ರ** ಮಕರ ಸಂಕ್ರಮಣದಲ್ಲಿ ಸಪ್ತೋತ್ಸವ ಮತ್ತು ತ್ರಿರಥ ಮಹೋತ್ಸವ ನೆರವೇರುತ್ತದೆ.

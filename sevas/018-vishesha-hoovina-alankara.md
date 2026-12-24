@@ -43,8 +43,8 @@ description:
   en: Spectacular whole-sanctum floral decoration adorning Lord Sri Krishna and His sanctum with fragrant flowers.
   kn: ಶ್ರೀ ಕೃಷ್ಣನ ಗರ್ಭಗುಡಿ ಹಾಗೂ ಮಂಟಪವನ್ನು ಅಪರೂಪದ ಸುಗಂಧ ಭರಿತ ಪುಷ್ಪಗಳಿಂದ ಅದ್ಧೂರಿಯಾಗಿ ಶೃಂಗರಿಸುವ ಸೇವೆ.
 significance:
-  en: Surrendering nature's finest blossoms to Lord Krishna, creating divine visual and spiritual bliss.
-  kn: ಸುಗಂಧಭರಿತ ವರ್ಣರಂಜಿತ ಹೂವುಗಳಿಂದ ಶ್ರೀಕೃಷ್ಣನನ್ನು ಅಲಂಕರಿಸಿ, ನೇತ್ರಾನಂದ ಮತ್ತು ಭಕ್ತಿಭಾವವನ್ನು ಹೆಚ್ಚಿಸುವುದು.
+  en: '"Alankarapriyo Vishnuh" and "Patram pushpam phalam toyam" — surrendering nature''s finest blossoms with devotion pleases Lord Krishna deeply, as seen in Gajendra Moksha (the single lotus offered to Narayana) and Sudama the florist of Mathura blessed by Krishna and Balarama.'
+  kn: '"ಅಲಂಕಾರಪ್ರಿಯೋ ವಿಷ್ಣುಃ" ಮತ್ತು "ಪತ್ರಂ ಪುಷ್ಪಂ ಫಲಂ ತೋಯಂ ಯೋ ಮೇ ಭಕ್ತ್ಯಾ ಪ್ರಯಚ್ಛತಿ" ಎಂಬಂತೆ ಭಕ್ತಿಯಿಂದ ಅರ್ಪಿಸುವ ಹೂವು ಶ್ರೀಕೃಷ್ಣನಿಗೆ ಅತ್ಯಂತ ಪ್ರಿಯ. ಗಜೇಂದ್ರ ಮೋಕ್ಷದ ಕಮಲ ಸಮರ್ಪಣೆ ಹಾಗೂ ಮಥುರೆಯ ಹೂವಾಡಿಗ ಸುಧಾಮನಿಗೆ ಕೃಷ್ಣ-ಬಲರಾಮರು ನೀಡಿದ ಅನುಗ್ರಹಗಳು ಪುಷ್ಪ ಸೇವೆಯ ಮಹಿಮೆಯನ್ನು ಸಾರುತ್ತವೆ.'
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Spectacular whole-sanctum floral decoration adorning Lord Sri Krishna and His sa
 
 ### Significance & Spiritual Benefits (English)
 
-Surrendering nature's finest blossoms to Lord Krishna, creating divine visual and spiritual bliss.
+"Alankarapriyo Vishnuh" and "Patram pushpam phalam toyam" — surrendering nature's finest blossoms with devotion pleases Lord Krishna deeply, as seen in Gajendra Moksha (the single lotus offered to Narayana) and Sudama the florist of Mathura blessed by Krishna and Balarama.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಸುಗಂಧಭರಿತ ವರ್ಣರಂಜಿತ ಹೂವುಗಳಿಂದ ಶ್ರೀಕೃಷ್ಣನನ್ನು ಅಲಂಕರಿಸಿ, ನೇತ್ರಾನಂದ ಮತ್ತು ಭಕ್ತಿಭಾವವನ್ನು ಹೆಚ್ಚಿಸುವುದು.
+"ಅಲಂಕಾರಪ್ರಿಯೋ ವಿಷ್ಣುಃ" ಮತ್ತು "ಪತ್ರಂ ಪುಷ್ಪಂ ಫಲಂ ತೋಯಂ ಯೋ ಮೇ ಭಕ್ತ್ಯಾ ಪ್ರಯಚ್ಛತಿ" ಎಂಬಂತೆ ಭಕ್ತಿಯಿಂದ ಅರ್ಪಿಸುವ ಹೂವು ಶ್ರೀಕೃಷ್ಣನಿಗೆ ಅತ್ಯಂತ ಪ್ರಿಯ. ಗಜೇಂದ್ರ ಮೋಕ್ಷದ ಕಮಲ ಸಮರ್ಪಣೆ ಹಾಗೂ ಮಥುರೆಯ ಹೂವಾಡಿಗ ಸುಧಾಮನಿಗೆ ಕೃಷ್ಣ-ಬಲರಾಮರು ನೀಡಿದ ಅನುಗ್ರಹಗಳು ಪುಷ್ಪ ಸೇವೆಯ ಮಹಿಮೆಯನ್ನು ಸಾರುತ್ತವೆ.
 
 ---
 

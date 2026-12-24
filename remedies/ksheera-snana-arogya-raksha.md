@@ -69,7 +69,7 @@ After partaking of the Ksheera Teertha, patients and caregivers consistently rep
 
 #### Conclusion (Gentle Call to Action)
 
-If you or someone in your family is navigating health challenges or feeling physically depleted, take one supportive spiritual step this week. Offer a cup of fresh, warm milk before Sri Krishna with sincere prayers for recovery, and drink the teertha with mindful faith. To connect your prayers directly with the sanctum in Udupi, you can book a [Ksheerabhisheka Seva](/sevas#seva-049-ksheerabhisheka) or [Panchamruthabhisheka](/sevas#seva-044-panchamruthabhisheka) to invoke the loving, healing embrace of Lord Sri Krishna.
+If you or someone in your family is navigating health challenges or feeling physically depleted, take one supportive spiritual step this week. Offer a cup of fresh, warm milk before Sri Krishna with sincere prayers for recovery, and drink the teertha with mindful faith. At Sri Krishna Matha, daily **panchamrutha abhisheka** (milk, curd, cow ghee, honey, jaggery), **phala panchamrutha** (tender coconut and banana), and **ksheerabhisheka** to the Saligrama shila purify impurities and restore serenity. To connect your prayers directly with the sanctum in Udupi, you can book a [Ksheerabhisheka Seva](/sevas#seva-049-ksheerabhisheka) or [Panchamruthabhisheka](/sevas#seva-044-panchamruthabhisheka) to invoke the loving, healing embrace of Lord Sri Krishna.
 
 ---
 
@@ -108,6 +108,7 @@ If you or someone in your family is navigating health challenges or feeling phys
 3. **ಮೂರನೇ ಹಂತ: ಪವಿತ್ರ ಕ್ಷೀರ ತೀರ್ಥ ಸ್ವೀಕಾರ**
    - ಅಭಿಷೇಕವಾದ ನಂತರ ಆ ಪವಿತ್ರ ಹಾಲಿನ ತೀರ್ಥವನ್ನು ಬಲಗೈಯಲ್ಲಿ ಅತ್ಯಂತ ಭಕ್ತಿಯಿಂದ ಸ್ವೀಕರಿಸಿ, ಕಣ್ಣಿಗೆ ಮುಟ್ಟಿಸಿಕೊಂಡು ಕುಡಿಯಿರಿ.
    - ಇದು ಕೇವಲ ಹಾಲಲ್ಲ, ಸಾಕ್ಷಾತ್ ಭವ ರೋಗ ವೈದ್ಯನಾದ ಶ್ರೀಕೃಷ್ಣನ ಪ್ರಸಾದ ರೂಪಿಯಾದ ದಿವ್ಯೌಷಧ.
+   - ಉಡುಪಿ ಕೃಷ್ಣ ಮಠದಲ್ಲಿ ನಿತ್ಯವೂ ಹಾಲು, ಮೊಸರು, ದನದ ತುಪ್ಪ, ಜೇನುತುಪ್ಪ, ಬೆಲ್ಲದ **ಪಂಚಾಮೃತ ಅಭಿಷೇಕ**, ಎಳನೀರು-ಬಾಳೆಹಣ್ಣಿನ **ಫಲ ಪಂಚಾಮೃತ** ಹಾಗೂ ಸಾಲಗ್ರಾಮ ಶಿಲೆಗೆ **ಕ್ಷೀರಾಭಿಷೇಕ** ನೆರವೇರುತ್ತದೆ. ಬೆಣ್ಣೆಗೆ (*ನವನೀತ*) ಅಭಿಮಾನಿಯಾದ ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರ ಸಾನ್ನಿಧ್ಯದಿಂದಾಗಿ ಹಾಲು-ಬೆಣ್ಣೆ ಸಮರ್ಪಣೆಯು ಕೃಷ್ಣ ಹಾಗೂ ಪ್ರಾಣದೇವರ ಇಬ್ಬರ ಅನುಗ್ರಹವನ್ನೂ ನೀಡುತ್ತದೆ. ಇದು ಮೈಲಿಗೆ ಮತ್ತು ಅನಾರೋಗ್ಯವನ್ನು ದೂರ ಮಾಡಿ ಜೀವನವನ್ನು ಅಮೃತದತ್ತ ಕೊಂಡೊಯ್ಯುತ್ತದೆ.
    - *ಸಂಬಂಧಿತ ಸೇವೆಗಳು:* ಉಡುಪಿ ಶ್ರೀಕೃಷ್ಣನ ಸನ್ನಿಧಿಗೆ ನಿತ್ಯವೂ ಭಕ್ತರು [ಕ್ಷೀರಾಭಿಷೇಕ ಸೇವೆ](/sevas#seva-049-ksheerabhisheka), [ಪಂಚಾಮೃತಾಭಿಷೇಕ ಸೇವೆ](/sevas#seva-044-panchamruthabhisheka), ಅಥವಾ [ಹಾಲು ಬೆಣ್ಣೆ ಸಮರ್ಪಣೆ](/sevas#seva-053-halu-bennemilk-buttersamarpane) ಸಲ್ಲಿಸಿ ಆರೋಗ್ಯ ಪ್ರಾಪ್ತಿಗಾಗಿ ಪ್ರಾರ್ಥಿಸುತ್ತಾರೆ.
 
 #### ೩. ಆಂತರಿಕ ಅನುಭವ ಮತ್ತು ಚೇತರಿಕೆ

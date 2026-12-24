@@ -56,6 +56,7 @@ A unique dimension of Vayu Tattva in Madhwa philosophy is the absolute, unblemis
 - **No Spiritual Demotion:** Unlike Indra, Chandra, or other celestial deities who occasionally fall victim to curses, illusions, or lapses of judgment recorded in the Puranas, Sri Mukhyaprana is eternally free from demonic illusion (*Asura-vimohana*). His devotion to Sri Hari is uninterrupted (*Avicchinna Bhakti*).
 - **The Chastiser of Evil:** Whenever demonic doctrines arise to obscure Vedic truth, Vayu Deva descends to wield the weapon of infallible scriptural logic, protecting the gentle devotees from spiritual shipwreck.
 - **Kalyana-guna Paripoornatva among Jivas:** While only Sri Hari possesses infinite attributes, among all finite souls, Vayu Deva possesses the maximum measure of wisdom, devotion, and detachment possible for a created being.
+- **Abhimani of Butter (*Navaneeta*):** In Udupi's oral tradition, Sri Mukhyaprana is celebrated as the presiding deity (*abhimani*) of butter (*navaneeta*) — symbolizing pure love and explaining why Lord Balakrishna delights in offerings of milk and butter, drawing the joint grace of both Krishna and Pranadevaru.
 
 ### The Liturgical Veneration of Mukhyaprana in Udupi
 
@@ -102,6 +103,7 @@ By singing the praises of Sri Mukhyaprana through the *Vayu Stuti*, *Madhwa Vija
 ಉಡುಪಿಯ ಶ್ರೀ ಕೃಷ್ಣ ಮಠದಲ್ಲಿ ಪ್ರಾಣದೇವರ ಉಪಸ್ಥಿತಿಯು ಅತ್ಯಂತ ಜಾಗೃತವಾಗಿದೆ:
 - **ಕೃಷ್ಣನ ಸಮ್ಮುಖದಲ್ಲಿ ಪ್ರಾಣದೇವರು:** ಶ್ರೀ ಕೃಷ್ಣನ ಗರ್ಭಗುಡಿಯ ನೇರ ಎದುರಿಗೆ ಆಚಾರ್ಯ ಮಧ್ವರೇ ಸ್ವಹಸ್ತದಿಂದ ಮುಖ್ಯಪ್ರಾಣದೇವರನ್ನು ಪ್ರತಿಷ್ಠಾಪಿಸಿದ್ದಾರೆ. ಕೃಷ್ಣನ ದರ್ಶನಕ್ಕೆ ಬರುವ ಭಕ್ತರು ಮೊದಲು ಪ್ರಾಣದೇವರನ್ನು ಪ್ರಾರ್ಥಿಸಿ, ಅವರ ಅನುಜ್ಞೆ ಪಡೆದು ಕೃಷ್ಣನ ದರ್ಶನ ಪಡೆಯುವುದು ಪದ್ಧತಿ.
 - **ನೈವೇದ್ಯ ಸಮರ್ಪಣೆ:** ಕೃಷ್ಣನಿಗೆ ಸಮರ್ಪಿಸಿದ ಮಹಾನೈವೇದ್ಯವನ್ನು ತಕ್ಷಣವೇ ಮುಖ್ಯಪ್ರಾಣದೇವರಿಗೆ ಅರ್ಪಿಸಲಾಗುತ್ತದೆ (ಪ್ರಾಣ ನೈವೇದ್ಯ).
+- **ಬೆಣ್ಣೆಯ ಅಭಿಮಾನಿ ದೇವತೆ:** ಬೆಣ್ಣೆಗೆ (*ನವನೀತ*) ಅಭಿಮಾನಿ ದೇವರಾಗಿರುವುದು ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರು; ಆದ್ದರಿಂದಲೇ ಬಾಲಕೃಷ್ಣನಿಗೆ ಬೆಣ್ಣೆ ಅತ್ಯಂತ ಪ್ರಿಯವಾಗಿದ್ದು, ಬೆಣ್ಣೆ ಸಮರ್ಪಣೆಯಿಂದ ಕೃಷ್ಣ ಮತ್ತು ಪ್ರಾಣದೇವರ ಇಬ್ಬರ ಅನುಗ್ರಹವೂ ದೊರೆಯುತ್ತದೆ ಎಂಬುದು ಉಡುಪಿ ಸಂಪ್ರದಾಯದ ಸ್ಮರಣೆ.
 - **ಶೀರೂರು ಮಠದ ನಿಷ್ಠೆ:** ಶೀರೂರು ಮಠದಲ್ಲಿ ಮುಖ್ಯಪ್ರಾಣದೇವರನ್ನು ಪರಮ ಗುರುವಾಗಿ, ಮಠದ ಸಕಲ ಸಂಪ್ರದಾಯಗಳ ರಕ್ಷಕರನ್ನಾಗಿ ಅನನ್ಯ ಭಕ್ತಿಯಿಂದ ಪೂಜಿಸಲಾಗುತ್ತದೆ.
 
 ಪ್ರತಿದಿನ ವಾಯುಸ್ತುತಿ, ಮಧ್ವವಿಜಯಗಳನ್ನು ಪಾರಾಯಣ ಮಾಡುವ ಸಾಧಕನಿಗೆ ಮುಖ್ಯಪ್ರಾಣದೇವರು ಸಕಲ ಆಪತ್ತುಗಳಿಂದ ರಕ್ಷಣೆ ನೀಡಿ, ಶ್ರೀಕೃಷ್ಣನ ಚರಣಕಮಲಗಳ ನಿತ್ಯ ಸೇವೆಯನ್ನು ದಯಪಾಲಿಸುತ್ತಾರೆ.

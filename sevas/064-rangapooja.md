@@ -43,8 +43,8 @@ description:
   en: Rangapooja with artistic oil lamp arrangements before Lord Sri Mukhyaprana.
   kn: ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರ ಸನ್ನಿಧಿಯಲ್ಲಿ ದೀಪಗಳ ಸಾಲಿನಿಂದ ರಂಗಸ್ಥಳವನ್ನು ಶೃಂಗರಿಸಿ ಮಾಡುವ ರಂಗಪೂಜೆ.
 significance:
-  en: Illuminates spiritual intellect and bestows divine protection from adversity.
-  kn: ರಂಗಪೂಜೆಯಿಂದ ಕುಟುಂಬಕ್ಕೆ ದೃಷ್ಟಿದೋಷ ನಿವಾರಣೆಯಾಗಿ ಸುಖಶಾಂತಿ ನೆಲೆಸುತ್ತದೆ.
+  en: Presenting sanctified panchakajjaya from Lord Ranga/Rama upon a banana leaf encircled by glowing lamps to Sri Mukhyaprana (Hanuman) invokes the combined grace of the Lord and His foremost devotee, filling the family's life with light and dispelling hardships.
+  kn: ಶ್ರೀ ರಂಗನಿಗೆ/ರಾಮನಿಗೆ ಸಮರ್ಪಿಸಿದ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಪರಿವಾರದವರಿಗೆಲ್ಲರಿಗೂ ಭಗವದನುಗ್ರಹ ದೊರೆತು ಕಷ್ಟಗಳು ಪರಿಹಾರವಾಗುತ್ತವೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Rangapooja with artistic oil lamp arrangements before Lord Sri Mukhyaprana.
 
 ### Significance & Spiritual Benefits (English)
 
-Illuminates spiritual intellect and bestows divine protection from adversity.
+Presenting sanctified panchakajjaya from Lord Ranga/Rama upon a banana leaf encircled by glowing lamps to Sri Mukhyaprana (Hanuman) invokes the combined grace of the Lord and His foremost devotee, filling the family's life with light and dispelling hardships.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ರಂಗಪೂಜೆಯಿಂದ ಕುಟುಂಬಕ್ಕೆ ದೃಷ್ಟಿದೋಷ ನಿವಾರಣೆಯಾಗಿ ಸುಖಶಾಂತಿ ನೆಲೆಸುತ್ತದೆ.
+ಶ್ರೀ ರಂಗನಿಗೆ/ರಾಮನಿಗೆ ಸಮರ್ಪಿಸಿದ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಪರಿವಾರದವರಿಗೆಲ್ಲರಿಗೂ ಭಗವದನುಗ್ರಹ ದೊರೆತು ಕಷ್ಟಗಳು ಪರಿಹಾರವಾಗುತ್ತವೆ.
 
 ---
 

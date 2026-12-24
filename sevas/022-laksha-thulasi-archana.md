@@ -43,8 +43,8 @@ description:
   en: Grand Laksha Tulasi Archana offering one hundred thousand sacred Tulasi leaves with Vedic chants.
   kn: ಶ್ರೀ ಕೃಷ್ಣನಿಗೆ ಅತ್ಯಂತ ಪ್ರಿಯವಾದ ಒಂದು ಲಕ್ಷ ತುಳಸೀ ದಳಗಳಿಂದ ವಿಷ್ಣುಸಹಸ್ರನಾಮ ಮಂತ್ರಗಳೊಂದಿಗೆ ಮಾಡುವ ಮಹಾ ಅರ್ಚನೆ.
 significance:
-  en: Tulasi is the beloved consort of Narayana; one leaf offered equals mountains of gold in merit.
-  kn: ಶ್ರೀಕೃಷ್ಣನಿಗೆ ತುಳಸೀ ಅರ್ಚನೆ ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ. ಲಕ್ಷ ತುಳಸಿಯಿಂದ ಪೂಜಿಸಿದರೆ ಸಕಲ ಇಷ್ಟಾರ್ಥಗಳೂ ಈಡೇರುತ್ತವೆ.
+  en: Tulasi is the beloved offering of Lord Narayana ("Patram" in the Gita; worship is incomplete without Tulasi). As Rukmini's tulabhara demonstrated, a single Tulasi leaf offered with pure devotion ("archanam vandanam dasyam") outweighs all material wealth and promotes universal welfare.
+  kn: ತುಳಸಿ ಇಲ್ಲದೆ ಹರಿಯು ಪೂಜೆಯನ್ನು ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ ("ಪತ್ರಂ" ಎಂದರೆ ತುಳಸಿ). ರುಗ್ಮಿಣೀ ದೇವಿಯ ತುಲಾಭಾರದಲ್ಲಿ ಒಂದೇ ಒಂದು ತುಳಸಿ ದಳವು ತಕ್ಕಡಿಯನ್ನು ಮೇಲಕ್ಕೆತ್ತಿದಂತೆ, ಭಕ್ತಿಯಿಂದ ಮಾಡುವ ತುಳಸಿ ಅರ್ಚನೆಯು ನವವಿಧ ಭಕ್ತಿಯ ಪುಣ್ಯವನ್ನು ಮತ್ತು ಲೋಕ ಕ್ಷೇಮವನ್ನು ನೀಡುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Grand Laksha Tulasi Archana offering one hundred thousand sacred Tulasi leaves w
 
 ### Significance & Spiritual Benefits (English)
 
-Tulasi is the beloved consort of Narayana; one leaf offered equals mountains of gold in merit.
+Tulasi is the beloved offering of Lord Narayana ("Patram" in the Gita; worship is incomplete without Tulasi). As Rukmini's tulabhara demonstrated, a single Tulasi leaf offered with pure devotion ("archanam vandanam dasyam") outweighs all material wealth and promotes universal welfare.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಶ್ರೀಕೃಷ್ಣನಿಗೆ ತುಳಸೀ ಅರ್ಚನೆ ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ. ಲಕ್ಷ ತುಳಸಿಯಿಂದ ಪೂಜಿಸಿದರೆ ಸಕಲ ಇಷ್ಟಾರ್ಥಗಳೂ ಈಡೇರುತ್ತವೆ.
+ತುಳಸಿ ಇಲ್ಲದೆ ಹರಿಯು ಪೂಜೆಯನ್ನು ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ ("ಪತ್ರಂ" ಎಂದರೆ ತುಳಸಿ). ರುಗ್ಮಿಣೀ ದೇವಿಯ ತುಲಾಭಾರದಲ್ಲಿ ಒಂದೇ ಒಂದು ತುಳಸಿ ದಳವು ತಕ್ಕಡಿಯನ್ನು ಮೇಲಕ್ಕೆತ್ತಿದಂತೆ, ಭಕ್ತಿಯಿಂದ ಮಾಡುವ ತುಳಸಿ ಅರ್ಚನೆಯು ನವವಿಧ ಭಕ್ತಿಯ ಪುಣ್ಯವನ್ನು ಮತ್ತು ಲೋಕ ಕ್ಷೇಮವನ್ನು ನೀಡುತ್ತದೆ.
 
 ---
 

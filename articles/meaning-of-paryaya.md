@@ -72,14 +72,15 @@ The established cyclic order of the Paryaya rotation follows an ancient traditio
 
 ---
 
-#### 4. The Preliminary Four Muhurthas: Preparing the Sacred Hearth
+#### 4. The Preliminary Muhurthas: Preparing the Sacred Hearth
 
-Nearly eighteen months before ascending the throne of worship, the designated Paryaya pontiff (*Paryaya Swamiji*) initiates four canonical ceremonies known as the **Four Muhurthas**, designed to secure abundant provisions for the millions of pilgrims who will visit during the biennial tenure:
+Nearly eighteen months before ascending the throne of worship, the designated Paryaya pontiff (*Paryaya Swamiji*) initiates canonical preparatory ceremonies known as the **Muhurthas**, instituted by Acharya Madhva and Sri Vadiraja Teertha to secure abundant provisions for the millions of pilgrims who will visit during the biennial tenure:
 
-1. **Bale Muhurtha (Plantain Shoot Planting)**: Planting plantain saplings to guarantee fresh, ceremonial leaves for mass dining throughout the two years.
-2. **Akki Muhurtha (Rice Grain Collection)**: Ceremonially gathering and sanctifying the foundational grains of rice needed for daily temple offerings and mass Annadana.
-3. **Kattige Muhurtha (Firewood Stacking)**: Stacking seasoned logs of firewood around the temple precincts in magnificent, artful chariot shapes (*Kattige Ratha*) to fuel the temple kitchen cauldrons.
-4. **Bhatta Muhurtha (Paddy Storage)**: Storing the harvested unhusked paddy (*Bhatta*) into the temple granaries (*Ugrana*) with Vedic blessings.
+1. **Baale Muhurtha (Plantain Shoot Planting)**: Planting plantain saplings to guarantee fresh, ceremonial leaves for mass dining throughout the two years. During **H.H. Sri Sri Vedavardhana Teertha Swamiji's maiden Paryaya (2026–2028)**, devotees themselves planted **1,000 banana saplings** on the Muhurtha day followed by **10,000 more saplings** at the Moola Shiroor Matha, so that pilgrims partake of prasada upon leaves lovingly grown by devotees.
+2. **Akki Muhurtha (Rice Grain Collection)**: Ceremonially gathering and sanctifying the foundational grains of rice needed for daily temple offerings and mass Annadana. Pontiffs of the Ashta Mathas and community leaders personally participated in collecting and consecrating the rice used for naivedya and prasada.
+3. **Kattige Muhurtha (Firewood Stacking)**: Stacking seasoned logs of firewood around the temple precincts in magnificent, artful chariot shapes (*Kattige Ratha*) to fuel the temple kitchen cauldrons with pure, devotee-gathered firewood.
+4. **Bhatta / Dhanya Muhurtha (Paddy & Grain Storage)**: Storing harvested unhusked paddy (*Bhatta*) and sacred grains (*Dhanya*) into the temple granaries (*Ugrana*) with Vedic blessings.
+5. **Chappara Muhurtha (Pavilion Erection)**: Ceremonially erecting the sacred pandals and seating pavilions required to host and feed visiting devotees comfortably during the Paryaya celebrations.
 
 ---
 
@@ -150,14 +151,15 @@ Historic Shiroor Paryayas are immortalized by the creation of the majestic **Suv
 
 ---
 
-#### ೪. ಪೂರ್ವಭಾವಿ ನಾಲ್ಕು ಮುಹೂರ್ತಗಳು
+#### ೪. ಪೂರ್ವಭಾವಿ ಮುಹೂರ್ತಗಳು
 
-ಪರ್ಯಾಯ ಪೀಠವೇರುವ ಸುಮಾರು ಒಂದೂವರೆ ವರ್ಷ ಮುಂಚಿತವಾಗಿಯೇ, ಭಾವಿ ಪರ್ಯಾಯ ಸ್ವಾಮೀಜಿಗಳು ಮುಂಬರುವ ಎರಡು ವರ್ಷಗಳ ಅನ್ನದಾಸೋಹಕ್ಕೆ ಸಿದ್ಧತೆಗಳನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತಾರೆ. ಇವುಗಳೇ ಪ್ರಸಿದ್ಧ **ನಾಲ್ಕು ಮುಹೂರ್ತಗಳು**:
+ಪರ್ಯಾಯ ಪೀಠವೇರುವ ಸುಮಾರು ಒಂದೂವರೆ ವರ್ಷ ಮುಂಚಿತವಾಗಿಯೇ, ಭಾವಿ ಪರ್ಯಾಯ ಸ್ವಾಮೀಜಿಗಳು ಮುಂಬರುವ ಎರಡು ವರ್ಷಗಳ ಅನ್ನದಾಸೋಹಕ್ಕೆ ಸಿದ್ಧತೆಗಳನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತಾರೆ. ಆಚಾರ್ಯ ಮಧ್ವರು ಮತ್ತು ಶ್ರೀ ವಾದಿರಾಜರು ನಿಗದಿಪಡಿಸಿದ ಪ್ರಮುಖ **ಪೂರ್ವಭಾವಿ ಮುಹೂರ್ತಗಳು** ಹೀಗಿವೆ:
 
-1. **ಬಾಳೆ ಮುಹೂರ್ತ**: ಅನ್ನದಾನಕ್ಕೆ ಬೇಕಾಗುವ ಲಕ್ಷಾಂತರ ಬಾಳೆಯೆಲೆಗಳ ಪೂರೈಕೆಗಾಗಿ ಬಾಳೆ ಗಿಡಗಳನ್ನು ನೆಡುವ ಶುಭ ಮುಹೂರ್ತ.
-2. **ಅಕ್ಕಿ ಮುಹೂರ್ತ**: ದೇವರ ಮಹಾನೈವೇದ್ಯ ಮತ್ತು ಭಕ್ತರ ಪ್ರಸಾದಕ್ಕಾಗಿ ಅಕ್ಕಿಯನ್ನು ಪವಿತ್ರವಾಗಿ ಸಂಗ್ರಹಿಸುವ ವಿಧಿ.
-3. **ಕಟ್ಟಿಗೆ ಮುಹೂರ್ತ**: ಬೃಹತ್ ಪಾಕಶಾಲೆಯ ಒಲೆಗಳಿಗಾಗಿ ಸೌದೆಯನ್ನು ರಥದ ಆಕಾರದಲ್ಲಿ ಕಲಾತ್ಮಕವಾಗಿ ಜೋಡಿಸುವ ಅದ್ಭುತ ಆಚರಣೆ.
-4. **ಭತ್ತ ಮುಹೂರ್ತ**: ರೈತರಿಂದ ಸಮರ್ಪಿತವಾದ ಭತ್ತವನ್ನು ಮಠದ ಕಣಜಗಳಲ್ಲಿ ಶಾಸ್ತ್ರೋಕ್ತವಾಗಿ ಶೇಖರಿಸುವ ಸಮಾರಂಭ.
+1. **ಬಾಳೆ ಮುಹೂರ್ತ**: ಅನ್ನದಾನಕ್ಕೆ ಬೇಕಾಗುವ ಲಕ್ಷಾಂತರ ಬಾಳೆಯೆಲೆಗಳ ಪೂರೈಕೆಗಾಗಿ ಬಾಳೆ ಗಿಡಗಳನ್ನು ನೆಡುವ ಶುಭ ಮುಹೂರ್ತ. **ಶ್ರೀ ಶ್ರೀ ವೇದವರ್ಧನ ತೀರ್ಥ ಶ್ರೀಪಾದರ ಪ್ರಥಮ ಪರ್ಯಾಯದಲ್ಲಿ (೨೦೨೬–೨೦೨೮)** ಮುಹೂರ್ತದಂದು ಭಕ್ತರೇ ಕೈಯಾರೆ **೧,೦೦೦ ಬಾಳೆ ಗಿಡಗಳನ್ನು** ಹಾಗೂ ತದನಂತರ ಮೂಲ ಶೀರೂರಿನಲ್ಲಿ **೧೦,೦೦೦ ಗಿಡಗಳನ್ನು** ನೆಟ್ಟಿದ್ದು, ಭಕ್ತರೇ ಬೆಳೆದ ಬಾಳೆಯೆಲೆಯಲ್ಲಿ ಪ್ರಸಾದ ಸ್ವೀಕರಿಸುವ ಅಪೂರ್ವ ಸೌಭಾಗ್ಯ ದೊರೆತಿದೆ.
+2. **ಅಕ್ಕಿ ಮುಹೂರ್ತ**: ದೇವರ ಮಹಾನೈವೇದ್ಯ ಮತ್ತು ಭಕ್ತರ ಪ್ರಸಾದಕ್ಕಾಗಿ ಅಕ್ಕಿಯನ್ನು ಪವಿತ್ರವಾಗಿ ಸಂಗ್ರಹಿಸುವ ವಿಧಿ. ಅಷ್ಟಮಠಗಳ ಯತಿಗಳೂ ಹಾಗೂ ಸಮಾಜದ ಗಣ್ಯರೂ ತಮ್ಮ ಕೈಯಾರೆ ಸಂಗ್ರಹಿಸಿಟ್ಟ ಅಕ್ಕಿಯಿಂದ ನೈವೇದ್ಯ ಮಾಡಿ ಭಕ್ತರಿಗೆ ಪ್ರಸಾದ ಹಂಚಲಾಗುತ್ತದೆ.
+3. **ಕಟ್ಟಿಗೆ ಮುಹೂರ್ತ**: ಬೃಹತ್ ಪಾಕಶಾಲೆಯ ಒಲೆಗಳಿಗಾಗಿ ಶುದ್ಧವಾದ ಸೌದೆಯನ್ನು ರಥದ ಆಕಾರದಲ್ಲಿ (*ಕಟ್ಟಿಗೆ ರಥ*) ಕಲಾತ್ಮಕವಾಗಿ ಜೋಡಿಸುವ ಅದ್ಭುತ ಆಚರಣೆ. ಭಕ್ತರೇ ಸಂಗ್ರಹಿಸಿಟ್ಟ ಕಟ್ಟಿಗೆಯಿಂದ ಅಡುಗೆ ಮಾಡಿ ಪ್ರಸಾದ ರೂಪದಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ.
+4. **ಭತ್ತ / ಧಾನ್ಯ ಮುಹೂರ್ತ**: ರೈತರಿಂದ ಸಮರ್ಪಿತವಾದ ಭತ್ತ ಮತ್ತು ಧಾನ್ಯಗಳನ್ನು ಮಠದ ಕಣಜಗಳಲ್ಲಿ ಶಾಸ್ತ್ರೋಕ್ತವಾಗಿ ಶೇಖರಿಸುವ ಸಮಾರಂಭ.
+5. **ಚಪ್ಪರ ಮುಹೂರ್ತ**: ಪರ್ಯಾಯಕ್ಕೆ ಆಗಮಿಸುವ ಲಕ್ಷಾಂತರ ಭಕ್ತರು ಕುಳಿತು ಪ್ರಸಾದ ಸ್ವೀಕರಿಸಲು ಬೇಕಾದ ಚಪ್ಪರ ಮತ್ತು ಪೆಂಡಾಲ್‌ಗಳನ್ನು ಶುಭ ಮುಹೂರ್ತದಲ್ಲಿ ನಿರ್ಮಿಸುವ ವಿಧಿ.
 
 ---
 

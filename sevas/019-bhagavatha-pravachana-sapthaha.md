@@ -43,8 +43,8 @@ description:
   en: Seven-day Srimad Bhagavata Purana discourse series (Saptaha) sponsored for the enlightenment of devotees.
   kn: ಶ್ರೀಮದ್ಭಾಗವತ ಮಹಾಪುರಾಣದ ಏಳು ದಿನಗಳ ಸಪ್ತಾಹ ಪ್ರವಚನ ಮತ್ತು ವಿದ್ವತ್ ಗೋಷ್ಠಿಯ ಪವಿತ್ರ ಪ್ರಾಯೋಜಕತ್ವ.
 significance:
-  en: Listening to and propagating Lord Krishna's divine leelas dispels ignorance and purifies the mind.
-  kn: ಭಾಗವತದ ಶ್ರವಣ-ಕಥನದಿಂದ ಮನಸ್ಸು ಪರಿಶುದ್ಧಗೊಂಡು ಮುಕ್ತಿ ಮಾರ್ಗ ಸುಗಮವಾಗುತ್ತದೆ.
+  en: '"Vyakhya shatottara" — Acharya Madhwa teaches that reflecting upon and expounding a verse yields a hundredfold the merit of mere recitation. Listening to and sponsoring Bhagavata Sapthaha ("shlokam shlokardham va", "sadyo hridyavarudhyeta kritibhih") invites Lord Krishna directly into the hearts of both speaker and listeners.'
+  kn: '"ವ್ಯಾಖ್ಯಾ ಶತೋತ್ತರಾ" ಎಂದು ಆಚಾರ್ಯ ಮಧ್ವರು ಹೇಳಿದಂತೆ, ಒಂದು ಶ್ಲೋಕವನ್ನು ಓದಿದುದಕ್ಕಿಂತ ಅದರ ಅರ್ಥಚಿಂತನೆ ಮಾಡುವುದಕ್ಕೆ ನೂರು ಪಟ್ಟು ಫಲ. "ಶ್ಲೋಕಂ ಶ್ಲೋಕಾರ್ಧಂ ವಾ" ಮತ್ತು "ಸದ್ಯೋ ಹೃದ್ಯವರುಧ್ಯೇತ ಕೃತಿಭಿಃ" ಎಂಬಂತೆ ಭಾಗವತ ಸಪ್ತಾಹ ಶ್ರವಣ-ಪ್ರವಚನ ಮಾಡಿಸುವವರ ಹಾಗೂ ಕೇಳುವವರ ಹೃದಯದಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣನು ಸನ್ನಿಹಿತನಾಗುತ್ತಾನೆ.'
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Seven-day Srimad Bhagavata Purana discourse series (Saptaha) sponsored for the e
 
 ### Significance & Spiritual Benefits (English)
 
-Listening to and propagating Lord Krishna's divine leelas dispels ignorance and purifies the mind.
+"Vyakhya shatottara" — Acharya Madhwa teaches that reflecting upon and expounding a verse yields a hundredfold the merit of mere recitation. Listening to and sponsoring Bhagavata Sapthaha ("shlokam shlokardham va", "sadyo hridyavarudhyeta kritibhih") invites Lord Krishna directly into the hearts of both speaker and listeners.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಭಾಗವತದ ಶ್ರವಣ-ಕಥನದಿಂದ ಮನಸ್ಸು ಪರಿಶುದ್ಧಗೊಂಡು ಮುಕ್ತಿ ಮಾರ್ಗ ಸುಗಮವಾಗುತ್ತದೆ.
+"ವ್ಯಾಖ್ಯಾ ಶತೋತ್ತರಾ" ಎಂದು ಆಚಾರ್ಯ ಮಧ್ವರು ಹೇಳಿದಂತೆ, ಒಂದು ಶ್ಲೋಕವನ್ನು ಓದಿದುದಕ್ಕಿಂತ ಅದರ ಅರ್ಥಚಿಂತನೆ ಮಾಡುವುದಕ್ಕೆ ನೂರು ಪಟ್ಟು ಫಲ. "ಶ್ಲೋಕಂ ಶ್ಲೋಕಾರ್ಧಂ ವಾ" ಮತ್ತು "ಸದ್ಯೋ ಹೃದ್ಯವರುಧ್ಯೇತ ಕೃತಿಭಿಃ" ಎಂಬಂತೆ ಭಾಗವತ ಸಪ್ತಾಹ ಶ್ರವಣ-ಪ್ರವಚನ ಮಾಡಿಸುವವರ ಹಾಗೂ ಕೇಳುವವರ ಹೃದಯದಲ್ಲಿ ಶ್ರೀಕೃಷ್ಣನು ಸನ್ನಿಹಿತನಾಗುತ್ತಾನೆ.
 
 ---
 

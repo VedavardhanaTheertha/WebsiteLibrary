@@ -42,8 +42,8 @@ description:
   en: Full one-day Veda Parayana Seva conducted by accomplished Vedic scholars at Sri Krishna Matha.
   kn: ಋಗ್ವೇದ, ಯಜುರ್ವೇದ ಅಥವಾ ಸಾಮವೇದಗಳ ಪೂರ್ಣ ದಿನದ ದಿವ್ಯ ಪಾರಾಯಣವನ್ನು ವಿದ್ವಾಂಸರಿಂದ ನಡೆಸುವ ಮಹಾಸೇವೆ.
 significance:
-  en: The vibrations of Vedic chanting cleanse the environment, bring world peace, and generate infinite merit.
-  kn: ವೇದಘೋಷದಿಂದ ಸಮಸ್ತ ವಿಶ್ವಕ್ಕೆ ಕಲ್ಯಾಣವಾಗುತ್ತದೆ; ವೇದ ಪಾರಾಯಣ ಮಾಡಿಸುವುದರಿಂದ ಸಕಲ ಇಷ್ಟಾರ್ಥಗಳೂ ಸಿದ್ಧಿಸುತ್ತವೆ.
+  en: '"Manahshuddhis tu mantratah" and "Shrutam harati papani tatharogyam prayacchati" — hearing the Vedas purifies the mind, removes sins, and fosters well-being. Supporting daily recitation of the four Vedas and Sarvamoola Granthas upholding Hari Sarvottamatva and Vayu Jivottamatva preserves this eternal knowledge heritage.'
+  kn: '"ಮನಃಶುದ್ಧಿಸ್ತು ಮಂತ್ರತಃ" ಮತ್ತು "ಶ್ರುತಂ ಹರತಿ ಪಾಪಾನಿ ತಥಾರೋಗ್ಯಂ ಪ್ರಯಚ್ಛತಿ" ಎಂಬಂತೆ ವೇದ ಶ್ರವಣವು ಮನಃಶುದ್ಧಿ, ಪಾಪಪರಿಹಾರ ಮತ್ತು ಆರೋಗ್ಯ ನೀಡುತ್ತದೆ. ಹರಿ ಸರ್ವೋತ್ತಮ ವಾಯು ಜೀವೋತ್ತಮ ತತ್ತ್ವ ಸಾರುವ ಚತುರ್ವೇದ ಮತ್ತು ಸರ್ವಮೂಲ ಗ್ರಂಥಗಳ ನಿತ್ಯ ಪಾರಾಯಣಕ್ಕೆ ಸಹಕರಿಸುವುದರಿಂದ ಜ್ಞಾನ ಸಂಪತ್ತು ರಕ್ಷಿಸಲ್ಪಡುತ್ತದೆ.'
 enabled: true
 ---
 
@@ -70,11 +70,11 @@ Full one-day Veda Parayana Seva conducted by accomplished Vedic scholars at Sri 
 
 ### Significance & Spiritual Benefits (English)
 
-The vibrations of Vedic chanting cleanse the environment, bring world peace, and generate infinite merit.
+"Manahshuddhis tu mantratah" and "Shrutam harati papani tatharogyam prayacchati" — hearing the Vedas purifies the mind, removes sins, and fosters well-being. Supporting daily recitation of the four Vedas and Sarvamoola Granthas upholding Hari Sarvottamatva and Vayu Jivottamatva preserves this eternal knowledge heritage.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ವೇದಘೋಷದಿಂದ ಸಮಸ್ತ ವಿಶ್ವಕ್ಕೆ ಕಲ್ಯಾಣವಾಗುತ್ತದೆ; ವೇದ ಪಾರಾಯಣ ಮಾಡಿಸುವುದರಿಂದ ಸಕಲ ಇಷ್ಟಾರ್ಥಗಳೂ ಸಿದ್ಧಿಸುತ್ತವೆ.
+"ಮನಃಶುದ್ಧಿಸ್ತು ಮಂತ್ರತಃ" ಮತ್ತು "ಶ್ರುತಂ ಹರತಿ ಪಾಪಾನಿ ತಥಾರೋಗ್ಯಂ ಪ್ರಯಚ್ಛತಿ" ಎಂಬಂತೆ ವೇದ ಶ್ರವಣವು ಮನಃಶುದ್ಧಿ, ಪಾಪಪರಿಹಾರ ಮತ್ತು ಆರೋಗ್ಯ ನೀಡುತ್ತದೆ. ಹರಿ ಸರ್ವೋತ್ತಮ ವಾಯು ಜೀವೋತ್ತಮ ತತ್ತ್ವ ಸಾರುವ ಚತುರ್ವೇದ ಮತ್ತು ಸರ್ವಮೂಲ ಗ್ರಂಥಗಳ ನಿತ್ಯ ಪಾರಾಯಣಕ್ಕೆ ಸಹಕರಿಸುವುದರಿಂದ ಜ್ಞಾನ ಸಂಪತ್ತು ರಕ್ಷಿಸಲ್ಪಡುತ್ತದೆ.
 
 ---
 

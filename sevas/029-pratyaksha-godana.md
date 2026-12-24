@@ -43,8 +43,8 @@ description:
   en: Pratyaksha Godana offering a living, milch cow with calf to Sri Krishna Matha Goshala.
   kn: ಕರುವಿನ ಸಮೇತ ಆರೋಗ್ಯವಂತ ಹಸುವನ್ನು ಶಾಸ್ತ್ರೋಕ್ತವಾಗಿ ಶ್ರೀ ಕೃಷ್ಣ ಮಠದ ಗೋಶಾಲೆಗೆ ದಾನ ನೀಡುವ ಮಹಾಸೇವೆ.
 significance:
-  en: The highest of all Vedic charities (Mahadana), liberating ancestors and bringing limitless merit.
-  kn: ಸಕಲ ದೇವತೆಗಳು ಗೋವಿನಲ್ಲಿ ನೆಲೆಸಿದ್ದಾರೆ. ಪ್ರತ್ಯಕ್ಷ ಗೋದಾನದಿಂದ ಪಿತೃಗಳಿಗೆ ಮುಕ್ತಿ ಮತ್ತು ವಂಶಾಭಿವೃದ್ಧಿ.
+  en: The highest of all Vedic charities (Mahadana) offered directly to Gopala Krishna at the Matha Goshala. As Earth once took the form of a cow to seek relief, and Goddess Lakshmi dwells within the cow, Godana (uttama, madhyama, and adhama grades) serves as prayashchitta and brings limitless merit.
+  kn: ಭೂಮಿದೇವಿಯೇ ಗೋರೂಪ ತಾಳಿದ್ದರಿಂದಲೂ, ಸಕಲ ದೇವತೆಗಳು ಹಾಗೂ ಲಕ್ಷ್ಮೀ ಸನ್ನಿಧಾನ ಗೋವಿನಲ್ಲಿರುವುದರಿಂದಲೂ ಮಠದ ಗೋಶಾಲೆಯಲ್ಲಿ ನೇರವಾಗಿ ಗೋಪಾಲಕೃಷ್ಣನಿಗೆ ಸಲ್ಲಿಸುವ ಗೋದಾನವು (ಉತ್ತಮ, ಮಧ್ಯಮ, ಅಧಮ) ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ ಪ್ರಾಯಶ್ಚಿತ್ತ ಹಾಗೂ ಮಹಾದಾನವಾಗಿದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Pratyaksha Godana offering a living, milch cow with calf to Sri Krishna Matha Go
 
 ### Significance & Spiritual Benefits (English)
 
-The highest of all Vedic charities (Mahadana), liberating ancestors and bringing limitless merit.
+The highest of all Vedic charities (Mahadana) offered directly to Gopala Krishna at the Matha Goshala. As Earth once took the form of a cow to seek relief, and Goddess Lakshmi dwells within the cow, Godana (uttama, madhyama, and adhama grades) serves as prayashchitta and brings limitless merit.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಸಕಲ ದೇವತೆಗಳು ಗೋವಿನಲ್ಲಿ ನೆಲೆಸಿದ್ದಾರೆ. ಪ್ರತ್ಯಕ್ಷ ಗೋದಾನದಿಂದ ಪಿತೃಗಳಿಗೆ ಮುಕ್ತಿ ಮತ್ತು ವಂಶಾಭಿವೃದ್ಧಿ.
+ಭೂಮಿದೇವಿಯೇ ಗೋರೂಪ ತಾಳಿದ್ದರಿಂದಲೂ, ಸಕಲ ದೇವತೆಗಳು ಹಾಗೂ ಲಕ್ಷ್ಮೀ ಸನ್ನಿಧಾನ ಗೋವಿನಲ್ಲಿರುವುದರಿಂದಲೂ ಮಠದ ಗೋಶಾಲೆಯಲ್ಲಿ ನೇರವಾಗಿ ಗೋಪಾಲಕೃಷ್ಣನಿಗೆ ಸಲ್ಲಿಸುವ ಗೋದಾನವು (ಉತ್ತಮ, ಮಧ್ಯಮ, ಅಧಮ) ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ ಪ್ರಾಯಶ್ಚಿತ್ತ ಹಾಗೂ ಮಹಾದಾನವಾಗಿದೆ.
 
 ---
 

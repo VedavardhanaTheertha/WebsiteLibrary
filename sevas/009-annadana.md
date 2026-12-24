@@ -43,8 +43,8 @@ description:
   en: Annadana offering to support the feeding of thousands of visiting pilgrims with sanctified Mahaprasada.
   kn: ಶ್ರೀ ಕೃಷ್ಣ ಮಠಕ್ಕೆ ಆಗಮಿಸುವ ಸಾವಿರಾರು ಭಕ್ತರಿಗೆ ಅನ್ನಬ್ರಹ್ಮನ ದಿವ್ಯ ಪ್ರಸಾದ ವಿತರಣೆಗೆ ನೀಡುವ ಸೇವೆ.
 significance:
-  en: Udupi is world-renowned as 'Anna Brahma Kshetra'; feeding devotees is the highest form of virtue.
-  kn: ಉಡುಪಿಯು ಅನ್ನಬ್ರಹ್ಮ ಕ್ಷೇತ್ರವೆಂದು ಪ್ರಸಿದ್ಧ. ಭಕ್ತರಿಗೆ ಅನ್ನದಾನ ನೀಡುವುದರಿಂದ ಸಕಲ ಪಾಪಗಳು ಕಳೆದು ಮೋಕ್ಷ ಪ್ರಾಪ್ತಿಯಾಗುತ್ತದೆ.
+  en: Udupi is world-renowned as 'Anna Brahma Kshetra' (alongside Pandharpur as Nada Brahma and Tirupati as Kanchana Brahma). As scriptures declare ("Annena kshanika triptih" and Acharya Madhwa's "A shvabhyah a shvapakebhyah dadyadannam samastashah"), feeding devotees is the highest charity (Mahadana), especially meaningful on birth stars, birthdays, and anniversaries.
+  kn: ಉಡುಪಿಯು ಅನ್ನಬ್ರಹ್ಮ ಕ್ಷೇತ್ರವೆಂದು ಪ್ರಸಿದ್ಧ (ಪಂಢರಾಪುರ ನಾದಬ್ರಹ್ಮ, ತಿರುಪತಿ ಕಾಂಚನಬ್ರಹ್ಮ). "ಅನ್ನೇನ ಕ್ಷಣಿಕಾ ತೃಪ್ತಿಃ" ಮತ್ತು ಆಚಾರ್ಯ ಮಧ್ವರ "ಆ ಶ್ವಭ್ಯಃ ಆ ಶ್ವಪಾಕೇಭ್ಯಃ ದದ್ಯಾದನ್ನಂ ಸಮಸ್ತಶಃ" ಎಂಬ ವಚನದಂತೆ ಅನ್ನದಾನವೇ ಮಹಾದಾನ. ಜನ್ಮ ನಕ್ಷತ್ರ, ಹುಟ್ಟುಹಬ್ಬ ಹಾಗೂ ವಿವಾಹ ವಾರ್ಷಿಕೋತ್ಸವದಂದು ಅನ್ನದಾನ ಮಾಡುವುದು ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Annadana offering to support the feeding of thousands of visiting pilgrims with 
 
 ### Significance & Spiritual Benefits (English)
 
-Udupi is world-renowned as 'Anna Brahma Kshetra'; feeding devotees is the highest form of virtue.
+Udupi is world-renowned as 'Anna Brahma Kshetra' (alongside Pandharpur as Nada Brahma and Tirupati as Kanchana Brahma). As scriptures declare ("Annena kshanika triptih" and Acharya Madhwa's "A shvabhyah a shvapakebhyah dadyadannam samastashah"), feeding devotees is the highest charity (Mahadana), especially meaningful on birth stars, birthdays, and anniversaries.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಉಡುಪಿಯು ಅನ್ನಬ್ರಹ್ಮ ಕ್ಷೇತ್ರವೆಂದು ಪ್ರಸಿದ್ಧ. ಭಕ್ತರಿಗೆ ಅನ್ನದಾನ ನೀಡುವುದರಿಂದ ಸಕಲ ಪಾಪಗಳು ಕಳೆದು ಮೋಕ್ಷ ಪ್ರಾಪ್ತಿಯಾಗುತ್ತದೆ.
+ಉಡುಪಿಯು ಅನ್ನಬ್ರಹ್ಮ ಕ್ಷೇತ್ರವೆಂದು ಪ್ರಸಿದ್ಧ (ಪಂಢರಾಪುರ ನಾದಬ್ರಹ್ಮ, ತಿರುಪತಿ ಕಾಂಚನಬ್ರಹ್ಮ). "ಅನ್ನೇನ ಕ್ಷಣಿಕಾ ತೃಪ್ತಿಃ" ಮತ್ತು ಆಚಾರ್ಯ ಮಧ್ವರ "ಆ ಶ್ವಭ್ಯಃ ಆ ಶ್ವಪಾಕೇಭ್ಯಃ ದದ್ಯಾದನ್ನಂ ಸಮಸ್ತಶಃ" ಎಂಬ ವಚನದಂತೆ ಅನ್ನದಾನವೇ ಮಹಾದಾನ. ಜನ್ಮ ನಕ್ಷತ್ರ, ಹುಟ್ಟುಹಬ್ಬ ಹಾಗೂ ವಿವಾಹ ವಾರ್ಷಿಕೋತ್ಸವದಂದು ಅನ್ನದಾನ ಮಾಡುವುದು ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ.
 
 ---
 

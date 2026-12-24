@@ -43,8 +43,8 @@ description:
   en: Contribution to the Annadana Nidhi corpus sustaining continuous food offerings for all time.
   kn: ಶ್ರೀ ಕೃಷ್ಣ ಮಠದ ನಿರಂತರ ಅನ್ನದಾನ ಪರಂಪರೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ನಡೆಸಲು ಸ್ಥಾಪಿಸಲಾದ ಶಾಶ್ವತ ನಿಧಿ.
 significance:
-  en: Endowments create enduring merit that nourishes generations of devotees.
-  kn: ಅನ್ನದಾನವು ನಿರಂತರವಾಗಿ ನಡೆಯಲು ಶಾಶ್ವತ ನಿಧಿಗೆ ನೆರವಾಗುವುದು ಅಕ್ಷಯ ಪುಣ್ಯ ತರುತ್ತದೆ.
+  en: Endowments sustain uninterrupted Anna Brahma service in Udupi (alongside Nada Brahma in Pandharpur and Kanchana Brahma in Tirupati), fulfilling Acharya Madhwa's injunction ("A shvabhyah a shvapakebhyah dadyadannam samastashah") across generations.
+  kn: ಅನ್ನಬ್ರಹ್ಮ ಕ್ಷೇತ್ರವಾದ ಉಡುಪಿಯಲ್ಲಿ (ಪಂಢರಾಪುರ ನಾದಬ್ರಹ್ಮ, ತಿರುಪತಿ ಕಾಂಚನಬ್ರಹ್ಮ) ಆಚಾರ್ಯ ಮಧ್ವರ "ಆ ಶ್ವಭ್ಯಃ ಆ ಶ್ವಪಾಕೇಭ್ಯಃ ದದ್ಯಾದನ್ನಂ ಸಮಸ್ತಶಃ" ಎಂಬ ಆದೇಶದಂತೆ ಅನ್ನದಾನ ನಿರಂತರವಾಗಿ ನಡೆಯಲು ಶಾಶ್ವತ ನಿಧಿಗೆ ನೆರವಾಗುವುದು ಅಕ್ಷಯ ಪುಣ್ಯ ತರುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Contribution to the Annadana Nidhi corpus sustaining continuous food offerings f
 
 ### Significance & Spiritual Benefits (English)
 
-Endowments create enduring merit that nourishes generations of devotees.
+Endowments sustain uninterrupted Anna Brahma service in Udupi (alongside Nada Brahma in Pandharpur and Kanchana Brahma in Tirupati), fulfilling Acharya Madhwa's injunction ("A shvabhyah a shvapakebhyah dadyadannam samastashah") across generations.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಅನ್ನದಾನವು ನಿರಂತರವಾಗಿ ನಡೆಯಲು ಶಾಶ್ವತ ನಿಧಿಗೆ ನೆರವಾಗುವುದು ಅಕ್ಷಯ ಪುಣ್ಯ ತರುತ್ತದೆ.
+ಅನ್ನಬ್ರಹ್ಮ ಕ್ಷೇತ್ರವಾದ ಉಡುಪಿಯಲ್ಲಿ (ಪಂಢರಾಪುರ ನಾದಬ್ರಹ್ಮ, ತಿರುಪತಿ ಕಾಂಚನಬ್ರಹ್ಮ) ಆಚಾರ್ಯ ಮಧ್ವರ "ಆ ಶ್ವಭ್ಯಃ ಆ ಶ್ವಪಾಕೇಭ್ಯಃ ದದ್ಯಾದನ್ನಂ ಸಮಸ್ತಶಃ" ಎಂಬ ಆದೇಶದಂತೆ ಅನ್ನದಾನ ನಿರಂತರವಾಗಿ ನಡೆಯಲು ಶಾಶ್ವತ ನಿಧಿಗೆ ನೆರವಾಗುವುದು ಅಕ್ಷಯ ಪುಣ್ಯ ತರುತ್ತದೆ.
 
 ---
 

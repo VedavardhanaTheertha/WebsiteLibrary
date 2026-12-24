@@ -69,7 +69,7 @@ After maintaining this connection for even a few days, devotees notice that comp
 
 #### Conclusion (Gentle Call to Action)
 
-Begin tomorrow morning. Instead of reaching for your smartphone upon waking, sit in silence and listen to five minutes of authentic Vedic chanting with your eyes closed. Feel the acoustic vibrations anchoring your awareness in timeless truth. To extend this divine protection to your household, consider offering a [1 Day Veda Parayana Seva](/sevas#seva-107-1-day-veda-parayana-seva) or [Pavamana Parayana](/sevas#seva-061-pavamana-parayana) at Sri Krishna Matha.
+Begin tomorrow morning. Instead of reaching for your smartphone upon waking, sit in silence and listen to five minutes of authentic Vedic chanting with your eyes closed (*"Shrutam harati papani tatharogyam prayacchati"* — hearing Vedic mantras removes sins and nurtures well-being). Feel the acoustic vibrations anchoring your awareness in timeless truth. If you cannot recite yourself, sponsoring Vedic scholars to chant on your behalf brings the same spiritual grace — consider offering a [1 Day Veda Parayana Seva](/sevas#seva-107-1-day-veda-parayana-seva) or [Pavamana Parayana](/sevas#seva-061-pavamana-parayana) at Sri Krishna Matha.
 
 ---
 
@@ -111,9 +111,12 @@ Begin tomorrow morning. Instead of reaching for your smartphone upon waking, sit
 3. **ಮೂರನೇ ಹಂತ: ವೇದ ಪಾರಾಯಣ ಸೇವೆ ಸಮರ್ಪಣೆ**
    - ಭಾರತದ ಸನಾತನ ಸಂಸ್ಕೃತಿಯ ಜೀವಾಳವಾದ ವೇದಗಳನ್ನು ಉಳಿಸಿ ಬೆಳೆಸುತ್ತಿರುವ ಉಡುಪಿಯ ವೇದ ಪಾಠಶಾಲೆಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮತ್ತು ವಿದ್ವಾಂಸರಿಗೆ ಪ್ರೋತ್ಸಾಹ ನೀಡುವುದು ಪ್ರತಿಯೊಬ್ಬ ಭಕ್ತನ ಕರ್ತವ್ಯ.
    - ನಿಮ್ಮ ಜನ್ಮದಿನ, ವಿವಾಹ ವಾರ್ಷಿಕೋತ್ಸವ ಅಥವಾ ಪಿತೃಗಳ ಪುಣ್ಯತಿಥಿಯಂದು ವೇದ ಪಾರಾಯಣ ಸೇವೆಯನ್ನು ಮಾಡಿಸಿದರೆ, ನಿಮ್ಮ ವಂಶಕ್ಕೆ ಶಾಶ್ವತ ಆಶೀರ್ವಾದ ದೊರೆಯುತ್ತದೆ.
+   - *"ಶ್ರುತಂ ಹರತಿ ಪಾಪಾನಿ ತಥಾರೋಗ್ಯಂ ಪ್ರಯಚ್ಛತಿ"* ಎಂಬಂತೆ ವೇದಮಂತ್ರಗಳ ಶ್ರವಣವೇ ಪಾಪಪರಿಹಾರ ಮತ್ತು ಆರೋಗ್ಯ ನೀಡುತ್ತದೆ. ತಾವೇ ಪಾರಾಯಣ ಮಾಡಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ, ವೇದಪಂಡಿತರಿಗೆ ಸಂಭಾವನೆ-ಅನುಕೂಲ ಒದಗಿಸಿ ಪಾರಾಯಣ ಸೇವೆ ಮಾಡಿಸುವುದರಿಂದಲೂ ಅದೇ ಪುಣ್ಯ ಲಭಿಸುತ್ತದೆ.
    - *ಸಂಬಂಧಿತ ಸೇವೆಗಳು:* ಉಡುಪಿ ಶ್ರೀಕೃಷ್ಣ ಮಠದಲ್ಲಿ ನೆರವೇರುವ [ಒಂದು ದಿನದ ವೇದ ಪಾರಾಯಣ ಸೇವೆ](/sevas#seva-107-1-day-veda-parayana-seva), [ಪವಮಾನ ಪಾರಾಯಣ ಸೇವೆ](/sevas#seva-061-pavamana-parayana), ಅಥವಾ [ಸುಂದರಕಾಂಡ ಪಾರಾಯಣ ಸೇವೆ](/sevas#seva-063-sundarakanda-parayana)ಗಳನ್ನು ಭಕ್ತರು ಶ್ರದ್ಧೆಯಿಂದ ಸಮರ್ಪಿಸಬಹುದು.
 
 #### ೩. ಆಂತರಿಕ ಅನುಭವ ಮತ್ತು ಬುದ್ಧಿಶಕ್ತಿ
+
+*"ಮನಃಶುದ್ಧಿಸ್ತು ಮಂತ್ರತಃ ಮೃಜ್ಜಲಾಭ್ಯಾಂ ಬಹಿಃಶುದ್ಧಿಃ"* — ಮಣ್ಣು-ನೀರಿನಿಂದ ದೇಹದ ಬಾಹ್ಯ ಶುದ್ಧಿಯಾದರೆ, ಮಂತ್ರದಿಂದ ಮನಃಶುದ್ಧಿಯಾಗುತ್ತದೆ. ಚತುರ್ವೇದ ಹಾಗೂ ಸರ್ವಮೂಲ ಗ್ರಂಥಗಳ ಪಾರಾಯಣವು *ಹರಿ ಸರ್ವೋತ್ತಮ, ವಾಯು ಜೀವೋತ್ತಮ* ತತ್ತ್ವವನ್ನು ಸಾರಿ ಭಾರತದ ಜ್ಞಾನಸಂಪತ್ತನ್ನು ರಕ್ಷಿಸುತ್ತದೆ.
 
 ವೇದ ಮಂತ್ರಗಳ ಪಾವನ ಕಂಪನಗಳನ್ನು ನಿತ್ಯವೂ ಕೇಳುವ ಮನೆಯಲ್ಲಿ ಜಗಳಗಳು, ವಾಸ್ತು ದೋಷಗಳು ಮತ್ತು ದುಷ್ಟ ಶಕ್ತಿಗಳ ಬಾಧೆಗಳು ತಾವಾಗಿಯೇ ನಿವಾರಣೆಯಾಗುತ್ತವೆ. 
 

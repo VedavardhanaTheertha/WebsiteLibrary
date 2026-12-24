@@ -58,6 +58,8 @@ In the daily liturgy of Udupi, the spiritual link between Sri Krishna and Sri An
 
 Sri Anantheshwara Temple stands as the immovable granite foundation of Udupi, reminding every devotee that long after kingdoms and empires have crumbled to dust, the eternal wisdom of Sri Madhwacharya continues to radiate from this sacred stone hall across the universe.
 
+During the annual seven-day **Sapta Utsavas** culminating on Makara Sankramana, Sri Anantheshwara joins Sri Chandramouleshwara aboard the Mahapooja Ratha in a grand triple-chariot procession alongside Sri Krishna and Sri Mukhyaprana — celebrating *Hari-Hara* harmony. Oral tradition also recalls that on a Makara Sankramana here, a divinely possessed devotee stood atop a pillar and foretold the advent of Acharya Madhwa to restore Dharma.
+
 ## ಕನ್ನಡ
 
 ### ಉಡುಪಿಯ ಆದಿ ಮೂಲ — ಶ್ರೀ ಅನಂತೇಶ್ವರ ಸನ್ನಿಧಾನ
@@ -99,3 +101,5 @@ Sri Anantheshwara Temple stands as the immovable granite foundation of Udupi, re
 - ಅಷ್ಟ ಮಠಗಳ ಉಸ್ತುವಾರಿಯಲ್ಲೇ ಈ ದೇವಾಲಯದ ನಿತ್ಯ ಪೂಜೆ, ಅಭಿಷೇಕಗಳು ಅತ್ಯಂತ ಸಾಂಪ್ರದಾಯಿಕ ಶಿಸ್ತಿನಿಂದ ನಡೆಯುತ್ತವೆ.
 
 ಶ್ರೀ ಅನಂತೇಶ್ವರ ದೇವಾಲಯವು ಉಡುಪಿಯ ಅಖಂಡತೆಯ ಶಾಶ್ವತ ಬುನಾದಿಯಾಗಿದ್ದು, ಆಚಾರ್ಯ ಮಧ್ವರ ದಿವ್ಯ ಜ್ಞಾನದ ಬೆಳಕನ್ನು ಜಗತ್ತಿಗೆ ನಿರಂತರವಾಗಿ ಸೂಸುತ್ತಿರುವ ಪರಮ ಪುಣ್ಯ ಸನ್ನಿಧಾನವಾಗಿದೆ.
+
+ಮಕರ ಸಂಕ್ರಮಣದ ಏಳು ದಿನಗಳ **ಸಪ್ತೋತ್ಸವ**ದಲ್ಲಿ ಶ್ರೀ ಅನಂತೇಶ್ವರ ದೇವರು ಚಂದ್ರಮೌಳೀಶ್ವರರೊಂದಿಗೆ ಮಹಾಪೂಜಾ ರಥದಲ್ಲಿ ವಿರಾಜಮಾನರಾಗಿ ಶ್ರೀಕೃಷ್ಣ-ಮುಖ್ಯಪ್ರಾಣರೊಂದಿಗೆ ತ್ರಿರಥ ಮಹೋತ್ಸವದಲ್ಲಿ ಭಾಗವಹಿಸುತ್ತಾರೆ. ಮಕರ ಸಂಕ್ರಮಣದಂದೇ ಭಕ್ತನೊಬ್ಬನಿಗೆ ಆವೇಶವಾಗಿ ಸ್ತಂಭದ ಮೇಲೆ ನಿಂತು ಆಚಾರ್ಯ ಮಧ್ವರ ಅವತಾರವನ್ನು ಸೂಚಿಸಿದ ಪ್ರತೀತಿಯೂ ಈ ಸನ್ನಿಧಿಗೆ ಸೇರಿದೆ.

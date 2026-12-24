@@ -65,6 +65,11 @@ Furthermore, the *Padma Purana* notes in its Chaturmasya teachings that eating s
 > *"ಭೂಮೌ ಭುಂಕ್ತೇ ಸದಾ ಯಸ್ತು ಸ ಪೃಥಿವ್ಯಾಧಿಪೋ ಭವೇತ್"*  
 > ("He who humbly partakes of sanctified food seated upon the earth for the love of the Divine attains the dignity, wealth, and inner composure of a sovereign king.")
 
+Every offering in Udupi upholds both **quality and quantity**, prepared with strict purity (*shuchi*), taste (*ruchi*), and ritual sanctity (*madi*). During the annual **Saptotsava** concluding on January 15 (*Suvarnotsava*), after the *avabhritha* ritual, **Palla Pooje** is performed directly to the great mound of freshly cooked rice (*annada rashi*) before serving the sanctified *annaprasada* to all devotees. As the scriptures praise the merit of partaking of Lord Krishna's Tulasi-sanctified prasada:
+> *"ನೈವೇದ್ಯಶೇಷಂ ತುಲಸೀವಿನಿಶ್ರಿತಂ ವಿಶೇಷತಃ ಪಾದಜಲೇನ ಸಿಕ್ತಂ |  
+> ಯೋಽಶ್ನಾತಿ ನಿತ್ಯಂ ಪುರತೋ ಮುರಾರೇಃ ಪ್ರಾಪ್ನೋತಿ ಯಜ್ಞ ಅಯುತ ಕೋಟಿ ಪುಣ್ಯಂ ||"*  
+> ("One who daily partakes of the remnants of Sri Krishna's naivedya mixed with Tulasi and sprinkled with sacred padodaka attains the merit of ten thousand crore sacrifices.")
+
 Through the foresight of Sri Lakshmisamudra Teertharu of Shiroor Matha and the vigilant grace of Bhojana Shala Mukhyaprana, the sacred hearths of Udupi continue to burn as an eternal beacon of compassion, teaching humanity that true worship begins with satisfying the hunger of our fellow beings.
 
 ---
@@ -106,6 +111,9 @@ Through the foresight of Sri Lakshmisamudra Teertharu of Shiroor Matha and the v
 > (*ಭವಿಷ್ಯ ಪುರಾಣ*)  
 > ("ವಿದ್ಯೆ ಮತ್ತು ತಪಸ್ಸಿನಿಂದ ಕೂಡಿದ ಸಜ್ಜನರು ಮನೆಗೆ ಅತಿಥಿಯಾಗಿ ಬಂದಾಗ ಅವರಿಗೆ ಅನ್ನವನ್ನು ಬಡಿಸಿದರೆ, ಭೂಮಿಯ ಸಕಲ ಧಾನ್ಯಗಳು, ಗಿಡಮೂಲಿಕೆಗಳು ಮತ್ತು ಔಷಧೀಯ ಸಸ್ಯಗಳು 'ಇಂದು ನಮ್ಮ ಜನ್ಮ ಸಾರ್ಥಕವಾಯಿತು, ನಾವು ಪರಮಗತಿಯನ್ನು ಪಡೆದೆವು' ಎಂದು ಆನಂದದಿಂದ ನರ್ತಿಸುತ್ತವೆ!")
 
-ಅಷ್ಟೇ ಅಲ್ಲ, ತೀವ್ರ ಆರ್ಥಿಕ ಸಂಕಷ್ಟ ಮತ್ತು ಕಷ್ಟಗಳಲ್ಲಿ ಸಿಲುಕಿದವರು ಉಡುಪಿಯ ಕೃಷ್ಣನ ಸನ್ನಿಧಿಯಲ್ಲಿ ನೆಲದ ಮೇಲೆ ಕುಳಿತು ವಿನಮ್ರವಾಗಿ ಅನ್ನಪ್ರಸಾದವನ್ನು ಸ್ವೀಕರಿಸಿದರೆ (*ಭೂಮಿ ಭೋಜನ*), ಸಮಸ್ತ ದಾರಿದ್ರ್ಯಗಳೂ ಪರಿಹಾರವಾಗಿ ರಾಜಯೋಗ ಪ್ರಾಪ್ತವಾಗುತ್ತದೆ ಎಂದು ಪದ್ಮಪುರಾಣವು ಅಭಯ ನೀಡಿದೆ.
+ಅಷ್ಟೇ ಅಲ್ಲ, ತೀವ್ರ ಆರ್ಥಿಕ ಸಂಕಷ್ಟ ಮತ್ತು ಕಷ್ಟಗಳಲ್ಲಿ ಸಿಲುಕಿದವರು ಉಡುಪಿಯ ಕೃಷ್ಣನ ಸನ್ನಿಧಿಯಲ್ಲಿ ನೆಲದ ಮೇಲೆ ಕುಳಿತು ವಿನಮ್ರವಾಗಿ ಅನ್ನಪ್ರಸಾದವನ್ನು ಸ್ವೀಕರಿಸಿದರೆ (*ಭೂಮಿ ಭೋಜನ*), ಸಮಸ್ತ ದಾರಿದ್ರ್ಯಗಳೂ ಪರಿಹಾರವಾಗಿ ರಾಜಯೋಗ ಪ್ರಾಪ್ತವಾಗುತ್ತದೆ ಎಂದು ಪದ್ಮಪುರಾಣವು ಅಭಯ ನೀಡಿದೆ. ಜನವರಿ 15ರ **ಸುವರ್ಣೋತ್ಸವ**ದಲ್ಲಿ ಅವಭೃತದ ಬಳಿಕ ಅನ್ನದ ರಾಶಿಗೆ **ಪಲ್ಲಪೂಜೆ** ಸಲ್ಲಿಸಿ ಸಮಸ್ತ ಭಕ್ತರಿಗೂ ಅನ್ನಪ್ರಸಾದ ವಿತರಿಸಲಾಗುತ್ತದೆ. ಇಲ್ಲಿನ ಪ್ರಸಾದವು **ಶುಚಿ, ರುಚಿ ಮತ್ತು ಮಡಿ**ಯೊಂದಿಗೆ ಗುಣಮಟ್ಟ ಮತ್ತು ಪ್ರಮಾಣ ಎರಡನ್ನೂ ಕಾಪಾಡಿಕೊಂಡು ಬರುತ್ತದೆ:
+> *"ನೈವೇದ್ಯಶೇಷಂ ತುಲಸೀವಿನಿಶ್ರಿತಂ ವಿಶೇಷತಃ ಪಾದಜಲೇನ ಸಿಕ್ತಂ |  
+> ಯೋಽಶ್ನಾತಿ ನಿತ್ಯಂ ಪುರತೋ ಮುರಾರೇಃ ಪ್ರಾಪ್ನೋತಿ ಯಜ್ಞ ಅಯುತ ಕೋಟಿ ಪುಣ್ಯಂ ||"*  
+> (ತುಳಸಿ ಮತ್ತು ಪಾದೋದಕಯುಕ್ತವಾದ ಶ್ರೀಕೃಷ್ಣನ ನೈವೇದ್ಯ ಪ್ರಸಾದವನ್ನು ನಿತ್ಯ ಸ್ವೀಕರಿಸುವವನಿಗೆ ಹತ್ತು ಸಾವಿರ ಕೋಟಿ ಯಾಗ ಮಾಡಿದ ಪುಣ್ಯ ದೊರಕುತ್ತದೆ.)
 
 ಶೀರೂರು ಮಠದ ಪೂಜ್ಯ ಶ್ರೀ ಲಕ್ಷ್ಮೀಸಮುದ್ರ ತೀರ್ಥರ ದೂರದೃಷ್ಟಿ ಮತ್ತು ಭೋಜನ ಶಾಲಾ ಮುಖ್ಯಪ್ರಾಣನ ಸನ್ನಿಧಾನದಿಂದಾಗಿ, ಉಡುಪಿಯ ಅನ್ನದಾಸೋಹವು ಇಂದಿಗೂ ಕೋಟ್ಯಂತರ ಭಕ್ತರ ಹಸಿವನ್ನು ತಣಿಸಿ, ಕರುಣೆಯ ಮಹಾಸಾಗರವಾಗಿ ಬೆಳಗುತ್ತಿದೆ.

@@ -43,8 +43,8 @@ description:
   en: Rangapooja lighting traditional deepas before Bhojana Shala Sri Mukhyaprana.
   kn: ಭೋಜನ ಶಾಲಾ ಮುಖ್ಯಪ್ರಾಣ ದೇವರ ಮುಂದೆ ದೀಪಾಲಂಕೃತ ರಂಗಪೂಜೆಯನ್ನು ನೆರವೇರಿಸುವ ಸೇವೆ.
 significance:
-  en: Brings radiance, positive vibration, and contentment to the home.
-  kn: ದೀಪಗಳ ಪ್ರಕಾಶದಿಂದ ಸಕಲ ದೋಷಗಳು ಕಳೆದು ಕುಟುಂಬದಲ್ಲಿ ಶಾಂತಿ ನೆಲೆಸುತ್ತದೆ.
+  en: Presenting sanctified panchakajjaya from Lord Ranga/Rama upon a banana leaf encircled by glowing lamps to Sri Mukhyaprana brings radiance, positive vibration, and relief from hardships to the whole family.
+  kn: ಶ್ರೀ ರಂಗನ/ರಾಮನ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಸಕಲ ದೋಷಗಳು ಕಳೆದು ಕುಟುಂಬದಲ್ಲಿ ಶಾಂತಿ ನೆಲೆಸುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Rangapooja lighting traditional deepas before Bhojana Shala Sri Mukhyaprana.
 
 ### Significance & Spiritual Benefits (English)
 
-Brings radiance, positive vibration, and contentment to the home.
+Presenting sanctified panchakajjaya from Lord Ranga/Rama upon a banana leaf encircled by glowing lamps to Sri Mukhyaprana brings radiance, positive vibration, and relief from hardships to the whole family.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ದೀಪಗಳ ಪ್ರಕಾಶದಿಂದ ಸಕಲ ದೋಷಗಳು ಕಳೆದು ಕುಟುಂಬದಲ್ಲಿ ಶಾಂತಿ ನೆಲೆಸುತ್ತದೆ.
+ಶ್ರೀ ರಂಗನ/ರಾಮನ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಸಕಲ ದೋಷಗಳು ಕಳೆದು ಕುಟುಂಬದಲ್ಲಿ ಶಾಂತಿ ನೆಲೆಸುತ್ತದೆ.
 
 ---
 

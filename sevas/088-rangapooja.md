@@ -42,8 +42,8 @@ description:
   en: Rangapooja with glowing oil lamp displays before Lord Sri Subrahmanya.
   kn: ಶ್ರೀ ಸುಬ್ರಹ್ಮಣ್ಯ ಸನ್ನಿಧಿಯಲ್ಲಿ ನೂರಾರು ಎಣ್ಣೆಯ ದೀಪಗಳನ್ನು ಬೆಳಗಿಸಿ ನಡೆಸುವ ರಂಗಪೂಜೆ.
 significance:
-  en: Clears deep-seated karmic hurdles and brings triumph in righteous endeavors.
-  kn: ರಂಗಪೂಜೆಯ ಪ್ರಕಾಶದಿಂದ ಕುಜದೋಷಗಳು ಶಮನವಾಗಿ ವಿವಾಹ ಕಾರ್ಯಗಳು ಶೀಘ್ರ ನೆರವೇರುತ್ತವೆ.
+  en: Presenting sanctified panchakajjaya from Lord Ranga/Rama on a banana leaf encircled by glowing lamps to Sri Mukhyaprana clears karmic hurdles and invokes combined Hari–Vayu grace for the family.
+  kn: ಶ್ರೀ ರಂಗನ/ರಾಮನ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಕುಜದೋಷಗಳು ಶಮನವಾಗಿ ಶುಭ ಕಾರ್ಯಗಳು ಶೀಘ್ರ ನೆರವೇರುತ್ತವೆ.
 enabled: true
 ---
 
@@ -70,11 +70,11 @@ Rangapooja with glowing oil lamp displays before Lord Sri Subrahmanya.
 
 ### Significance & Spiritual Benefits (English)
 
-Clears deep-seated karmic hurdles and brings triumph in righteous endeavors.
+Presenting sanctified panchakajjaya from Lord Ranga/Rama on a banana leaf encircled by glowing lamps to Sri Mukhyaprana clears karmic hurdles and invokes combined Hari–Vayu grace for the family.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ರಂಗಪೂಜೆಯ ಪ್ರಕಾಶದಿಂದ ಕುಜದೋಷಗಳು ಶಮನವಾಗಿ ವಿವಾಹ ಕಾರ್ಯಗಳು ಶೀಘ್ರ ನೆರವೇರುತ್ತವೆ.
+ಶ್ರೀ ರಂಗನ/ರಾಮನ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಕುಜದೋಷಗಳು ಶಮನವಾಗಿ ಶುಭ ಕಾರ್ಯಗಳು ಶೀಘ್ರ ನೆರವೇರುತ್ತವೆ.
 
 ---
 

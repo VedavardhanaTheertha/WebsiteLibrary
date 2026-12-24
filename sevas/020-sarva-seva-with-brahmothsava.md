@@ -43,8 +43,8 @@ description:
   en: Comprehensive Sarva Seva combined with the majestic Brahmotsava chariot procession.
   kn: ಶ್ರೀ ಕೃಷ್ಣನಿಗೆ ಸರ್ವ ಪೂಜೆಗಳೊಂದಿಗೆ ಬ್ರಹ್ಮರಥೋತ್ಸವವನ್ನು ನೆರವೇರಿಸುವ ಅತ್ಯಂತ ಪವಿತ್ರವಾದ ಮಹಾಸೇವೆ.
 significance:
-  en: Elevating the devotee's spiritual consciousness through grand temple ritual and chariot movement.
-  kn: ಬ್ರಹ್ಮರಥದಲ್ಲಿ ವಿರಾಜಮಾನನಾದ ಕೃಷ್ಣನನ್ನು ಕಣ್ತುಂಬಿಕೊಂಡು ಸರ್ವ ಸೇವೆಗಳನ್ನು ಸಮರ್ಪಿಸುವ ಪರಮೋಚ್ಚ ಸೇವೆ.
+  en: Elevating spiritual consciousness through grand temple ritual and daily Rathotsava (observed from Utthana Dwadashi to Bhagirathi Janmadina) — recalling "Rathastham keshavam drishtva punarjanma na vidyate", with merit shared between sponsors and devotees pulling the chariot chanting "Govinda!".
+  kn: ಉತ್ಥಾನ ದ್ವಾದಶಿಯಿಂದ ಭಾಗೀರಥಿ ಜನ್ಮದಿನದವರೆಗೆ ನಡೆಯುವ ರಥೋತ್ಸವದಲ್ಲಿ ಬ್ರಹ್ಮರಥಾರೂಢ ಕೃಷ್ಣನನ್ನು ದರ್ಶಿಸುವುದರಿಂದ ಪುನರ್ಜನ್ಮವಿಲ್ಲ ("ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ"). ಸೇವೆ ನೀಡಿದವರಿಗೂ ಹಾಗೂ "ಗೋವಿಂದ!" ಎಂದು ರಥ ಎಳೆದವರಿಗೂ ಸಮಾನ ಪುಣ್ಯ ದೊರೆಯುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Comprehensive Sarva Seva combined with the majestic Brahmotsava chariot processi
 
 ### Significance & Spiritual Benefits (English)
 
-Elevating the devotee's spiritual consciousness through grand temple ritual and chariot movement.
+Elevating spiritual consciousness through grand temple ritual and daily Rathotsava (observed from Utthana Dwadashi to Bhagirathi Janmadina) — recalling "Rathastham keshavam drishtva punarjanma na vidyate", with merit shared between sponsors and devotees pulling the chariot chanting "Govinda!".
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಬ್ರಹ್ಮರಥದಲ್ಲಿ ವಿರಾಜಮಾನನಾದ ಕೃಷ್ಣನನ್ನು ಕಣ್ತುಂಬಿಕೊಂಡು ಸರ್ವ ಸೇವೆಗಳನ್ನು ಸಮರ್ಪಿಸುವ ಪರಮೋಚ್ಚ ಸೇವೆ.
+ಉತ್ಥಾನ ದ್ವಾದಶಿಯಿಂದ ಭಾಗೀರಥಿ ಜನ್ಮದಿನದವರೆಗೆ ನಡೆಯುವ ರಥೋತ್ಸವದಲ್ಲಿ ಬ್ರಹ್ಮರಥಾರೂಢ ಕೃಷ್ಣನನ್ನು ದರ್ಶಿಸುವುದರಿಂದ ಪುನರ್ಜನ್ಮವಿಲ್ಲ ("ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ"). ಸೇವೆ ನೀಡಿದವರಿಗೂ ಹಾಗೂ "ಗೋವಿಂದ!" ಎಂದು ರಥ ಎಳೆದವರಿಗೂ ಸಮಾನ ಪುಣ್ಯ ದೊರೆಯುತ್ತದೆ.
 
 ---
 

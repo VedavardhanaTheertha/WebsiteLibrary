@@ -43,8 +43,8 @@ description:
   en: Offering fresh churned butter and sweet milk (Halu Benne) to butter-loving Bala Krishna.
   kn: ಬಾಲಕೃಷ್ಣನಿಗೆ ಅತ್ಯಂತ ಪ್ರಿಯವಾದ ತಾಜಾ ಹಾಲು ಮತ್ತು ನವನೀತವನ್ನು (ಬೆಣ್ಣೆ) ನೈವೇದ್ಯವಾಗಿ ಸಮರ್ಪಿಸುವ ಸೇವೆ.
 significance:
-  en: Pleases child Krishna instantly, bestowing sweet speech, pure devotion, and maternal joy.
-  kn: ಬೆಣ್ಣೆಗಳ್ಳ ಕೃಷ್ಣನಿಗೆ ನವನೀತ ಸಮರ್ಪಿಸಿ, ಮನೆಯಲ್ಲಿ ಸಂಪತ್ತು ಮತ್ತು ಮುಗ್ಧ ಪ್ರೀತಿ ನೆಲೆಸುವಂತೆ ಪ್ರಾರ್ಥಿಸುವುದು.
+  en: In the Udupi tradition, Sri Mukhyaprana (Hanuman / Bhima / Acharya Madhwa) is the presiding deity (abhimani) of butter (navaneeta). Offering milk and butter pleases child Krishna instantly and draws the combined grace of both Krishna and Pranadevaru, bringing sweetness and joy into family life.
+  kn: ಬೆಣ್ಣೆಗೆ (ನವನೀತ) ಅಭಿಮಾನಿ ದೇವರಾಗಿರುವುದು ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರು. ಬಾಲಕೃಷ್ಣನಿಗೆ ಹಾಲು ಮತ್ತು ಬೆಣ್ಣೆಯನ್ನು ಸಮರ್ಪಿಸುವುದರಿಂದ ಶ್ರೀಕೃಷ್ಣ ಹಾಗೂ ಪ್ರಾಣದೇವರ ಇಬ್ಬರ ಅನುಗ್ರಹವೂ ದೊರೆತು ಜೀವನ ಬೆಣ್ಣೆಯಂತೆ ಸುಖಕರ ಮತ್ತು ರುಚಿಕರವಾಗುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Offering fresh churned butter and sweet milk (Halu Benne) to butter-loving Bala 
 
 ### Significance & Spiritual Benefits (English)
 
-Pleases child Krishna instantly, bestowing sweet speech, pure devotion, and maternal joy.
+In the Udupi tradition, Sri Mukhyaprana (Hanuman / Bhima / Acharya Madhwa) is the presiding deity (abhimani) of butter (navaneeta). Offering milk and butter pleases child Krishna instantly and draws the combined grace of both Krishna and Pranadevaru, bringing sweetness and joy into family life.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಬೆಣ್ಣೆಗಳ್ಳ ಕೃಷ್ಣನಿಗೆ ನವನೀತ ಸಮರ್ಪಿಸಿ, ಮನೆಯಲ್ಲಿ ಸಂಪತ್ತು ಮತ್ತು ಮುಗ್ಧ ಪ್ರೀತಿ ನೆಲೆಸುವಂತೆ ಪ್ರಾರ್ಥಿಸುವುದು.
+ಬೆಣ್ಣೆಗೆ (ನವನೀತ) ಅಭಿಮಾನಿ ದೇವರಾಗಿರುವುದು ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರು. ಬಾಲಕೃಷ್ಣನಿಗೆ ಹಾಲು ಮತ್ತು ಬೆಣ್ಣೆಯನ್ನು ಸಮರ್ಪಿಸುವುದರಿಂದ ಶ್ರೀಕೃಷ್ಣ ಹಾಗೂ ಪ್ರಾಣದೇವರ ಇಬ್ಬರ ಅನುಗ್ರಹವೂ ದೊರೆತು ಜೀವನ ಬೆಣ್ಣೆಯಂತೆ ಸುಖಕರ ಮತ್ತು ರುಚಿಕರವಾಗುತ್ತದೆ.
 
 ---
 

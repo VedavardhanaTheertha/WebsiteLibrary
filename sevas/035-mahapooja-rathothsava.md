@@ -43,8 +43,8 @@ description:
   en: Grand chariot procession held in conjunction with the magnificent midday Mahapooja.
   kn: ಮಧ್ಯಾಹ್ನದ ಮಹಾಪೂಜೆಯ ಸಂದರ್ಭದಲ್ಲಿ ವಿಶೇಷ ರಥೋತ್ಸವವನ್ನು ನಡೆಸಿ ಕೃಷ್ಣನಿಗೆ ನೈವೇದ್ಯ ಸಮರ್ಪಿಸುವ ಸೇವೆ.
 significance:
-  en: Combines the divine pinnacle of midday shodashopachara worship with chariot circumambulation.
-  kn: ಮಧ್ಯಾಹ್ನದ ಮಹಾಪೂಜೆಯ ನಂತರ ರಥೋತ್ಸವ ನಡೆಸಿ, ಅನ್ನ-ತೃಪ್ತಿ ಮತ್ತು ಭಗವಂತನ ಸಾನ್ನಿಧ್ಯ ಪಡೆಯುವ ಸೇವೆ.
+  en: Combines midday shodashopachara worship with chariot circumambulation ("Rathastham keshavam drishtva punarjanma na vidyate") — sharing merit between sponsors and devotees pulling the chariot chanting "Govinda!" and easing obstacles to prosperity.
+  kn: ಮಧ್ಯಾಹ್ನದ ಮಹಾಪೂಜೆಯ ನಂತರ ರಥೋತ್ಸವ ನಡೆಸಿ ಅನ್ನ-ತೃಪ್ತಿ ಮತ್ತು ಭಗವಂತನ ಸಾನ್ನಿಧ್ಯ ಪಡೆಯುವ ಸೇವೆ ("ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ"). ಈ ಪುಣ್ಯವು ಸೇವಾದಾತರಿಗೂ ಹಾಗೂ ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ಲಭಿಸುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Grand chariot procession held in conjunction with the magnificent midday Mahapoo
 
 ### Significance & Spiritual Benefits (English)
 
-Combines the divine pinnacle of midday shodashopachara worship with chariot circumambulation.
+Combines midday shodashopachara worship with chariot circumambulation ("Rathastham keshavam drishtva punarjanma na vidyate") — sharing merit between sponsors and devotees pulling the chariot chanting "Govinda!" and easing obstacles to prosperity.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಮಧ್ಯಾಹ್ನದ ಮಹಾಪೂಜೆಯ ನಂತರ ರಥೋತ್ಸವ ನಡೆಸಿ, ಅನ್ನ-ತೃಪ್ತಿ ಮತ್ತು ಭಗವಂತನ ಸಾನ್ನಿಧ್ಯ ಪಡೆಯುವ ಸೇವೆ.
+ಮಧ್ಯಾಹ್ನದ ಮಹಾಪೂಜೆಯ ನಂತರ ರಥೋತ್ಸವ ನಡೆಸಿ ಅನ್ನ-ತೃಪ್ತಿ ಮತ್ತು ಭಗವಂತನ ಸಾನ್ನಿಧ್ಯ ಪಡೆಯುವ ಸೇವೆ ("ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ"). ಈ ಪುಣ್ಯವು ಸೇವಾದಾತರಿಗೂ ಹಾಗೂ ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ಲಭಿಸುತ್ತದೆ.
 
 ---
 

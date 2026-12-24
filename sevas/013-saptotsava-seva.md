@@ -43,8 +43,8 @@ description:
   en: Sponsorship of the magnificent seven-day Saptotsava celebrations and chariot processions during Makara Sankranthi.
   kn: ಶ್ರೀ ಕೃಷ್ಣ ಮಠದಲ್ಲಿ ಮಕರ ಸಂಕ್ರಾಂತಿಯ ಸಂದರ್ಭದಲ್ಲಿ ನಡೆಯುವ ಏಳು ದಿನಗಳ ಭವ್ಯ ಸಪ್ತೋತ್ಸವ ಸೇವೆ.
 significance:
-  en: Participating in the celebrated Udupi Saptotsava chariot festivities with intense spiritual upliftment.
-  kn: ಉಡುಪಿ ಶ್ರೀಕೃಷ್ಣನ ಮಕರ ಸಂಕ್ರಾಂತಿ ಸಪ್ತೋತ್ಸವದ ದಿವ್ಯ ರಥೋತ್ಸವಗಳಲ್ಲಿ ಪಾಲ್ಗೊಂಡು ಕೃಷ್ಣಾನುಗ್ರಹ ಪಡೆಯುವುದು.
+  en: Udupi's celebrated seven-day Saptotsava — akin to Tirupati's Brahmotsava — unites Krishna, Mukhyaprana, Anantheshwara, and Chandramouleshwara across three chariots with Teppotsava on Madhwa Sarovara, culminating on Jan 15 morning in Choornotsava (Suvarnotsava / Hagalu Theru), avabhritha, Palla Pooje (worship of the sacred rice mound), and grand annadana.
+  kn: ತಿರುಪತಿಯ ಬ್ರಹ್ಮೋತ್ಸವದಂತೆ ಉಡುಪಿಯಲ್ಲಿ ಜರುಗುವ ಏಳು ದಿನಗಳ ಸಪ್ತೋತ್ಸವದಲ್ಲಿ ಕೃಷ್ಣ, ಮುಖ್ಯಪ್ರಾಣ, ಅನಂತೇಶ್ವರ ಮತ್ತು ಚಂದ್ರಮೌಳೀಶ್ವರ ದೇವರುಗಳ ತ್ರಿರಥೋತ್ಸವ, ಮಧ್ವ ಸರೋವರದಲ್ಲಿ ತೆಪ್ಪೋತ್ಸವ, ಹಾಗೂ ಜನವರಿ 15ರ ಬೆಳಿಗ್ಗೆ ಚೂರ್ಣೋತ್ಸವ (ಸುವರ್ಣೋತ್ಸವ / ಹಗಲು ತೇರು), ಅವಭೃತ, ಪಲ್ಲಪೂಜೆ (ಅನ್ನದ ರಾಶಿಗೆ ಪೂಜೆ) ಮತ್ತು ಮಹಾ ಅನ್ನದಾನ ನೆರವೇರುತ್ತವೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Sponsorship of the magnificent seven-day Saptotsava celebrations and chariot pro
 
 ### Significance & Spiritual Benefits (English)
 
-Participating in the celebrated Udupi Saptotsava chariot festivities with intense spiritual upliftment.
+Udupi's celebrated seven-day Saptotsava — akin to Tirupati's Brahmotsava — unites Krishna, Mukhyaprana, Anantheshwara, and Chandramouleshwara across three chariots with Teppotsava on Madhwa Sarovara, culminating on Jan 15 morning in Choornotsava (Suvarnotsava / Hagalu Theru), avabhritha, Palla Pooje (worship of the sacred rice mound), and grand annadana.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಉಡುಪಿ ಶ್ರೀಕೃಷ್ಣನ ಮಕರ ಸಂಕ್ರಾಂತಿ ಸಪ್ತೋತ್ಸವದ ದಿವ್ಯ ರಥೋತ್ಸವಗಳಲ್ಲಿ ಪಾಲ್ಗೊಂಡು ಕೃಷ್ಣಾನುಗ್ರಹ ಪಡೆಯುವುದು.
+ತಿರುಪತಿಯ ಬ್ರಹ್ಮೋತ್ಸವದಂತೆ ಉಡುಪಿಯಲ್ಲಿ ಜರುಗುವ ಏಳು ದಿನಗಳ ಸಪ್ತೋತ್ಸವದಲ್ಲಿ ಕೃಷ್ಣ, ಮುಖ್ಯಪ್ರಾಣ, ಅನಂತೇಶ್ವರ ಮತ್ತು ಚಂದ್ರಮೌಳೀಶ್ವರ ದೇವರುಗಳ ತ್ರಿರಥೋತ್ಸವ, ಮಧ್ವ ಸರೋವರದಲ್ಲಿ ತೆಪ್ಪೋತ್ಸವ, ಹಾಗೂ ಜನವರಿ 15ರ ಬೆಳಿಗ್ಗೆ ಚೂರ್ಣೋತ್ಸವ (ಸುವರ್ಣೋತ್ಸವ / ಹಗಲು ತೇರು), ಅವಭೃತ, ಪಲ್ಲಪೂಜೆ (ಅನ್ನದ ರಾಶಿಗೆ ಪೂಜೆ) ಮತ್ತು ಮಹಾ ಅನ್ನದಾನ ನೆರವೇರುತ್ತವೆ.
 
 ---
 

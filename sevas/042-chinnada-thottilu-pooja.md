@@ -43,8 +43,8 @@ description:
   en: Golden Cradle (Chinnada Thottilu) Pooja rocking the child deity with lullabies and devotion.
   kn: ಚಿನ್ನದ ಸುಂದರ ತೊಟ್ಟಿಲಿನಲ್ಲಿ ಮುದ್ದುಕೃಷ್ಣನನ್ನು ತೂಗಿ ಹಾಡುವ ದಿವ್ಯ ತೊಟ್ಟಿಲು ಸೇವೆ.
 significance:
-  en: Bestows family happiness, harmony, child wellbeing, and peaceful family life.
-  kn: ಬಂಗಾರದ ತೊಟ್ಟಿಲಿನಲ್ಲಿ ಕೃಷ್ಣನನ್ನು ತೂಗಿ, ಸಂತಾನ ಭಾಗ್ಯ ಹಾಗೂ ಮನೆತನದ ಶಾಂತಿ-ನೆಮ್ಮದಿಯನ್ನು ಪಡೆಯುವುದು.
+  en: Gently rocking the three-braided Balakrishna of Udupi ("Devakisuta Govinda") in a golden cradle bestows both the blessing of children (santana bhagya) and steady, righteous guidance so existing children never lose their way — mirroring a cradle resting smoothly in balance.
+  kn: ಉಡುಪಿಯ ಮೂರು ಜಡೆಯ ಬಾಲಕೃಷ್ಣನನ್ನು ("ದೇವಕೀಸುತ ಗೋವಿಂದ") ಬಂಗಾರದ ತೊಟ್ಟಿಲಿನಲ್ಲಿ ತೂಗುವುದರಿಂದ ಸಂತಾನ ಭಾಗ್ಯ ದೊರೆಯುವುದರ ಜೊತೆಗೆ, ಈಗಿರುವ ಮಕ್ಕಳೂ ದಾರಿ ತಪ್ಪದೆ ಸನ್ಮಾರ್ಗದಲ್ಲಿ ನೆಲೆನಿಲ್ಲುವಂತೆ ಅನುಗ್ರಹ ಲಭಿಸುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Golden Cradle (Chinnada Thottilu) Pooja rocking the child deity with lullabies a
 
 ### Significance & Spiritual Benefits (English)
 
-Bestows family happiness, harmony, child wellbeing, and peaceful family life.
+Gently rocking the three-braided Balakrishna of Udupi ("Devakisuta Govinda") in a golden cradle bestows both the blessing of children (santana bhagya) and steady, righteous guidance so existing children never lose their way — mirroring a cradle resting smoothly in balance.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಬಂಗಾರದ ತೊಟ್ಟಿಲಿನಲ್ಲಿ ಕೃಷ್ಣನನ್ನು ತೂಗಿ, ಸಂತಾನ ಭಾಗ್ಯ ಹಾಗೂ ಮನೆತನದ ಶಾಂತಿ-ನೆಮ್ಮದಿಯನ್ನು ಪಡೆಯುವುದು.
+ಉಡುಪಿಯ ಮೂರು ಜಡೆಯ ಬಾಲಕೃಷ್ಣನನ್ನು ("ದೇವಕೀಸುತ ಗೋವಿಂದ") ಬಂಗಾರದ ತೊಟ್ಟಿಲಿನಲ್ಲಿ ತೂಗುವುದರಿಂದ ಸಂತಾನ ಭಾಗ್ಯ ದೊರೆಯುವುದರ ಜೊತೆಗೆ, ಈಗಿರುವ ಮಕ್ಕಳೂ ದಾರಿ ತಪ್ಪದೆ ಸನ್ಮಾರ್ಗದಲ್ಲಿ ನೆಲೆನಿಲ್ಲುವಂತೆ ಅನುಗ್ರಹ ಲಭಿಸುತ್ತದೆ.
 
 ---
 

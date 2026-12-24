@@ -43,8 +43,8 @@ description:
   en: Special worship and offering to Sri Bhootharaja, the vigilant protector deity of the sacred kshetra.
   kn: ಕ್ಷೇತ್ರಪಾಲಕರಾದ ಶ್ರೀ ಭೂತರಾಜರಿಗೆ ವಿಶೇಷ ನೈವೇದ್ಯ, ಪೂಜೆ ಮತ್ತು ರಕ್ಷಾ ಪ್ರಾರ್ಥನೆ.
 significance:
-  en: Removing negative influences, obstacles, evil eyes, and bestowing divine protection to the devotee's household.
-  kn: ವಿಘ್ನಗಳು, ಗ್ರಹದೋಷಗಳು, ದುಷ್ಟ ಶಕ್ತಿಗಳ ನಿವಾರಣೆ ಹಾಗೂ ಕುಟುಂಬಕ್ಕೆ ರಕ್ಷಣೆ ದೊರೆಯುವುದು.
+  en: Removing negative influences, obstacles, evil eyes, stomach ailments, and mental distress, bestowing divine protection to the devotee's household. As Bhavi Rudra (invoked in the Vedic hymn "Stuhi Shrutam"), Sri Bhootharaja is worshipped with Narasimha prasada, especially on Sankramana and aradhana occasions.
+  kn: ವಿಘ್ನಗಳು, ಗ್ರಹದೋಷಗಳು, ದೃಷ್ಟಿಬಾಧೆ, ಉದರರೋಗ ಹಾಗೂ ಮಾನಸಿಕ ವ್ಯಾಧಿಗಳ ನಿವಾರಣೆ ಹಾಗೂ ಕುಟುಂಬಕ್ಕೆ ರಕ್ಷಣೆ ದೊರೆಯುವುದು. ಭಾವೀ ರುದ್ರರಾದ ("ಸ್ತುಹಿ ಶ್ರುತಂ" ಮಂತ್ರೋಕ್ತ) ಶ್ರೀ ಭೂತರಾಜರಿಗೆ ನರಸಿಂಹ ಪ್ರಸಾದ ವಿತರಣೆಯೊಂದಿಗೆ ವಿಶೇಷವಾಗಿ ಸಂಕ್ರಮಣ ಹಾಗೂ ಆರಾಧನಾ ದಿನಗಳಲ್ಲಿ ಈ ಸೇವೆ ಸಲ್ಲಿಸುವುದು ಶ್ರೇಷ್ಠ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Special worship and offering to Sri Bhootharaja, the vigilant protector deity of
 
 ### Significance & Spiritual Benefits (English)
 
-Removing negative influences, obstacles, evil eyes, and bestowing divine protection to the devotee's household.
+Removing negative influences, obstacles, evil eyes, stomach ailments, and mental distress, bestowing divine protection to the devotee's household. As Bhavi Rudra (invoked in the Vedic hymn "Stuhi Shrutam"), Sri Bhootharaja is worshipped with Narasimha prasada, especially on Sankramana and aradhana occasions.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ವಿಘ್ನಗಳು, ಗ್ರಹದೋಷಗಳು, ದುಷ್ಟ ಶಕ್ತಿಗಳ ನಿವಾರಣೆ ಹಾಗೂ ಕುಟುಂಬಕ್ಕೆ ರಕ್ಷಣೆ ದೊರೆಯುವುದು.
+ವಿಘ್ನಗಳು, ಗ್ರಹದೋಷಗಳು, ದೃಷ್ಟಿಬಾಧೆ, ಉದರರೋಗ ಹಾಗೂ ಮಾನಸಿಕ ವ್ಯಾಧಿಗಳ ನಿವಾರಣೆ ಹಾಗೂ ಕುಟುಂಬಕ್ಕೆ ರಕ್ಷಣೆ ದೊರೆಯುವುದು. ಭಾವೀ ರುದ್ರರಾದ ("ಸ್ತುಹಿ ಶ್ರುತಂ" ಮಂತ್ರೋಕ್ತ) ಶ್ರೀ ಭೂತರಾಜರಿಗೆ ನರಸಿಂಹ ಪ್ರಸಾದ ವಿತರಣೆಯೊಂದಿಗೆ ವಿಶೇಷವಾಗಿ ಸಂಕ್ರಮಣ ಹಾಗೂ ಆರಾಧನಾ ದಿನಗಳಲ್ಲಿ ಈ ಸೇವೆ ಸಲ್ಲಿಸುವುದು ಶ್ರೇಷ್ಠ.
 
 ---
 

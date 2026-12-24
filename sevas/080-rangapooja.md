@@ -42,8 +42,8 @@ description:
   en: Rangapooja lighting sacred rows of lamps before Goddess Bhageerathi at Madhwa Sarovara.
   kn: ಮಧ್ವ ಸರೋವರದ ಭಾಗೀರಥಿ ಸನ್ನಿಧಿಯಲ್ಲಿ ದೀಪಗಳ ಅಲಂಕಾರದೊಂದಿಗೆ ರಂಗಪೂಜೆ ನೆರವೇರಿಸುವ ಸೇವೆ.
 significance:
-  en: Reflects divine light on the holy waters, purifying the mind and body of the devotee.
-  kn: ಸರೋವರದ ತೀರದಲ್ಲಿ ದೀಪಾಲಂಕೃತ ರಂಗಪೂಜೆ ನೆರವೇರಿಸಿ ಪವಿತ್ರ ತೇಜಸ್ಸನ್ನು ಪಡೆಯುವುದು.
+  en: Offering sanctified panchakajjaya from Lord Ranga/Rama on a banana leaf encircled by glowing lamps to Sri Mukhyaprana reflects divine light and purifies the devotee's family life.
+  kn: ಶ್ರೀ ರಂಗನ/ರಾಮನ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಪರಿವಾರಕ್ಕೆಲ್ಲರಿಗೂ ಪವಿತ್ರ ತೇಜಸ್ಸು ಹಾಗೂ ಕಷ್ಟ ಪರಿಹಾರ ಲಭಿಸುತ್ತದೆ.
 enabled: true
 ---
 
@@ -70,11 +70,11 @@ Rangapooja lighting sacred rows of lamps before Goddess Bhageerathi at Madhwa Sa
 
 ### Significance & Spiritual Benefits (English)
 
-Reflects divine light on the holy waters, purifying the mind and body of the devotee.
+Offering sanctified panchakajjaya from Lord Ranga/Rama on a banana leaf encircled by glowing lamps to Sri Mukhyaprana reflects divine light and purifies the devotee's family life.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಸರೋವರದ ತೀರದಲ್ಲಿ ದೀಪಾಲಂಕೃತ ರಂಗಪೂಜೆ ನೆರವೇರಿಸಿ ಪವಿತ್ರ ತೇಜಸ್ಸನ್ನು ಪಡೆಯುವುದು.
+ಶ್ರೀ ರಂಗನ/ರಾಮನ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ದೀಪಗಳ ನಡುವೆ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸುವ ರಂಗಪೂಜೆಯಿಂದ ಪರಿವಾರಕ್ಕೆಲ್ಲರಿಗೂ ಪವಿತ್ರ ತೇಜಸ್ಸು ಹಾಗೂ ಕಷ್ಟ ಪರಿಹಾರ ಲಭಿಸುತ್ತದೆ.
 
 ---
 

@@ -43,8 +43,8 @@ description:
   en: Grand seven-day Akhanda Saptotsava chariot festivals accompanied by extensive continuous Annadana.
   kn: ಏಳು ದಿನಗಳ ಕಾಲ ನಿರಂತರ ಸಪ್ತೋತ್ಸವ ರಥೋತ್ಸವಗಳು ಮತ್ತು ಮಹಾ ಅನ್ನದಾನವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಪ್ರಾಯೋಜಿಸುವ ಮಹಾಸೇವೆ.
 significance:
-  en: The pinnacle of festival sponsorship, invoking the grace of Lord Krishna for entire generations.
-  kn: ಏಳು ದಿನಗಳ ಕಾಲ ರಥೋತ್ಸವ ಮತ್ತು ಸಹಸ್ರಾರು ಜನರಿಗೆ ಮಹಾ ಅನ್ನದಾನ ನಡೆಸಿ ವಂಶಪಾರಂಪರ್ಯವಾಗಿ ಮಹಾಪುಣ್ಯ ಗಳಿಸುವ ಸೇವೆ.
+  en: The pinnacle of festival sponsorship commemorating Acharya Madhwa's seven-day consecration on Makara Sankramana, uniting four deities (Krishna, Mukhyaprana, Anantheshwara, and Chandramouleshwara) across three chariots, culminating on Jan 15 in Suvarnotsava (Choornotsava / Hagalu Theru), avabhritha snana, Palla Pooje (worship of the sacred rice mound), and grand anna santarpana ("Yatha yatha upasate tadeva bhavati").
+  kn: ಆಚಾರ್ಯ ಮಧ್ವರು ಮಕರ ಸಂಕ್ರಮಣದಂದು ನೆರವೇರಿಸಿದ ಪ್ರತಿಷ್ಠಾಪನೆಯ ಸ್ಮರಣಾರ್ಥವಾಗಿ ಏಳು ದಿನಗಳ ಕಾಲ ಕೃಷ್ಣ, ಮುಖ್ಯಪ್ರಾಣ, ಅನಂತೇಶ್ವರ ಮತ್ತು ಚಂದ್ರಮೌಳೀಶ್ವರ ಹೀಗೆ ನಾಲ್ಕು ದೇವತೆಗಳ ತ್ರಿರಥೋತ್ಸವ, ಜನವರಿ 15ರ ಸುವರ್ಣೋತ್ಸವ (ಚೂರ್ಣೋತ್ಸವ / ಹಗಲು ತೇರು), ಅವಭೃತ ಸ್ನಾನ, ಪಲ್ಲಪೂಜೆ (ಅನ್ನದ ರಾಶಿಗೆ ಪೂಜೆ) ಮತ್ತು ಮಹಾ ಅನ್ನಸಂತರ್ಪಣೆ ನಡೆಸಿ ("ಯಥಾ ಯಥಾ ಉಪಾಸತೇ ತದೇವ ಭವತಿ") ವಂಶಪಾರಂಪರ್ಯವಾಗಿ ಅನಂತ ಪುಣ್ಯ ಗಳಿಸುವ ಮಹಾಸೇವೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Grand seven-day Akhanda Saptotsava chariot festivals accompanied by extensive co
 
 ### Significance & Spiritual Benefits (English)
 
-The pinnacle of festival sponsorship, invoking the grace of Lord Krishna for entire generations.
+The pinnacle of festival sponsorship commemorating Acharya Madhwa's seven-day consecration on Makara Sankramana, uniting four deities (Krishna, Mukhyaprana, Anantheshwara, and Chandramouleshwara) across three chariots, culminating on Jan 15 in Suvarnotsava (Choornotsava / Hagalu Theru), avabhritha snana, Palla Pooje (worship of the sacred rice mound), and grand anna santarpana ("Yatha yatha upasate tadeva bhavati").
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಏಳು ದಿನಗಳ ಕಾಲ ರಥೋತ್ಸವ ಮತ್ತು ಸಹಸ್ರಾರು ಜನರಿಗೆ ಮಹಾ ಅನ್ನದಾನ ನಡೆಸಿ ವಂಶಪಾರಂಪರ್ಯವಾಗಿ ಮಹಾಪುಣ್ಯ ಗಳಿಸುವ ಸೇವೆ.
+ಆಚಾರ್ಯ ಮಧ್ವರು ಮಕರ ಸಂಕ್ರಮಣದಂದು ನೆರವೇರಿಸಿದ ಪ್ರತಿಷ್ಠಾಪನೆಯ ಸ್ಮರಣಾರ್ಥವಾಗಿ ಏಳು ದಿನಗಳ ಕಾಲ ಕೃಷ್ಣ, ಮುಖ್ಯಪ್ರಾಣ, ಅನಂತೇಶ್ವರ ಮತ್ತು ಚಂದ್ರಮೌಳೀಶ್ವರ ಹೀಗೆ ನಾಲ್ಕು ದೇವತೆಗಳ ತ್ರಿರಥೋತ್ಸವ, ಜನವರಿ 15ರ ಸುವರ್ಣೋತ್ಸವ (ಚೂರ್ಣೋತ್ಸವ / ಹಗಲು ತೇರು), ಅವಭೃತ ಸ್ನಾನ, ಪಲ್ಲಪೂಜೆ (ಅನ್ನದ ರಾಶಿಗೆ ಪೂಜೆ) ಮತ್ತು ಮಹಾ ಅನ್ನಸಂತರ್ಪಣೆ ನಡೆಸಿ ("ಯಥಾ ಯಥಾ ಉಪಾಸತೇ ತದೇವ ಭವತಿ") ವಂಶಪಾರಂಪರ್ಯವಾಗಿ ಅನಂತ ಪುಣ್ಯ ಗಳಿಸುವ ಮಹಾಸೇವೆ.
 
 ---
 

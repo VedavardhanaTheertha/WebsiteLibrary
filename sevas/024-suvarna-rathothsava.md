@@ -43,8 +43,8 @@ description:
   en: The glorious Suvarna Rathotsava (Golden Chariot) procession illuminating Udupi Car Street.
   kn: ಶ್ರೀ ಕೃಷ್ಣ ಮುಖ್ಯಪ್ರಾಣರ ಉತ್ಸವಮೂರ್ತಿಗಳನ್ನು ಚಿನ್ನದ ರಥದಲ್ಲಿ ಕುಳ್ಳಿರಿಸಿ ರಥಬೀದಿಯಲ್ಲಿ ಸಂಭ್ರಮದಿಂದ ಮೆರವಣಿಗೆ ಮಾಡುವ ಸೇವೆ.
 significance:
-  en: Bestowing regal tribute to Lord Krishna and bringing divine effulgence to the devotee's life.
-  kn: ಸುಂದರ ಚಿನ್ನದ ರಥದಲ್ಲಿ ಕೃಷ್ಣನನ್ನು ಮೆರವಣಿಗೆ ಮಾಡಿ, ಸಕಲ ಪಾಪಗಳನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಸೇವೆ.
+  en: Observed daily from Utthana Dwadashi to Bhagirathi Janmadina, Rathotsava teaches us to behold the Lord seated within the chariot of our own body ("Rathastham keshavam drishtva punarjanma na vidyate"). The merit of a Golden Chariot offering is shared by both sponsors and the devotees who pull the chariot chanting "Govinda!", easing obstacles to prosperity.
+  kn: ಉತ್ಥಾನ ದ್ವಾದಶಿಯಿಂದ ಭಾಗೀರಥಿ ಜನ್ಮದಿನದವರೆಗೆ ನಡೆಯುವ ರಥೋತ್ಸವವು ನಮ್ಮ ದೇಹ ರಥದೊಳಗೆ ಭಗವಂತನನ್ನು ಕಾಣುವ ಸಂಕೇತ ("ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ"). ಚಿನ್ನದ ರಥ ಸೇವೆಯ ಪುಣ್ಯವು ಸೇವೆ ನೀಡಿದವರಿಗೂ ಹಾಗೂ "ಗೋವಿಂದ!" ಎಂದು ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ದೊರೆತು ಜೀವನ ಬಂಗಾರಮಯವಾಗುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ The glorious Suvarna Rathotsava (Golden Chariot) procession illuminating Udupi C
 
 ### Significance & Spiritual Benefits (English)
 
-Bestowing regal tribute to Lord Krishna and bringing divine effulgence to the devotee's life.
+Observed daily from Utthana Dwadashi to Bhagirathi Janmadina, Rathotsava teaches us to behold the Lord seated within the chariot of our own body ("Rathastham keshavam drishtva punarjanma na vidyate"). The merit of a Golden Chariot offering is shared by both sponsors and the devotees who pull the chariot chanting "Govinda!", easing obstacles to prosperity.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಸುಂದರ ಚಿನ್ನದ ರಥದಲ್ಲಿ ಕೃಷ್ಣನನ್ನು ಮೆರವಣಿಗೆ ಮಾಡಿ, ಸಕಲ ಪಾಪಗಳನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಸೇವೆ.
+ಉತ್ಥಾನ ದ್ವಾದಶಿಯಿಂದ ಭಾಗೀರಥಿ ಜನ್ಮದಿನದವರೆಗೆ ನಡೆಯುವ ರಥೋತ್ಸವವು ನಮ್ಮ ದೇಹ ರಥದೊಳಗೆ ಭಗವಂತನನ್ನು ಕಾಣುವ ಸಂಕೇತ ("ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ"). ಚಿನ್ನದ ರಥ ಸೇವೆಯ ಪುಣ್ಯವು ಸೇವೆ ನೀಡಿದವರಿಗೂ ಹಾಗೂ "ಗೋವಿಂದ!" ಎಂದು ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ದೊರೆತು ಜೀವನ ಬಂಗಾರಮಯವಾಗುತ್ತದೆ.
 
 ---
 

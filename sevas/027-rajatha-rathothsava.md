@@ -43,8 +43,8 @@ description:
   en: Rajatha Rathotsava (Silver Chariot) procession, a classic nightly festival of divine splendor.
   kn: ಬೆಳ್ಳಿಯ ನಕ್ಷತ್ರಖಚಿತ ರಜತ ರಥದಲ್ಲಿ ಶ್ರೀ ಕೃಷ್ಣನ ಉತ್ಸವವನ್ನು ಭಕ್ತಿಯಿಂದ ನಡೆಸುವ ಸೇವೆ.
 significance:
-  en: The silver chariot reflects cooling moonlight grace, granting mental serenity and joy.
-  kn: ಮನಸ್ಸಿನ ಶಾಂತಿ, ಸಂತೋಷ ಮತ್ತು ಸಕಲ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ಕರುಣಿಸುವ ಬೆಳ್ಳಿಯ ರಥೋತ್ಸವ ಸೇವೆ.
+  en: The silver chariot reflects cooling moonlight grace, granting mental serenity and joy — observed during the Rathotsava season (Utthana Dwadashi to Bhagirathi Janmadina), helping ease obstacles to prosperity and sharing merit with devotees chanting "Govinda!".
+  kn: ಮನಸ್ಸಿನ ಶಾಂತಿ, ಸಂತೋಷ ಮತ್ತು ಆರ್ಥಿಕ ಅಡಚಣೆಗಳ ನಿವಾರಣೆಗೆ ನೆರವಾಗುವ ಬೆಳ್ಳಿಯ ರಥೋತ್ಸವ ಸೇವೆ. ಉತ್ಥಾನ ದ್ವಾದಶಿಯಿಂದ ಭಾಗೀರಥಿ ಜನ್ಮದಿನದವರೆಗೆ ನಡೆಯುವ ಈ ಸೇವೆಯ ಪುಣ್ಯವು ಸೇವೆ ನೀಡಿದವರಿಗೂ ಹಾಗೂ ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ಲಭಿಸುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Rajatha Rathotsava (Silver Chariot) procession, a classic nightly festival of di
 
 ### Significance & Spiritual Benefits (English)
 
-The silver chariot reflects cooling moonlight grace, granting mental serenity and joy.
+The silver chariot reflects cooling moonlight grace, granting mental serenity and joy — observed during the Rathotsava season (Utthana Dwadashi to Bhagirathi Janmadina), helping ease obstacles to prosperity and sharing merit with devotees chanting "Govinda!".
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಮನಸ್ಸಿನ ಶಾಂತಿ, ಸಂತೋಷ ಮತ್ತು ಸಕಲ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ಕರುಣಿಸುವ ಬೆಳ್ಳಿಯ ರಥೋತ್ಸವ ಸೇವೆ.
+ಮನಸ್ಸಿನ ಶಾಂತಿ, ಸಂತೋಷ ಮತ್ತು ಆರ್ಥಿಕ ಅಡಚಣೆಗಳ ನಿವಾರಣೆಗೆ ನೆರವಾಗುವ ಬೆಳ್ಳಿಯ ರಥೋತ್ಸವ ಸೇವೆ. ಉತ್ಥಾನ ದ್ವಾದಶಿಯಿಂದ ಭಾಗೀರಥಿ ಜನ್ಮದಿನದವರೆಗೆ ನಡೆಯುವ ಈ ಸೇವೆಯ ಪುಣ್ಯವು ಸೇವೆ ನೀಡಿದವರಿಗೂ ಹಾಗೂ ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ಲಭಿಸುತ್ತದೆ.
 
 ---
 

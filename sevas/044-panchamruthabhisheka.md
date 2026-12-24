@@ -43,8 +43,8 @@ description:
   en: "Sacred ritual bathing (abhisheka) with five divine nectars: milk, curd, ghee, honey, and sugar."
   kn: ಹಾಲು, ಮೊಸರು, ತುಪ್ಪ, ಜೇನುತುಪ್ಪ ಮತ್ತು ಸಕ್ಕರೆಯಿಂದ ಶ್ರೀ ಕೃಷ್ಣನಿಗೆ ನೆರವೇರುವ ಪವಿತ್ರ ಪಂಚಾಮೃತ ಸ್ನಾನ.
 significance:
-  en: Panchamrutha abhisheka sacred ritual bathing purifies bodily health, removes afflictions, and bestows vitality and spiritual purity.
-  kn: ದೇಹ ಮತ್ತು ಮನಸ್ಸಿನ ಶುದ್ಧಿಗೆ, ರೋಗ ನಿವಾರಣೆಗೆ ಹಾಗೂ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕೆ ಪಂಚಾಮೃತಾಭಿಷೇಕ ಶ್ರೇಷ್ಠ.
+  en: Daily panchamrutha abhisheka (milk, curd, cow ghee, honey, jaggery) followed by phala panchamrutha (tender coconut and banana), and ksheerabhisheka to the sacred Saligrama shila, purifies impurities, relieves illness, and turns life toward nectar-like serenity (amrita).
+  kn: ಹಾಲು, ಮೊಸರು, ದನದ ತುಪ್ಪ, ಜೇನುತುಪ್ಪ ಮತ್ತು ಬೆಲ್ಲದ ನಿತ್ಯ ಪಂಚಾಮೃತ ಅಭಿಷೇಕ, ಎಳನೀರು-ಬಾಳೆಹಣ್ಣಿನ ಫಲ ಪಂಚಾಮೃತ ಹಾಗೂ ಸಾಲಗ್ರಾಮ ಶಿಲೆಯ ಕ್ಷೀರಾಭಿಷೇಕವು ಮೈಲಿಗೆ ಮತ್ತು ಅನಾರೋಗ್ಯವನ್ನು ದೂರ ಮಾಡಿ ಜೀವನವನ್ನು ಅಮೃತಮಯವಾಗಿಸುತ್ತದೆ.
 enabled: true
 ---
 
@@ -75,7 +75,7 @@ Purifies bodily health, removes afflictions, and bestows vitality and spiritual 
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ದೇಹ ಮತ್ತು ಮನಸ್ಸಿನ ಶುದ್ಧಿಗೆ, ರೋಗ ನಿವಾರಣೆಗೆ ಹಾಗೂ ದೀರ್ಘಾಯುಷ್ಯಕ್ಕೆ ಪಂಚಾಮೃತಾಭಿಷೇಕ ಶ್ರೇಷ್ಠ.
+ಹಾಲು, ಮೊಸರು, ದನದ ತುಪ್ಪ, ಜೇನುತುಪ್ಪ ಮತ್ತು ಬೆಲ್ಲದ ನಿತ್ಯ ಪಂಚಾಮೃತ ಅಭಿಷೇಕ, ಎಳನೀರು-ಬಾಳೆಹಣ್ಣಿನ ಫಲ ಪಂಚಾಮೃತ ಹಾಗೂ ಸಾಲಗ್ರಾಮ ಶಿಲೆಯ ಕ್ಷೀರಾಭಿಷೇಕವು ಮೈಲಿಗೆ ಮತ್ತು ಅನಾರೋಗ್ಯವನ್ನು ದೂರ ಮಾಡಿ ಜೀವನವನ್ನು ಅಮೃತಮಯವಾಗಿಸುತ್ತದೆ.
 
 ---
 

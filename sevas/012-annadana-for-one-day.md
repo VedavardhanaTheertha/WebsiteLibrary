@@ -43,8 +43,8 @@ description:
   en: Full one-day sponsorship of the renowned Mahaprasada Annadana for all pilgrims visiting Sri Krishna Matha.
   kn: ಶ್ರೀ ಕೃಷ್ಣ ಮಠದಲ್ಲಿ ಒಂದು ಪೂರ್ಣ ದಿನದ ಸಂಪೂರ್ಣ ಮಹಾ ಅನ್ನದಾನವನ್ನು ಪ್ರಾಯೋಜಿಸುವ ಶ್ರೇಷ್ಠ ಸೇವೆ.
 significance:
-  en: Directly satisfying thousands of hungry souls with Lord Krishna's sanctified food.
-  kn: ದಿನವಿಡೀ ಆಗಮಿಸುವ ಸಹಸ್ರಾರು ಭಕ್ತರಿಗೆ ಹೊಟ್ಟೆತುಂಬ ಪ್ರಸಾದ ಬಡಿಸುವ ಮೂಲಕ ಅಪಾರ ಧನ್ಯತೆ ತರುವ ಸೇವೆ.
+  en: Directly satisfying thousands of hungry souls with Lord Krishna's sanctified food in Anna Brahma Kshetra — echoing Acharya Madhwa's injunction ("A shvabhyah a shvapakebhyah dadyadannam samastashah") and meaningful on birth stars, birthdays, and anniversaries.
+  kn: ಅನ್ನಬ್ರಹ್ಮ ಕ್ಷೇತ್ರವಾದ ಉಡುಪಿಯಲ್ಲಿ ದಿನವಿಡೀ ಆಗಮಿಸುವ ಸಹಸ್ರಾರು ಭಕ್ತರಿಗೆ ಹೊಟ್ಟೆತುಂಬ ಪ್ರಸಾದ ಬಡಿಸುವ ಸೇವೆ ("ಆ ಶ್ವಭ್ಯಃ ಆ ಶ್ವಪಾಕೇಭ್ಯಃ ದದ್ಯಾದನ್ನಂ ಸಮಸ್ತಶಃ"). ಜನ್ಮ ನಕ್ಷತ್ರ, ಹುಟ್ಟುಹಬ್ಬ ಮತ್ತು ವಿವಾಹ ವಾರ್ಷಿಕೋತ್ಸವದಂದು ಈ ಸೇವೆ ಸಲ್ಲಿಸುವುದು ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Full one-day sponsorship of the renowned Mahaprasada Annadana for all pilgrims v
 
 ### Significance & Spiritual Benefits (English)
 
-Directly satisfying thousands of hungry souls with Lord Krishna's sanctified food.
+Directly satisfying thousands of hungry souls with Lord Krishna's sanctified food in Anna Brahma Kshetra — echoing Acharya Madhwa's injunction ("A shvabhyah a shvapakebhyah dadyadannam samastashah") and meaningful on birth stars, birthdays, and anniversaries.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ದಿನವಿಡೀ ಆಗಮಿಸುವ ಸಹಸ್ರಾರು ಭಕ್ತರಿಗೆ ಹೊಟ್ಟೆತುಂಬ ಪ್ರಸಾದ ಬಡಿಸುವ ಮೂಲಕ ಅಪಾರ ಧನ್ಯತೆ ತರುವ ಸೇವೆ.
+ಅನ್ನಬ್ರಹ್ಮ ಕ್ಷೇತ್ರವಾದ ಉಡುಪಿಯಲ್ಲಿ ದಿನವಿಡೀ ಆಗಮಿಸುವ ಸಹಸ್ರಾರು ಭಕ್ತರಿಗೆ ಹೊಟ್ಟೆತುಂಬ ಪ್ರಸಾದ ಬಡಿಸುವ ಸೇವೆ ("ಆ ಶ್ವಭ್ಯಃ ಆ ಶ್ವಪಾಕೇಭ್ಯಃ ದದ್ಯಾದನ್ನಂ ಸಮಸ್ತಶಃ"). ಜನ್ಮ ನಕ್ಷತ್ರ, ಹುಟ್ಟುಹಬ್ಬ ಮತ್ತು ವಿವಾಹ ವಾರ್ಷಿಕೋತ್ಸವದಂದು ಈ ಸೇವೆ ಸಲ್ಲಿಸುವುದು ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ.
 
 ---
 

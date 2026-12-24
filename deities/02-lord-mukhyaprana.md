@@ -25,6 +25,8 @@ Lord Sri Mukhyaprana at the Shiroor Moola Matha has an ancient and revered linea
 
 When Sri Madhwacharyaru arrived here in the 13th century, he consecrated Lord Sri Vittala in direct view of Lord Mukhyaprana, harmonizing the spiritual radiance of the Kshetra. Devotees offer special prayers here for inner strength, courage, relief from health challenges, and spiritual clarity.
 
+In the Udupi tradition, **Sri Mukhyaprana** is also revered as the presiding deity (*abhimani*) of butter (*navaneeta*), which explains Lord Balakrishna's special fondness for offerings of butter. During **Rangapooja**, sanctified *panchakajjaya* offered to Lord Rama/Ranga is presented to Sri Mukhyaprana amidst glowing lamps on a banana leaf. Within the Krishna Matha dining hall, **Bhojana Shala Mukhyaprana** safeguards the eternal tradition of *Annadana*.
+
 ---
 
 # ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರು (ಶೀರೂರು ಮೂಲ ಮಠ)
@@ -32,3 +34,5 @@ When Sri Madhwacharyaru arrived here in the 13th century, he consecrated Lord Sr
 ಶೀರೂರು ಮೂಲ ಮಠದಲ್ಲಿರುವ ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರ ಸನ್ನಿಧಾನವು ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಹಾಗೂ ಪವಾಡಸದೃಶವಾದದ್ದು. ತ್ರೇತಾಯುಗದಲ್ಲಿ ಜಾಬಾಲಿ ಮುನಿಗಳು ಸುವರ್ಣ ನದಿಯ ದಂಡೆಯಲ್ಲಿ ತಪಸ್ಸು ಮಾಡಿ ಈ ಮೂರ್ತಿಯನ್ನು ಪ್ರತಿಷ್ಠಾಪಿಸಿದರು.
 
 ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರು ಈ ಕ್ಷೇತ್ರಕ್ಕೆ ಆಗಮಿಸಿ ಮುಖ್ಯಪ್ರಾಣನ ಸಮ್ಮುಖದಲ್ಲಿಯೇ ಶ್ರೀ ವಿಠಲ ದೇವರನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಈ ಸನ್ನಿಧಾನದಲ್ಲಿ ಪ್ರಾರ್ಥನೆ ಸಲ್ಲಿಸುವುದರಿಂದ ಭಯ, ಕಷ್ಟಗಳು ದೂರವಾಗಿ ಮನಃಶಾಂತಿ ಮತ್ತು ಧೈರ್ಯ ಪ್ರಾಪ್ತಿಯಾಗುತ್ತದೆ.
+
+ಉಡುಪಿ ಪರಂಪರೆಯಲ್ಲಿ **ಶ್ರೀ ಮುಖ್ಯಪ್ರಾಣ ದೇವರು** ಬೆಣ್ಣೆಗೆ (*ನವನೀತ*) ಅಭಿಮಾನಿ ದೇವರಾಗಿರುವುದರಿಂದಲೇ ಬಾಲಕೃಷ್ಣನಿಗೆ ಬೆಣ್ಣೆ ಅತ್ಯಂತ ಪ್ರಿಯ. **ರಂಗಪೂಜೆ**ಯಲ್ಲಿ ಭಗವಂತನಿಗೆ ಸಮರ್ಪಿಸಿದ ಪಂಚಕಜ್ಜಾಯ ಪ್ರಸಾದವನ್ನು ದೀಪಗಳ ನಡುವೆ ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ಹನುಮಂತನಿಗೆ ಅರ್ಪಿಸಲಾಗುತ್ತದೆ. ಹಾಗೆಯೇ ಶ್ರೀ ಲಕ್ಷ್ಮೀಸಮುದ್ರ ತೀರ್ಥರು ಪ್ರತಿಷ್ಠಾಪಿಸಿದ **ಭೋಜನಶಾಲಾ ಮುಖ್ಯಪ್ರಾಣ ದೇವರು** ಉಡುಪಿಯ ನಿತ್ಯ ಅನ್ನದಾನಕ್ಕೆ ದಿವ್ಯ ರಕ್ಷೆಯಾಗಿದ್ದಾರೆ.

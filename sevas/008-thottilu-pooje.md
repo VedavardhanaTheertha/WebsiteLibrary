@@ -43,8 +43,8 @@ description:
   en: Sacred Thottilu (Cradle) Pooja placing infant or prayer in the divine cradle of Bala Krishna for child welfare.
   kn: ಬಾಲಕೃಷ್ಣನ ತೊಟ್ಟಿಲಿನಲ್ಲಿ ಮಗುವನ್ನು ಮಲಗಿಸಿ ಆಶೀರ್ವಾದ ಪಡೆಯುವ ಸಂತಾನ ಭಾಗ್ಯ ಮತ್ತು ಮಕ್ಕಳ ಕಲ್ಯಾಣದ ಪವಿತ್ರ ಪೂಜೆ.
 significance:
-  en: Bestowing the blessing of progeny, good health, and long life to children under Lord Krishna's protection.
-  kn: ಸಂತಾನ ಸೌಭಾಗ್ಯ, ಮಕ್ಕಳ ದೀರ್ಘಾಯುಷ್ಯ, ಉತ್ತಮ ಆರೋಗ್ಯ ಮತ್ತು ವಿದ್ಯೆಯ ಸಿದ್ಧಿಗಾಗಿ ಬಾಲಕೃಷ್ಣನಿಗೆ ಮಾಡುವ ಸೇವೆ.
+  en: Bestowing the blessing of progeny, good health, and long life to children under the protection of three-braided Balakrishna ("Devakisuta Govinda") — steadying existing children on the right path just as a rocked cradle rests in balance.
+  kn: ಉಡುಪಿಯ ಮೂರು ಜಡೆಯ ಬಾಲಕೃಷ್ಣನನ್ನು ("ದೇವಕೀಸುತ ಗೋವಿಂದ") ತೊಟ್ಟಿಲಿನಲ್ಲಿ ತೂಗುವುದರಿಂದ ಸಂತಾನ ಸೌಭಾಗ್ಯ, ಮಕ್ಕಳ ದೀರ್ಘಾಯುಷ್ಯ, ಆರೋಗ್ಯ ಮತ್ತು ವಿದ್ಯಾಸಿದ್ಧಿ ದೊರೆಯುವುದರ ಜೊತೆಗೆ, ಈಗಿರುವ ಮಕ್ಕಳೂ ದಾರಿ ತಪ್ಪದೆ ಸನ್ಮಾರ್ಗದಲ್ಲಿ ನೆಲೆನಿಲ್ಲುವಂತೆ ಅನುಗ್ರಹ ಲಭಿಸುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Sacred Thottilu (Cradle) Pooja placing infant or prayer in the divine cradle of 
 
 ### Significance & Spiritual Benefits (English)
 
-Bestowing the blessing of progeny, good health, and long life to children under Lord Krishna's protection.
+Bestowing the blessing of progeny, good health, and long life to children under the protection of three-braided Balakrishna ("Devakisuta Govinda") — steadying existing children on the right path just as a rocked cradle rests in balance.
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಸಂತಾನ ಸೌಭಾಗ್ಯ, ಮಕ್ಕಳ ದೀರ್ಘಾಯುಷ್ಯ, ಉತ್ತಮ ಆರೋಗ್ಯ ಮತ್ತು ವಿದ್ಯೆಯ ಸಿದ್ಧಿಗಾಗಿ ಬಾಲಕೃಷ್ಣನಿಗೆ ಮಾಡುವ ಸೇವೆ.
+ಉಡುಪಿಯ ಮೂರು ಜಡೆಯ ಬಾಲಕೃಷ್ಣನನ್ನು ("ದೇವಕೀಸುತ ಗೋವಿಂದ") ತೊಟ್ಟಿಲಿನಲ್ಲಿ ತೂಗುವುದರಿಂದ ಸಂತಾನ ಸೌಭಾಗ್ಯ, ಮಕ್ಕಳ ದೀರ್ಘಾಯುಷ್ಯ, ಆರೋಗ್ಯ ಮತ್ತು ವಿದ್ಯಾಸಿದ್ಧಿ ದೊರೆಯುವುದರ ಜೊತೆಗೆ, ಈಗಿರುವ ಮಕ್ಕಳೂ ದಾರಿ ತಪ್ಪದೆ ಸನ್ಮಾರ್ಗದಲ್ಲಿ ನೆಲೆನಿಲ್ಲುವಂತೆ ಅನುಗ್ರಹ ಲಭಿಸುತ್ತದೆ.
 
 ---
 

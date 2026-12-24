@@ -76,7 +76,7 @@ Swamiji observes a disciplined daily routine in the highest ascetic tradition:
 - Concludes the evening with japa, sandhya vandana, and Sri Krishna pooja kainkaryas at the Krishna temple.
 
 ### Maiden Paryaya (2026–2028)
-Sri Vedavardhana Teertharu is scheduled to ascend the sacred Sarvajna Peetha in Udupi on 18 January 2026, assuming the biennial administrative and worship rights (*Paryaya*) of the world-renowned Sri Krishna Matha. Under his leadership, traditional preliminary rituals—including the Baale Muhurtha, Akki Muhurtha, Kattige Muhurtha, and Bhatta Muhurtha—are observed in preparation for this historic spiritual festival.
+Sri Vedavardhana Teertharu is scheduled to ascend the sacred Sarvajna Peetha in Udupi on 18 January 2026, assuming the biennial administrative and worship rights (*Paryaya*) of the world-renowned Sri Krishna Matha. Under his leadership, traditional preliminary rituals—including the Baale Muhurtha (1,000 banana saplings planted on Muhurtha day and 10,000 at Moola Shiroor), Akki Muhurtha, Kattige Muhurtha (devotee-collected firewood ratha), Chappara Muhurtha, and Bhatta/Dhanya Muhurtha—are observed in preparation for this historic spiritual festival. Key initiatives highlighted for his maiden Paryaya include the **Krishna Mantra Lekhana Yajna** (collective chanting and writing of *"Shri Krishnaya Namaha"*), a single annual **Saptotsava** aligned with Makara Sankranti and *prashnashastra*, and the revival of sunrise **Malpe Teerthakali** aradhana honoring the Marakala community.
 
 ### ಕನ್ನಡ ವಿವರಗಳು (Kannada Details)
 
@@ -102,4 +102,4 @@ Sri Vedavardhana Teertharu is scheduled to ascend the sacred Sarvajna Peetha in 
 ಶ್ರೀಪಾದಂಗಳವರು ನಿತ್ಯವೂ ಮುಂಜಾನೆ ಬ್ರಾಹ್ಮೀ ಮುಹೂರ್ತದಲ್ಲಿ ಎದ್ದು ಪ್ರಣವಾದಿ ಅಷ್ಟ ಮಹಾಮಂತ್ರ ಜಪಾದಿ ಅನುಷ್ಠಾನಗಳನ್ನು ಮುಗಿಸುತ್ತಾರೆ. ನಂತರ ಶ್ರೀಕೃಷ್ಣಮಠದಲ್ಲಿ ಕಲಶ ಪೂಜೆಯಿಂದ ಹಿಡಿದು ಅಲಂಕಾರ ಪೂಜೆಯವರೆಗೆ ಪಾಲ್ಗೊಳ್ಳುತ್ತಾರೆ. ತದನಂತರ ಶೀರೂರು ಮಠದ ಚಿಕ್ಕಪಟ್ಟದ ದೇವರ ಪೂಜೆ ಮುಗಿಸಿ, ವೇದಾಧ್ಯಯನ ನಡೆಸಿ, ಮಧ್ಯಾಹ್ನ ಅನುಷ್ಠಾನ, ಹಸ್ತೋದಕ ಸ್ವೀಕಾರ, ಕೃಷ್ಣಾಪುರ ಶ್ರೀಗಳಲ್ಲಿ ವೇದಾಂತಾಧ್ಯಯನ, ಸಂಜೆ ಜಪಾನುಷ್ಠಾನ ಹಾಗೂ ಶ್ರೀಕೃಷ್ಣ ಪೂಜಾ ಕೈಂಕರ್ಯಗಳನ್ನು ಸಾಂಗವಾಗಿ ನೆರವೇರಿಸುತ್ತಾರೆ.
 
 #### ಪ್ರಥಮ ಪರ್ಯಾಯ ಮಹೋತ್ಸವ (೨೦೨೬–೨೦೨೮)
-ಶ್ರೀ ವೇದವರ್ಧನ ತೀರ್ಥ ಶ್ರೀಪಾದಂಗಳವರು ೨೦೨೬ ಜನವರಿ ೧೮ ರಂದು ಪ್ರಥಮ ಬಾರಿಗೆ ಜಗದ್ಗುರು ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರ ಪವಿತ್ರ ಸರ್ವಜ್ಞ ಪೀಠವನ್ನು ಆರೋಹಣ ಮಾಡಲಿದ್ದಾರೆ. ಪರ್ಯಾಯದ ಪೂರ್ವಭಾವಿ ಧಾರ್ಮಿಕ ಮುಹೂರ್ತಗಳಾದ ಬಾಳೆ ಮುಹೂರ್ತ, ಅಕ್ಕಿ ಮುಹೂರ್ತ, ಕಟ್ಟಿಗೆ ಮುಹೂರ್ತ ಮತ್ತು ಭತ್ತ ಮುಹೂರ್ತಗಳು ಶಾಸ್ತ್ರೋಕ್ತವಾಗಿ ಸಂಪನ್ನಗೊಂಡಿವೆ.
+ಶ್ರೀ ವೇದವರ್ಧನ ತೀರ್ಥ ಶ್ರೀಪಾದಂಗಳವರು ೨೦೨೬ ಜನವರಿ ೧೮ ರಂದು ಪ್ರಥಮ ಬಾರಿಗೆ ಜಗದ್ಗುರು ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರ ಪವಿತ್ರ ಸರ್ವಜ್ಞ ಪೀಠವನ್ನು ಆರೋಹಣ ಮಾಡಲಿದ್ದಾರೆ. ಪರ್ಯಾಯದ ಪೂರ್ವಭಾವಿ ಧಾರ್ಮಿಕ ಮುಹೂರ್ತಗಳಾದ ಬಾಳೆ ಮುಹೂರ್ತ (ಮುಹೂರ್ತದಂದು ೧,೦೦೦ ಹಾಗೂ ಮೂಲ ಶೀರೂರಿನಲ್ಲಿ ೧೦,೦೦೦ ಬಾಳೆ ಗಿಡಗಳು), ಅಕ್ಕಿ ಮುಹೂರ್ತ, ಕಟ್ಟಿಗೆ ಮುಹೂರ್ತ, ಚಪ್ಪರ ಮುಹೂರ್ತ ಮತ್ತು ಭತ್ತ/ಧಾನ್ಯ ಮುಹೂರ್ತಗಳು ಶಾಸ್ತ್ರೋಕ್ತವಾಗಿ ಸಂಪನ್ನಗೊಂಡಿವೆ. ಈ ಪ್ರಥಮ ಪರ್ಯಾಯದಲ್ಲಿ **ಕೃಷ್ಣ ಮಂತ್ರ ಲೇಖನ ಯಜ್ಞ**, ಮಕರ ಸಂಕ್ರಮಣದಲ್ಲಿ ಶಾಸ್ತ್ರೋಕ್ತ ಏಕ ವಾರ್ಷಿಕ **ಸಪ್ತೋತ್ಸವ** ಹಾಗೂ ಮರಕಲ ಸಮುದಾಯದ ಕೊಡುಗೆಯನ್ನು ಸ್ಮರಿಸುವ **ಮಲ್ಪೆ ತೀರ್ಥಕಳಿ** ಸೂರ್ಯೋದಯ ಆರಾಧನೆಗಳು ವಿಶೇಷವಾಗಿ ಹಮ್ಮಿಕೊಳ್ಳಲ್ಪಟ್ಟಿವೆ.

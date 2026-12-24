@@ -51,6 +51,10 @@ For any pilgrim journeying to Udupi, a visit to Sri Vadabhandeshwara at Malpe pr
 
 Standing before Lord Balarama, devotees pray for inner strength, moral courage, purity of intellect, and unwavering devotion to Sri Hari and Vayu. The serene coastal breeze, the sacred memory of Sri Madhwacharya waving his saffron cloth to quell the raging ocean, and the historic soil of Malpe converge to awaken a profound sense of surrender (Prapatti) in the heart of the Dvaita devotee.
 
+### Teerthakali & the Marakala Heritage
+
+The coastal spot where Acharya Madhwa stepped into the sea on Makara Sankramana to retrieve Lord Balakrishna's idol is fondly revered as **Teerthakali**. Local **Marakala** (traditional fishing) community members assisted the Acharya in bringing the heavy idol ashore, establishing an enduring bond (*avinabhava sambandha*) with Sri Krishna Matha. Guided by traditional custom and *Ashtamangala Prashne*, devotees observe **samudra snana** and **tila tarpana** during *parvakalas* (Sankramana, Amavasya, and Hunnime), accompanied at sunrise (6:00–8:00 AM) on Makara Sankramana by Satyanarayana, Vedavyasa, Acharya Madhwa, and Samudra poojas followed by a procession to Car Street.
+
 ---
 
 ## ಕನ್ನಡ
@@ -84,3 +88,7 @@ Standing before Lord Balarama, devotees pray for inner strength, moral courage, 
 ಉಡುಪಿಯ ಯಾತ್ರೆಯನ್ನು ಕೈಗೊಳ್ಳುವ ಪ್ರತಿಯೊಬ್ಬ ಮುಮುಕ್ಷುವಿಗೂ ಮಲ್ಪೆಯ ವಡಭಾಂಡೇಶ್ವರ ದರ್ಶನವು ಅಪೂರ್ವ ಆಧ್ಯಾತ್ಮಿಕ ಶಾಂತಿಯನ್ನು ಕರುಣಿಸುತ್ತದೆ. ದೇವಾಲಯದ ಪ್ರಾಕಾರದಲ್ಲಿ ನಿಂತು ಸಮುದ್ರದ ಅನಂತ ಅಲೆಗಳ ಮೊರೆತವನ್ನು ಆಲಿಸುವಾಗ, ಭವಸಾಗರದ ಉಗ್ರ ಬಿರುಗಾಳಿಯಿಂದ ನಮ್ಮನ್ನು ರಕ್ಷಿಸಿ ದಡ ಮುಟ್ಟಿಸಲು ಶ್ರೀ ಮಧ್ವಗುರುಗಳ ಸದ್ಬೋಧನೆಯೊಂದೇ ಶ್ರೇಷ್ಠ ಸಾಧನವೆಂಬ ಜ್ಞಾನೋದಯವಾಗುತ್ತದೆ.
 
 ಬಲರಾಮನ ಸನ್ನಿಧಿಯಲ್ಲಿ ಪ್ರಾರ್ಥಿಸುವುದರಿಂದ ಮನೋಬಲ, ಸತ್ತ್ವಗುಣ, ಧರ್ಮನಿಷ್ಠೆ ಮತ್ತು ಭಗವದ್ಭಕ್ತಿಯು ವೃದ್ಧಿಯಾಗುತ್ತದೆ. ಆಚಾರ್ಯ ಮಧ್ವರ ಕಾವಿ ವಸ್ತ್ರದ ಗಾಳಿಗೆ ಶರಣಾದ ಕಡಲು, ಪವಿತ್ರ ಗೋಪೀಚಂದನದ ಕಥೆ, ಮತ್ತು ಶಾಂತ ಮುಖಮುದ್ರೆಯ ಬಲರಾಮ ದೇವತೆಯು ಭಕ್ತರ ಹೃದಯದಲ್ಲಿ ಅಚಲವಾದ ಭಗವತ್ ಸಮರ್ಪಣಾ ಭಾವವನ್ನು ಜಾಗೃತಗೊಳಿಸುತ್ತವೆ.
+
+### ತೀರ್ಥಕಳಿ ಮತ್ತು ಮರಕಲ ಪರಂಪರೆ
+
+ಮಕರ ಸಂಕ್ರಮಣದಂದು ಆಚಾರ್ಯ ಮಧ್ವರು ಸಮುದ್ರದಿಂದ ಶ್ರೀಕೃಷ್ಣನ ವಿಗ್ರಹವನ್ನು ಎತ್ತಿ ತಂದ ಮಲ್ಪೆಯ ಪವಿತ್ರ ಸ್ಥಳವನ್ನು **ತೀರ್ಥಕಳಿ** ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಆ ಸಂದರ್ಭದಲ್ಲಿ ಬೆಸ್ತರ **ಮರಕಲ** ಸಮುದಾಯದವರು ಆಚಾರ್ಯರಿಗೆ ಸಹಾಯ ಮಾಡಿದ್ದರಿಂದ ಅವರಿಗೂ ಶ್ರೀ ಕೃಷ್ಣ ಮಠಕ್ಕೂ ಅವಿನಾಭಾವ ಸಂಬಂಧವಿದೆ. ಸಂಕ್ರಮಣ, ಅಮಾವಾಸ್ಯೆ ಮತ್ತು ಹುಣ್ಣಿಮೆಗಳಂತಹ ಪರ್ವಕಾಲಗಳಲ್ಲಿ ಮಾತ್ರ ಸಮುದ್ರ ಸ್ಪರ್ಶ/ಸ್ನಾನ ಮಾಡಬೇಕೆಂಬ ನಿಯಮದಂತೆ, ಮಕರ ಸಂಕ್ರಮಣದ ಮುಂಜಾನೆ (6–8 ಗಂಟೆ) ಸತ್ಯನಾರಾಯಣ, ವೇದವ್ಯಾಸ, ಆಚಾರ್ಯ ಮಧ್ವ ಮತ್ತು ಸಮುದ್ರ ಪೂಜೆಗಳನ್ನು ನೆರವೇರಿಸಿ ತಿಲತರ್ಪಣ ಹಾಗೂ ವಾಹನ ಜಾಥದ ಮೂಲಕ ರಥಬೀದಿಗೆ ತೆರಳುವ ಪರಂಪರೆ ಪುನರುಜ್ಜೀವನಗೊಳ್ಳುತ್ತಿದೆ.

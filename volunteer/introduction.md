@@ -20,7 +20,7 @@ fields:
     en: Ready to Serve?
     kn: ಸೇವೆಗೆ ಸಿದ್ಧರೇ?
   vol_ready_body:
-    en: Fill out the volunteer registration form and our team will reach out within 48 hours. All backgrounds, ages, and skill levels are welcome.
-    kn: ಸ್ವಯಂಸೇವಕ ನೋಂದಣಿ ಫಾರ್ಮ್ ತುಂಬಿ. 48 ಗಂಟೆಯೊಳಗೆ ನಮ್ಮ ತಂಡ ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಎಲ್ಲ ಹಿನ್ನೆಲೆ, ವಯಸ್ಸು ಮತ್ತು ಕೌಶಲ್ಯಗಳವರಿಗೂ ಸ್ವಾಗತ.
+    en: Fill out the volunteer registration form and our team will reach out within 48 hours. All backgrounds, ages, and skill levels are welcome. Whether you can join for 3 days, a week, 10 days, or a month, free meals and accommodation are provided by the Matha — in the spirit of threefold service (kayika, vachika, and manasika) to Lord Krishna's devotees.
+    kn: ಸ್ವಯಂಸೇವಕ ನೋಂದಣಿ ಫಾರ್ಮ್ ತುಂಬಿ. 48 ಗಂಟೆಯೊಳಗೆ ನಮ್ಮ ತಂಡ ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಎಲ್ಲ ಹಿನ್ನೆಲೆ, ವಯಸ್ಸು ಮತ್ತು ಕೌಶಲ್ಯಗಳವರಿಗೂ ಸ್ವಾಗತ. 3 ದಿನ, ಒಂದು ವಾರ, 10 ದಿನ ಅಥವಾ ಒಂದು ತಿಂಗಳು ಸೇವೆಗೆ ಬರಬಹುದು; ಶ್ರೀ ಮಠದಿಂದ ಉಚಿತ ಊಟ ಮತ್ತು ವಸತಿ ವ್ಯವಸ್ಥೆ ಇರುತ್ತದೆ. ದೈಹಿಕ, ವಾಚಿಕ ಮತ್ತು ಮಾನಸಿಕ ಸೇವೆಯ ಮೂಲಕ ಕೃಷ್ಣ ಭಕ್ತರಿಗೆ ಸೇವೆ ಸಲ್ಲಿಸುವ ಸುವರ್ಣಾವಕಾಶವಿದೆ.
 enabled: true
 ---

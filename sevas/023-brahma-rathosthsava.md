@@ -43,8 +43,8 @@ description:
   en: The revered Brahma Rathotsava festival leading the majestic wooden chariot on Car Street.
   kn: ರಥಬೀದಿಯಲ್ಲಿ ಬೃಹತ್ ಬ್ರಹ್ಮರಥವನ್ನು ಎಳೆಯುವ ಮೂಲಕ ಶ್ರೀ ಕೃಷ್ಣನಿಗೆ ಸಲ್ಲಿಸುವ ಪರಂಪರಾಗತ ರಥಸೇವೆ.
 significance:
-  en: Brahma Ratha represents the cosmic chariot; participating bestows supreme peace and longevity.
-  kn: ರಥಬೀದಿಯಲ್ಲಿ ಬ್ರಹ್ಮರಥವನ್ನು ಭಕ್ತಿಯಿಂದ ಎಳೆಯುವ ಮೂಲಕ ಭಗವಂತನ ಸಾನ್ನಿಧ್ಯದ ಸಾಕ್ಷಾತ್ಕಾರ ಪಡೆಯುವುದು.
+  en: Brahma Ratha represents the cosmic and bodily chariot ("Rathastham keshavam drishtva punarjanma na vidyate"). During the festival season (Utthana Dwadashi to Bhagirathi Janmadina), its merit is shared by both sponsors and all devotees pulling it chanting "Govinda!".
+  kn: ರಥಬೀದಿಯಲ್ಲಿ ಬ್ರಹ್ಮರಥವನ್ನು ಭಕ್ತಿಯಿಂದ ಎಳೆಯುವ ಮೂಲಕ ದೇಹ ರಥದೊಳಗಿರುವ ಭಗವಂತನ ಸಾಕ್ಷಾತ್ಕಾರ ಪಡೆಯುವುದು ("ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ"). ಈ ಪುಣ್ಯವು ಸೇವೆ ಪ್ರಾಯೋಜಿಸಿದವರಿಗೂ ಹಾಗೂ ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ದೊರೆಯುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ The revered Brahma Rathotsava festival leading the majestic wooden chariot on Ca
 
 ### Significance & Spiritual Benefits (English)
 
-Brahma Ratha represents the cosmic chariot; participating bestows supreme peace and longevity.
+Brahma Ratha represents the cosmic and bodily chariot ("Rathastham keshavam drishtva punarjanma na vidyate"). During the festival season (Utthana Dwadashi to Bhagirathi Janmadina), its merit is shared by both sponsors and all devotees pulling it chanting "Govinda!".
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ರಥಬೀದಿಯಲ್ಲಿ ಬ್ರಹ್ಮರಥವನ್ನು ಭಕ್ತಿಯಿಂದ ಎಳೆಯುವ ಮೂಲಕ ಭಗವಂತನ ಸಾನ್ನಿಧ್ಯದ ಸಾಕ್ಷಾತ್ಕಾರ ಪಡೆಯುವುದು.
+ರಥಬೀದಿಯಲ್ಲಿ ಬ್ರಹ್ಮರಥವನ್ನು ಭಕ್ತಿಯಿಂದ ಎಳೆಯುವ ಮೂಲಕ ದೇಹ ರಥದೊಳಗಿರುವ ಭಗವಂತನ ಸಾಕ್ಷಾತ್ಕಾರ ಪಡೆಯುವುದು ("ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ"). ಈ ಪುಣ್ಯವು ಸೇವೆ ಪ್ರಾಯೋಜಿಸಿದವರಿಗೂ ಹಾಗೂ ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ದೊರೆಯುತ್ತದೆ.
 
 ---
 

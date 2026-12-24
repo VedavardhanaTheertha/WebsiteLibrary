@@ -43,8 +43,8 @@ description:
   en: Ksheerabhisheka (sacred milk bath) of the divine Shaligrama and deity of Lord Krishna with pure cow's milk.
   kn: ಶುದ್ಧ ದೇಸಿ ಹಸುವಿನ ಹಾಲಿನಿಂದ ಶ್ರೀ ಕೃಷ್ಣನಿಗೆ ನಡೆಯುವ ಮಧುರ ಕ್ಷೀರಾಭಿಷೇಕ ಸೇವೆ.
 significance:
-  en: Sacred milk bath (abhisheka) of the deity invokes calmness, peace of mind, radiant health, and cooling of worldly tensions.
-  kn: ಶಾಂತಿ, ಸುಖ, ಆರೋಗ್ಯ ಹಾಗೂ ಸರ್ವ ಸಂಕಷ್ಟ ನಿವಾರಣೆಗೆ ಶ್ರೀ ಕೃಷ್ಣನಿಗೆ ಮಾಡುವ ಕ್ಷೀರಾಭಿಷೇಕ ಶ್ರೇಷ್ಠ.
+  en: Sacred milk bath (ksheerabhisheka) to the Saligrama shila — alongside daily panchamrutha (milk, curd, cow ghee, honey, jaggery) and phala panchamrutha (tender coconut, banana) — purifies impurities, relieves illness, and brings calmness and serenity.
+  kn: ಸಾಲಗ್ರಾಮ ಶಿಲೆಗೆ ನಿತ್ಯ ಪಂಚಾಮೃತ ಹಾಗೂ ಫಲ ಪಂಚಾಮೃತದ ಜೊತೆಗೆ ಮಾಡುವ ಕ್ಷೀರಾಭಿಷೇಕವು ಮೈಲಿಗೆ ಮತ್ತು ಅನಾರೋಗ್ಯವನ್ನು ದೂರ ಮಾಡಿ ಶಾಂತಿ, ಸುಖ, ಆರೋಗ್ಯ ಹಾಗೂ ಸರ್ವ ಸಂಕಷ್ಟ ನಿವಾರಣೆಯನ್ನು ಕರುಣಿಸುತ್ತದೆ.
 enabled: true
 ---
 

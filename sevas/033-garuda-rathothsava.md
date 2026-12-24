@@ -43,8 +43,8 @@ description:
   en: Garuda Rathotsava chariot festival honoring Lord Krishna mounted on His supreme vehicle, Garuda.
   kn: ಶ್ರೀ ಕೃಷ್ಣನ ವಾಹನವಾದ ಗರುಡ ದೇವರನ್ನು ಹೊಂದಿರುವ ರಥದಲ್ಲಿ ರಥಬೀದಿಯಲ್ಲಿ ಸಂಚರಿಸುವ ಜನಪ್ರಿಯ ರಥಸೇವೆ.
 significance:
-  en: Destroys poison, malice, and fear of snakes or enemies, bestowing speed, health, and victory.
-  kn: ಗರುಡ ರಥೋತ್ಸವದಿಂದ ಶತ್ರುಭಯ, ಸರ್ಪದೋಷ ಮತ್ತು ವಿಷಭಯಗಳು ದೂರವಾಗಿ ವಿಜಯ ಪ್ರಾಪ್ತಿಯಾಗುತ್ತದೆ.
+  en: Destroys malice and fear, bestowing health, prosperity, and victory — beholding the Lord on Garuda Ratha mirrors recognizing Him within our body-chariot ("Rathastham keshavam drishtva punarjanma na vidyate").
+  kn: ಗರುಡ ರಥೋತ್ಸವದಿಂದ ಶತ್ರುಭಯ, ಸರ್ಪದೋಷ ಮತ್ತು ವಿಷಭಯಗಳು ದೂರವಾಗಿ ವಿಜಯ ಪ್ರಾಪ್ತಿಯಾಗುತ್ತದೆ. "ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ" ಎಂಬಂತೆ ಈ ಪುಣ್ಯವು ಸೇವಾದಾತರಿಗೂ ಹಾಗೂ ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ದೊರೆಯುತ್ತದೆ.
 enabled: true
 ---
 
@@ -71,11 +71,11 @@ Garuda Rathotsava chariot festival honoring Lord Krishna mounted on His supreme 
 
 ### Significance & Spiritual Benefits (English)
 
-Destroys poison, malice, and fear of snakes or enemies, bestowing speed, health, and victory.
+Destroys malice and fear, bestowing health, prosperity, and victory — beholding the Lord on Garuda Ratha mirrors recognizing Him within our body-chariot ("Rathastham keshavam drishtva punarjanma na vidyate").
 
 ### ಧಾರ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಫಲಶ್ರುತಿ (ಕನ್ನಡ)
 
-ಗರುಡ ರಥೋತ್ಸವದಿಂದ ಶತ್ರುಭಯ, ಸರ್ಪದೋಷ ಮತ್ತು ವಿಷಭಯಗಳು ದೂರವಾಗಿ ವಿಜಯ ಪ್ರಾಪ್ತಿಯಾಗುತ್ತದೆ.
+ಗರುಡ ರಥೋತ್ಸವದಿಂದ ಶತ್ರುಭಯ, ಸರ್ಪದೋಷ ಮತ್ತು ವಿಷಭಯಗಳು ದೂರವಾಗಿ ವಿಜಯ ಪ್ರಾಪ್ತಿಯಾಗುತ್ತದೆ. "ರಥಸ್ಥಂ ಕೇಶವಂ ದೃಷ್ಟ್ವಾ ಪುನರ್ಜನ್ಮ ನ ವಿದ್ಯತೇ" ಎಂಬಂತೆ ಈ ಪುಣ್ಯವು ಸೇವಾದಾತರಿಗೂ ಹಾಗೂ ರಥ ಎಳೆದ ಭಕ್ತರಿಗೂ ಸಮಾನವಾಗಿ ದೊರೆಯುತ್ತದೆ.
 
 ---
 
